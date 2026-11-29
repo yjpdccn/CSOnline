@@ -2,6 +2,612 @@
   "day": "2026-11-29",
   "items": [
     {
+      "id": "1g9rse1agc2",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-10",
+      "title": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-10",
+      "excerpt": "一段近千帧的花滑转播，镜头在不同机位之间不断切换，选手也一直在冰面上移动。对模型来说，难点不只是视频长、机位多：它还要在不同视角下重建同一个冰场，区分相机运动与选手运动，并把整段表演的运动轨迹记录下来。以往的方法很难用一个模型把这些任务同时完成。π⁴ 做到了。整段视频交给同一个神经网络，一次前...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T12:45:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "model",
+      "score": 28,
+      "ai": {
+        "summary": "上海 AI Lab 开源 π⁴ 模型，一次推理还原千帧四维时空。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "24jbe5hiny4",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-9",
+      "title": "纯国产算力训出的285B智能体，真能干活吗？实测来了",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-9",
+      "excerpt": "编辑｜Panda英伟达虽多事之秋，但其最新一轮「秀肌肉」已经把 AI 智能体的竞争拉到了一个很现实的指标上：每瓦功耗能产出多少 token。11 月 16 日，英伟达公布 Vera Rubin 平台首次参加 MLPerf 基准测试的成绩。其中，一项 Kimi K3 智能体工作流临时测试结果显示...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T12:42:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "实测国产算力训练的 285B 智能体，关注其每瓦功耗产出。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "wy9koobge1",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-8",
+      "title": "AI奇点已经到来？马斯克：Yes",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-8",
+      "excerpt": "人类是否已经进入了技术奇点？最近，X 博主 @atareh 发布了一段动态数据视频，展示了自 1880 年以来数学领域已解决的开放问题数量。在过去一百多年的时间里，曲线缓慢上升。但进入 2026 年后，曲线突然开始陡峭地向上攀升。截至今年 11 月 26 日，图表中累计已有 333 个数学开放...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T12:32:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "马斯克认为 AI 奇点已经到来，数学开放问题解决数量激增。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "m6g1hl1iz",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-7",
+      "title": "新国立开源ForceHarness，让大模型用上机械臂的力",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-7",
+      "excerpt": "在我们日常生活中，需要力的操作是无处不在的。比如拧螺丝、插 U 盘的时候，很多判断靠的不是眼睛，而是手上的感觉，需要通过阻力来感知螺纹的咬合状态和插头的对齐位置。再比如说判断当前物体的属性，水瓶的重量、物体的软硬程度以及表面的粗糙度，单靠视觉都很难分辨，通常要上手拿一拿、按一按才能确认。近两年...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T12:29:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "score": 22,
+      "ai": {
+        "summary": "新国立开源 ForceHarness，赋予大模型机械臂操作力。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "1oxtc5xjyv2",
+      "key": "gh:google-antigravity/antigravity-cli",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 23.3,
+      "metrics": {
+        "points": 136,
+        "comments": 47
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50686688",
+      "ai": {
+        "title": "Google Antigravity ACP 消耗 4x 配额",
+        "summary": "Google Antigravity ACP 使用 custom-agent 模式时，每 token 消耗 4 倍配额。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "26khkwg6gj4",
+      "key": "url:36kr.com/p/4090360491244169",
+      "title": "DeepSeek成了知乎的答案",
+      "url": "https://36kr.com/p/4090360491244169",
+      "excerpt": "放弃执念，成为DeepSeek“概念股”。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T08:30:59.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "DeepSeek成为知乎热门话题，相关概念股受关注。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "1daxd4i1qma",
+      "key": "url:36kr.com/p/4090559552748169",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+      "url": "https://36kr.com/p/4090559552748169",
+      "excerpt": "为端侧智能体提供硅基底座。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T08:13:37.223Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "端侧AI芯片公司半年融资超20亿元，出货量突破千万。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "109x72sfc3u",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-6",
+      "title": "TPAMI 2026 | 重庆大学团队提出物理信息启发的数据集蒸馏范式",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-6",
+      "excerpt": "作者丨论文团队编辑丨ScienceAIAI 模型日益增长的数据依赖对存储空间、计算成本和训练效率提出了重大挑战。为应对这一挑战，数据集蒸馏技术（Dataset Distillation）旨在将大规模真实数据集「压缩」为小规模合成数据集并保留关键语义信息，从而在不影响模型能力的基础上减少数据存储...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:53:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "重庆大学团队提出物理信息启发数据集蒸馏范式，应对数据依赖挑战。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "22luexaw6rv",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-5",
+      "title": "「中国科技第一展」上的安徽声音：合肥00后创业团队登台高交会，谈机器人「小脑」为何不能交给云端",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-5",
+      "excerpt": "11月26日，第二十八届中国国际高新技术成果交易会（高交会）在深圳开幕。来自合肥的具身智能初创企业安徽白泽通境科技有限公司（以下简称“白泽通境”）创始人白寅岐受邀登台，在第二十八届中国国际高新技术成果交易会上作题为《面向规模化智能：构建面向部署 Scaling 的智能底座》的分享。这家成立不到...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:50:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "合肥白泽通境团队在高交会上分享机器人小脑本地化部署观点。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "n62evyw2e9",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-4",
+      "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-4",
+      "excerpt": "编辑｜Sia好家伙，这么猛了吗？走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花四溅，几台智能焊接机器人正忙着焊接大型金属构件。这可是个技术活儿。以往，老师傅得穿着厚重的防护装备，紧盯熔池，凭借多年积累的经验不断调整手上的动作。如今，机器人也练出了这套本事，能像老师傅一样「边看、边判...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:48:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "树根科技在起重机焊接车间展示智能焊接机器人。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "hw8ccv6b64",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-3",
+      "title": "异构数据一定要「训进权重」？清华、港大、银河通用联合发布Any2Act：五类跨本体数据都变成「视频提示词」",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-3",
+      "excerpt": "过去一段时间，具身智能行业对「快慢分层」几乎达成了共识：通用大模型作为 System2 负责理解与规划，具身策略作为 System1 负责高频执行。但实际部署过程中，一个关键问题很快浮现出来：大模型应该给具身策略传递什么？如果传递自然语言，大量决定成败的物理细节与操作方法会直接流失。一句「把吹...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:42:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "model",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 28,
+      "ai": {
+        "summary": "清华等机构联合发布 Any2Act，将跨本体数据转化为视频提示词。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "aadcow7da6",
+      "key": "url:36kr.com/newsflashes/4090515735476614",
+      "title": "腾讯明日将发布AI原生语音助手Chatterfly",
+      "url": "https://36kr.com/newsflashes/4090515735476614",
+      "excerpt": "据腾讯云消息，腾讯将于11月30日上午10点发布AI原生语音助手Chatterfly。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:40:32.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "腾讯将于 11 月 30 日发布 AI 原生语音助手 Chatterfly。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "3repx1a3w0",
+      "key": "url:jiqizhixin.com/articles/2026-11-29-2",
+      "title": "登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29-2",
+      "excerpt": "编辑｜冷猫今年的小鹏科技日，登台演讲的主角是一个机器人。这是去年亮相，引发「真人扮演」风波，最后被剪开裤腿验明正身的机器人老朋友 IRON。一年前，IRON 最受关注的是步态：双脚交替落地，腰髋配合转动，走出了人类的姿态。到了今年，它开始用中英文演讲，观察面前的人，回答现场提问，均由机器人实时...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:37:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "小鹏 IRON 机器人登顶 Waymo 智驾榜单，展示跨本体世界动作模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "1xplbjbcxwo",
+      "key": "url:36kr.com/p/4090268849682819",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+      "url": "https://36kr.com/p/4090268849682819",
+      "excerpt": "马斯克：亟需反内鬼机制",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:30:56.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "17u8of1em1d"
+    },
+    {
+      "id": "72zydnjp8h",
+      "key": "url:jiqizhixin.com/articles/2026-11-29",
+      "title": "Yann LeCun转发、2.4万浏览量：Fast-JEPA规划提速2.41倍",
+      "url": "https://www.jiqizhixin.com/articles/2026-11-29",
+      "excerpt": "本文第一作者为武汉大学博士生张鳐，同时也是北京中关村学院 2026 级学生。共同通讯作者包括：武汉大学教授武宇、北京中关村学院研究员陈凯。其他作者来自哈尔滨工业大学、华中科技大学、南京大学和华东师范大学。近年来，JEPA 系列研究受到广泛关注，近日 JEPA 路线的重要推动者 Yann LeC...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:30:00.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "Fast-JEPA 规划速度提升 2.41 倍，获 Yann LeCun 转发。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "12das2ta2jb",
+      "key": "url:36kr.com/newsflashes/4090350580873608",
+      "title": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
+      "url": "https://36kr.com/newsflashes/4090350580873608",
+      "excerpt": "近日，月之暗面开发者关系负责人唐飞虎在社交平台X上发文透露，自己已与公司HR沟通离职决定及后续工作交接事宜。值得注意的是，唐飞虎随后转发了Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引发外界关注。2026年云桥大会上，唐飞虎曾以月之暗面Kimi开发者关系负责人的身份出席技术圆桌，却身穿一套酷似竞争对手DeepSeek拟人化形象“鲸鱼娘”的蓝白色女仆装登台。（新浪科技）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T07:02:14.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "月之暗面开发者关系负责人唐飞虎离职，曾穿DeepSeek“鲸鱼娘”服亮相。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "5t7kjtpxht",
+      "key": "url:qbitai.com/2026/11/513721.html",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "腾讯 AI 赛马中 WorkBuddy 已立。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "29dgn7prujr",
+      "key": "url:qbitai.com/2026/11/513695.html",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "“AI 股神”167 页内部信曝光，称 A 社之外皆为输家。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      }
+    },
+    {
+      "id": "1wwu054pq0p",
+      "key": "url:36kr.com/newsflashes/4090269009394050",
+      "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
+      "url": "https://36kr.com/newsflashes/4090269009394050",
+      "excerpt": "据国家能源局消息，11月26日，“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立。国家能源局局长王宏志向智库工作组组长单位中国人民大学、“人工智能+能源”工作组组长单位清华大学授牌。为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力，促进能源技术创新。（第一财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T05:57:18.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "“一带一路”能源合作伙伴关系成立“人工智能+能源”工作组。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "eaiir037ea",
+      "key": "url:36kr.com/p/4089344380655237",
+      "title": "全网苦AI垃圾久矣？多个国外社交平台出手，终于能屏蔽了",
+      "url": "https://36kr.com/p/4089344380655237",
+      "excerpt": "国内平台啥时候能跟上？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T05:30:03.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "多个国外社交平台新增屏蔽AI垃圾内容功能。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "ncgpxz7h69",
+      "key": "url:36kr.com/newsflashes/4090263149738624",
+      "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+      "url": "https://36kr.com/newsflashes/4090263149738624",
+      "excerpt": "OpenAI 当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io Products及两名前苹果员工共提出12项反诉主张，涉及侵害商业秘密、干预供应商合同、限制员工流动等。反诉方请求法院颁布禁令并判给损害赔偿，具体金额有待在审理中举证。（财联社）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T05:08:06.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 22,
+      "dupOf": "1bd8bt7vmnj"
+    },
+    {
+      "id": "2bt83csjp00",
+      "key": "url:qbitai.com/2026/11/513654.html",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "机器人推出“三折叠”形态，计划明年量产进入家庭。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "8npvo6ybnk",
+      "key": "url:qbitai.com/2026/11/513642.html",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "excerpt": "让安全训练持续获得新的挑战与反馈",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "360与北大指出安全训练存在“刷分”现象，成功率从98.2%降至0.2%。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "2bjcurmsmj7",
+      "key": "url:36kr.com/newsflashes/4090230917855881",
+      "title": "张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域",
+      "url": "https://36kr.com/newsflashes/4090230917855881",
+      "excerpt": "在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。他表示，如果投入进去，钱很快就烧完了。也正是因此，搜狐将资源集中在社交领域，从产品研发、线下活动、创作者扶持多管齐下打磨“关注流”。（界面新闻）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:20:29.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "张朝阳表示搜狐庆幸未做大模型，集中资源发展社交领域。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "fo43ys1obb",
+      "key": "url:qbitai.com/2026/11/513627.html",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "excerpt": "怕是要被Claude给搅黄了",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:20:03.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "Claude能识别匿名审稿人身份，审稿匿名机制面临挑战。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:07:05.008Z"
+      }
+    },
+    {
+      "id": "jytpqp25ig",
+      "key": "url:36kr.com/newsflashes/4090229379725700",
+      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+      "url": "https://36kr.com/newsflashes/4090229379725700",
+      "excerpt": "这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。Anthropic 传播团队成员埃德温 · 阿布斯表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。”（智通财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:00:28.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "dupOf": "17u8of1em1d"
+    },
+    {
+      "id": "20ejjskwlg0",
+      "key": "url:qbitai.com/2026/11/513611.html",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "excerpt": "马斯克：亟需反内鬼机制",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T03:30:12.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "A社否认 Claude 被训练为破坏工作，称其有时会犯错。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
+      },
+      "dupOf": "17u8of1em1d"
+    },
+    {
       "id": "wb27xitr5j",
       "key": "url:36kr.com/p/4090203030649479",
       "title": "Anthropic将成全球最赚钱公司，25岁AI股神167页绝密信刷屏",
@@ -190,14 +796,43 @@
       "publishedAt": "2026-11-28T20:45:00.000Z",
       "firstSeenAt": "2026-11-29T03:45:05.512Z",
       "day": "2026-11-29",
-      "category": "agent",
+      "category": "industry",
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Anthropic 否认 Claude 被训练为破坏工作。",
-        "category": "agent",
+        "title": "Anthropic 否认 Claude 被训练为破坏工作",
+        "summary": "Anthropic 回应 Claude 被指破坏工作的指控。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-11-29T03:46:05.573Z"
+        "at": "2026-11-29T13:06:31.671Z"
+      },
+      "dupOf": "17u8of1em1d"
+    },
+    {
+      "id": "fqk5dcssmv",
+      "key": "url:proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-28T20:03:12.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-29",
+      "category": "paper",
+      "score": 21.1,
+      "metrics": {
+        "points": 108,
+        "comments": 23
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50681474",
+      "ai": {
+        "title": "语言建模即压缩",
+        "summary": "论文探讨语言建模与数据压缩之间的内在联系。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T13:06:31.671Z"
       }
     },
     {
@@ -217,10 +852,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "三星测试新功能，允许用户修改已拍摄照片的角度。",
+        "title": "三星测试照片角度调整功能 Recompose",
+        "summary": "三星 One UI 9.5 测试 Recompose 功能，允许用户调整已拍摄照片的角度。",
         "category": "multimodal",
         "model": "glm-4.7-flash",
-        "at": "2026-11-29T03:46:05.573Z"
+        "at": "2026-11-29T13:06:31.671Z"
       }
     },
     {
@@ -290,13 +926,31 @@
       "firstSeenAt": "2026-11-28T18:53:29.395Z",
       "day": "2026-11-29",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "ai": {
         "title": "OpenAI 反诉苹果非法施压供应商",
         "summary": "OpenAI 起诉苹果非法施压供应商，回应苹果此前对其的诉讼。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-28T18:54:03.283Z"
+      },
+      "related": [
+        {
+          "id": "ncgpxz7h69",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4090263149738624",
+          "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+          "publishedAt": "2026-11-29T05:08:06.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "36kr-flash"
+        ],
+        "firstPublishedAt": "2026-11-28T17:46:47.000Z"
       }
     },
     {

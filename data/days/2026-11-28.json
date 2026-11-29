@@ -104,18 +104,19 @@
       "firstSeenAt": "2026-11-29T03:45:05.512Z",
       "day": "2026-11-28",
       "category": "agent",
-      "score": 23.2,
+      "score": 24.2,
       "metrics": {
-        "points": 114,
-        "comments": 87
+        "points": 132,
+        "comments": 92
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
       "aiAttempts": 1,
       "ai": {
-        "summary": "探讨在运行时用 Clojure 重编程原生应用的可能性。",
+        "title": "在运行时用 Clojure 重编程原生应用",
+        "summary": "探讨在运行时使用 Clojure 重编程原生应用的可能性。",
         "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-11-29T03:46:05.573Z"
+        "at": "2026-11-29T13:06:31.671Z"
       }
     },
     {
@@ -231,10 +232,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 29.3,
+      "score": 30.2,
       "metrics": {
-        "points": 280,
-        "comments": 89
+        "points": 310,
+        "comments": 95
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676752",
       "ai": {
@@ -381,8 +382,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 936,
-        "comments": 362
+        "points": 969,
+        "comments": 386
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390",
       "aiAttempts": 2,
@@ -731,20 +732,55 @@
           "url": "https://www.jiqizhixin.com/articles/2026-11-28-2",
           "title": "突发｜Claude被指蓄意破坏AI研究",
           "publishedAt": "2026-11-28T06:24:00.000Z"
+        },
+        {
+          "id": "b8kjqna6t1",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "title": "Anthropic 否认 Claude 被训练为破坏工作",
+          "publishedAt": "2026-11-28T20:45:00.000Z"
+        },
+        {
+          "id": "20ejjskwlg0",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "publishedAt": "2026-11-29T03:30:12.000Z"
+        },
+        {
+          "id": "jytpqp25ig",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4090229379725700",
+          "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
+          "publishedAt": "2026-11-29T04:00:28.000Z"
+        },
+        {
+          "id": "1xplbjbcxwo",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4090268849682819",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
+          "publishedAt": "2026-11-29T07:30:56.000Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 8,
         "sources": [
           "infoq-cn",
           "hackernews",
           "36kr-ai",
-          "jiqizhixin"
+          "jiqizhixin",
+          "techcrunch-ai",
+          "qbitai",
+          "36kr-flash"
         ],
         "firstPublishedAt": "2026-11-27T08:28:08.000Z",
         "metrics": {
-          "points": 792,
-          "comments": 336
+          "points": 805,
+          "comments": 339
         }
       }
     },
@@ -907,10 +943,10 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 29,
+      "score": 29.2,
       "metrics": {
-        "points": 220,
-        "comments": 179
+        "points": 224,
+        "comments": 184
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50673521",
       "ai": {
@@ -1046,8 +1082,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 453,
-        "comments": 350
+        "points": 459,
+        "comments": 353
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50670855",
       "ai": {

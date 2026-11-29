@@ -493,7 +493,7 @@
         ],
         "firstPublishedAt": "2026-11-26T11:37:17.000Z",
         "metrics": {
-          "points": 445,
+          "points": 446,
           "comments": 110
         }
       }
@@ -585,7 +585,7 @@
       "firstSeenAt": "2026-11-26T12:32:50.070Z",
       "day": "2026-11-26",
       "category": "industry",
-      "score": 50,
+      "score": 50.2,
       "ai": {
         "title": "Nvidia 停止向东南亚四国发货服务器",
         "summary": "受美国新出口管制影响，Nvidia 停止向马来西亚等四国发货。",
@@ -620,8 +620,8 @@
         ],
         "firstPublishedAt": "2026-11-26T11:21:16.000Z",
         "metrics": {
-          "points": 220,
-          "comments": 179
+          "points": 224,
+          "comments": 184
         }
       }
     },
@@ -3042,9 +3042,9 @@
       "day": "2026-11-26",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.8,
+      "score": 23.9,
       "metrics": {
-        "upvotes": 77,
+        "upvotes": 78,
         "comments": 2
       },
       "aiAttempts": 2,
@@ -3159,9 +3159,9 @@
       "keywords": [
         "图像生成"
       ],
-      "score": 23.7,
+      "score": 23.9,
       "metrics": {
-        "upvotes": 74,
+        "upvotes": 76,
         "comments": 5
       },
       "aiAttempts": 2,
@@ -3357,6 +3357,26 @@
       "category": "industry",
       "score": 15,
       "dupOf": "1pt28k4dc76"
+    },
+    {
+      "id": "14uycgsluo4",
+      "key": "gh:eelbaz/recursive-self-improving-loopers",
+      "title": "eelbaz/Recursive-Self-Improving-Loopers",
+      "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
+      "excerpt": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-25T20:14:03.000Z",
+      "firstSeenAt": "2026-11-29T13:03:53.814Z",
+      "day": "2026-11-26",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 17.8,
+      "metrics": {
+        "stars": 590
+      }
     },
     {
       "id": "25kzqvsegop",
