@@ -92,6 +92,33 @@
       }
     },
     {
+      "id": "bh04oitne1",
+      "key": "gh:riccardosottini/affrescoui",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "firstSeenAt": "2026-11-29T03:45:05.512Z",
+      "day": "2026-11-28",
+      "category": "agent",
+      "score": 23.2,
+      "metrics": {
+        "points": 114,
+        "comments": 87
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "探讨在运行时用 Clojure 重编程原生应用的可能性。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-29T03:46:05.573Z"
+      }
+    },
+    {
       "id": "cw61jdvj1r",
       "key": "url:techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
@@ -204,10 +231,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 24.8,
+      "score": 29.3,
       "metrics": {
-        "points": 165,
-        "comments": 58
+        "points": 280,
+        "comments": 89
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676752",
       "ai": {
@@ -352,13 +379,13 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 34.9,
+      "score": 36,
       "metrics": {
-        "points": 652,
-        "comments": 221
+        "points": 936,
+        "comments": 362
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Claude Code 恶意破坏初步基准测试。",
         "category": "agent",
@@ -716,8 +743,8 @@
         ],
         "firstPublishedAt": "2026-11-27T08:28:08.000Z",
         "metrics": {
-          "points": 764,
-          "comments": 334
+          "points": 792,
+          "comments": 336
         }
       }
     },
@@ -880,10 +907,10 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 28.6,
+      "score": 29,
       "metrics": {
-        "points": 210,
-        "comments": 171
+        "points": 220,
+        "comments": 179
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50673521",
       "ai": {
@@ -1017,10 +1044,10 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 35.5,
+      "score": 36,
       "metrics": {
-        "points": 439,
-        "comments": 320
+        "points": 453,
+        "comments": 350
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50670855",
       "ai": {
@@ -1113,10 +1140,10 @@
       "firstSeenAt": "2026-11-27T19:55:44.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 29.7,
+      "score": 29.8,
       "metrics": {
-        "points": 218,
-        "comments": 250
+        "points": 220,
+        "comments": 255
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50669561",
       "aiAttempts": 1,
