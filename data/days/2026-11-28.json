@@ -104,10 +104,10 @@
       "firstSeenAt": "2026-11-29T03:45:05.512Z",
       "day": "2026-11-28",
       "category": "agent",
-      "score": 24.2,
+      "score": 24.9,
       "metrics": {
-        "points": 132,
-        "comments": 92
+        "points": 143,
+        "comments": 104
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
       "aiAttempts": 1,
@@ -232,10 +232,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 30.2,
+      "score": 30.4,
       "metrics": {
-        "points": 310,
-        "comments": 95
+        "points": 319,
+        "comments": 98
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676752",
       "ai": {
@@ -382,8 +382,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 969,
-        "comments": 386
+        "points": 985,
+        "comments": 391
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390",
       "aiAttempts": 2,
@@ -560,12 +560,30 @@
       "firstSeenAt": "2026-11-28T18:53:29.395Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "OpenAI 反诉苹果窃密，称部分员工跳槽目的不纯。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-28T18:54:10.439Z"
+      },
+      "related": [
+        {
+          "id": "1ez9sr9tmaq",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4088902526007940",
+          "title": "「兄弟，法庭见！」OpenAI反诉苹果窃密",
+          "publishedAt": "2026-11-30T00:59:34.700Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-28T06:37:00.000Z"
       }
     },
     {
@@ -764,10 +782,18 @@
           "url": "https://36kr.com/p/4090268849682819",
           "title": "刚刚，A社否认「投毒AI研究」：恩…Claude会犯错",
           "publishedAt": "2026-11-29T07:30:56.000Z"
+        },
+        {
+          "id": "11oe8ji064l",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "publishedAt": "2026-11-29T12:37:38.000Z"
         }
       ],
       "story": {
-        "reports": 8,
+        "reports": 9,
         "sources": [
           "infoq-cn",
           "hackernews",
@@ -775,12 +801,13 @@
           "jiqizhixin",
           "techcrunch-ai",
           "qbitai",
-          "36kr-flash"
+          "36kr-flash",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-11-27T08:28:08.000Z",
         "metrics": {
-          "points": 805,
-          "comments": 339
+          "points": 818,
+          "comments": 343
         }
       }
     },
@@ -943,9 +970,9 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 29.2,
+      "score": 29.5,
       "metrics": {
-        "points": 224,
+        "points": 234,
         "comments": 184
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50673521",
@@ -1082,8 +1109,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 459,
-        "comments": 353
+        "points": 463,
+        "comments": 366
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50670855",
       "ai": {
@@ -1176,10 +1203,10 @@
       "firstSeenAt": "2026-11-27T19:55:44.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 29.8,
+      "score": 29.9,
       "metrics": {
-        "points": 220,
-        "comments": 255
+        "points": 221,
+        "comments": 256
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50669561",
       "aiAttempts": 1,

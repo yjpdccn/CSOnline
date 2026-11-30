@@ -3501,7 +3501,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 77160,
+        "stars": 77617,
         "starsToday": 1062
       },
       "ai": {
@@ -4505,8 +4505,7 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-11-16T21:00:30.626Z"
-      },
-      "dupOf": "20c4yjveot6"
+      }
     },
     {
       "id": "rdwtsozzkw",
@@ -4574,56 +4573,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 56,
+      "score": 40,
       "ai": {
         "title": "NVIDIA 发布 Rubin HPC GPU 以加速 Agent",
         "summary": "NVIDIA 在 SC26 上推出 Rubin HPC GPU，旨在加速科学、工程和分析领域的 Agent 工作流。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-11-16T21:00:30.626Z"
-      },
-      "related": [
-        {
-          "id": "27zctff497y",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4072182051362693",
-          "title": "黄仁勋要夺回英伟达？",
-          "publishedAt": "2026-11-16T10:11:09.147Z"
-        },
-        {
-          "id": "2gb80mo54e7",
-          "sourceId": "verge-ai",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1031740/jensen-huang-nvidia-scandal-isnt-slowing-down",
-          "title": "Nvidia 的主导地位未受丑闻影响",
-          "publishedAt": "2026-11-16T13:00:00.000Z"
-        },
-        {
-          "id": "oz620u3m8o",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4072379944031364",
-          "title": "失去黄仁勋后的英伟达，会沦为二流企业吗？",
-          "publishedAt": "2026-11-16T13:03:43.704Z"
-        },
-        {
-          "id": "12ayberg5rx",
-          "sourceId": "nvidia",
-          "sourceName": "NVIDIA",
-          "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-          "title": "NVIDIA Vera Rubin 平台在 MLPerf 获胜",
-          "publishedAt": "2026-11-16T16:00:25.000Z"
-        }
-      ],
-      "story": {
-        "reports": 5,
-        "sources": [
-          "nvidia",
-          "36kr-ai",
-          "verge-ai"
-        ],
-        "firstPublishedAt": "2026-11-16T10:11:09.147Z"
       }
     }
   ]

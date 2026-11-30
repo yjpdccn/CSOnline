@@ -2,6 +2,170 @@
   "day": "2026-11-29",
   "items": [
     {
+      "id": "1jphbrocn3o",
+      "key": "url:hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-29T15:38:02.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 23,
+      "metrics": {
+        "points": 108,
+        "comments": 95
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50688934",
+      "aiAttempts": 1
+    },
+    {
+      "id": "vnkeeoyvtw",
+      "key": "url:techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
+      "id": "1kjuzlf74hu",
+      "key": "url:qbitai.com/2026/11/513767.html",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "excerpt": "辍学并加入AI实验室",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T14:27:27.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "86nc9cskm5",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4091422261901700",
+          "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+          "publishedAt": "2026-11-30T00:11:25.917Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-29T14:27:27.000Z"
+      },
+      "ai": {
+        "summary": "o1之父劝优秀学生辍学，称等毕业就来不及搞AI了。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-30T04:14:59.187Z"
+      }
+    },
+    {
+      "id": "15u6497flm5",
+      "key": "url:qbitai.com/2026/11/513753.html",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T14:27:14.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-30T04:14:59.187Z"
+      }
+    },
+    {
+      "id": "xeuxunjigb",
+      "key": "url:twitter.com/complex_maths/status/2126864616538165581",
+      "title": "Google account banned due to Gemini usage?",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-29T14:01:07.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 563,
+        "comments": 365
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50687973",
+      "aiAttempts": 1
+    },
+    {
+      "id": "a1pp4cx53h",
+      "key": "url:the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "excerpt": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with bi…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T14:00:22.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
+      "id": "18xa5hjm9tw",
+      "key": "url:infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ",
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T13:52:37.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "何小鹏详解人形机器人如何颠覆车企，估值430亿。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-11-30T04:15:16.140Z"
+      }
+    },
+    {
       "id": "1g9rse1agc2",
       "key": "url:jiqizhixin.com/articles/2026-11-29-10",
       "title": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
@@ -49,6 +213,23 @@
       }
     },
     {
+      "id": "11oe8ji064l",
+      "key": "url:the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "excerpt": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T12:37:38.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 15,
+      "dupOf": "17u8of1em1d"
+    },
+    {
       "id": "wy9koobge1",
       "key": "url:jiqizhixin.com/articles/2026-11-29-8",
       "title": "AI奇点已经到来？马斯克：Yes",
@@ -62,12 +243,38 @@
       "firstSeenAt": "2026-11-29T13:03:53.814Z",
       "day": "2026-11-29",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "马斯克认为 AI 奇点已经到来，数学开放问题解决数量激增。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:06:31.671Z"
+      },
+      "related": [
+        {
+          "id": "39llfud7we",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4090585763543681",
+          "title": "AI奇点已经到来？马斯克：Yes",
+          "publishedAt": "2026-11-30T00:13:38.082Z"
+        },
+        {
+          "id": "2744yqklo9c",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4090736398449030",
+          "title": "Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了",
+          "publishedAt": "2026-11-30T00:39:52.909Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-29T12:32:00.000Z"
       }
     },
     {
@@ -93,6 +300,26 @@
       }
     },
     {
+      "id": "11jkl41r1ab",
+      "key": "url:the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "excerpt": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T11:12:57.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
       "id": "1oxtc5xjyv2",
       "key": "gh:google-antigravity/antigravity-cli",
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -108,10 +335,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.3,
+      "score": 35.6,
       "metrics": {
-        "points": 136,
-        "comments": 47
+        "points": 618,
+        "comments": 299
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50686688",
       "ai": {
@@ -121,6 +348,43 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:06:31.671Z"
       }
+    },
+    {
+      "id": "2b6yxg3xolo",
+      "key": "url:the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "excerpt": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether A…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T10:14:12.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
+      "id": "17db5o7jqil",
+      "key": "url:the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "excerpt": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot pos…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-29T09:35:23.000Z",
+      "firstSeenAt": "2026-11-30T04:13:24.746Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "26khkwg6gj4",
@@ -408,12 +672,30 @@
       "firstSeenAt": "2026-11-29T13:03:53.814Z",
       "day": "2026-11-29",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "“AI 股神”167 页内部信曝光，称 A 社之外皆为输家。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:06:31.671Z"
+      },
+      "related": [
+        {
+          "id": "ex9ygr6s6y",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4090437201214082",
+          "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+          "publishedAt": "2026-11-30T01:44:43.612Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-29T06:37:47.000Z"
       }
     },
     {
@@ -556,12 +838,30 @@
       "firstSeenAt": "2026-11-29T13:03:53.814Z",
       "day": "2026-11-29",
       "category": "agent",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "Claude能识别匿名审稿人身份，审稿匿名机制面临挑战。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:07:05.008Z"
+      },
+      "related": [
+        {
+          "id": "27tnalepuff",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4090268905601668",
+          "title": "审稿人匿名的时代结束了，Claude一句话就能找出谁是谁",
+          "publishedAt": "2026-11-30T00:48:08.541Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-29T04:20:03.000Z"
       }
     },
     {
@@ -821,10 +1121,10 @@
       "firstSeenAt": "2026-11-29T13:03:53.814Z",
       "day": "2026-11-29",
       "category": "paper",
-      "score": 21.1,
+      "score": 21.8,
       "metrics": {
-        "points": 108,
-        "comments": 23
+        "points": 120,
+        "comments": 25
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50681474",
       "ai": {
