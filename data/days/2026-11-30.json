@@ -57,16 +57,17 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 492,
-        "comments": 685
+        "points": 550,
+        "comments": 757
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Anthropic 密码分析结果论文标题泄露。",
+        "title": "Anthropic 密码分析结果论文标题泄露",
+        "summary": "Anthropic 密码分析结果的论文标题被泄露。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:23.047Z"
+        "at": "2026-12-01T11:49:01.886Z"
       }
     },
     {
@@ -311,6 +312,22 @@
       }
     },
     {
+      "id": "1oatbg4v359",
+      "key": "url:geekpark.net/news/374702",
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "url": "http://www.geekpark.net/news/374702",
+      "excerpt": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T14:14:42.000Z",
+      "firstSeenAt": "2026-12-01T11:46:51.290Z",
+      "day": "2026-11-30",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "1d1owd39z3y",
       "key": "url:techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
       "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
@@ -332,6 +349,62 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:39.613Z"
       }
+    },
+    {
+      "id": "28yxy033mz3",
+      "key": "url:geekpark.net/news/374703",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "url": "http://www.geekpark.net/news/374703",
+      "excerpt": "头图来源：智谱 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构——智谱首次在 750B 级旗舰基座上落地 Loop Transformer 架构，试图通过重复利用网络层提升计算深度，在不堆参数的情况下提升模型表现。 这也符合当下主流大模型的发展趋势：随着 AI 从聊天工具走向能够执行复杂任务的 Agent，算力消耗和使用成本快速增长，如何更经济、更高效地实现能力提升…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T14:10:44.000Z",
+      "firstSeenAt": "2026-12-01T11:46:51.290Z",
+      "day": "2026-11-30",
+      "category": "model",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 32,
+      "related": [
+        {
+          "id": "1afad73dldd",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+          "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
+          "publishedAt": "2026-12-01T02:43:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "geekpark",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-11-30T14:10:44.000Z"
+      }
+    },
+    {
+      "id": "1dl4cl5fl7c",
+      "key": "url:geekpark.net/news/374701",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "url": "http://www.geekpark.net/news/374701",
+      "excerpt": "头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000 万，成为有史以来达成这一速度最快的 12 款应用之一，Personal Agent 的热度就此被瞬间点燃。 此后两个月，海外各大模型公司与创业团队密集跟进，包括 xAI 的 Grok Bot、OpenA…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T14:05:53.000Z",
+      "firstSeenAt": "2026-12-01T11:46:51.290Z",
+      "day": "2026-11-30",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
     },
     {
       "id": "24ygb5gdhnw",
@@ -482,10 +555,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "opensource",
-      "score": 34,
+      "score": 34.3,
       "metrics": {
-        "points": 469,
-        "comments": 151
+        "points": 513,
+        "comments": 174
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699217",
       "ai": {
@@ -552,20 +625,37 @@
       "publishedAt": "2026-11-30T12:56:40.000Z",
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
-      "category": "industry",
-      "score": 28.2,
+      "category": "paper",
+      "score": 30.6,
       "metrics": {
-        "points": 188,
-        "comments": 204
+        "points": 247,
+        "comments": 248
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699176",
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 现在比我还聪明。",
-        "category": "industry",
+        "title": "AI 智商已超越人类",
+        "summary": "AI 的智能水平已超过人类，引发关于技术发展的讨论。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:23.047Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
+    },
+    {
+      "id": "1jqu0llnwaq",
+      "key": "url:geekpark.net/news/374698",
+      "title": "全世界的密码学专家，被 AI 吓「应激」了",
+      "url": "http://www.geekpark.net/news/374698",
+      "excerpt": "作者｜桦林舞王 编辑｜靖宇 过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理门槛实在太高，整个行业形成了一种默契，觉得真正的危机还很遥远，升级防御可以按部就班。 密码学专家成了「应急组织」｜头图来源：CIRG 官网 直到 2026 年 11 月 29 日，21 位全球最顶级的密码学家，突然联手建起了一个黑底白字的极简网站，成立了一个专门应对「加密被攻破」的独立应急组织。 没有硬件突破，没有量子霸权，把密码学界逼进战时状态的，正是过去两个月里在纯数学领域狂飙突进的 AI。 一条推文引发的 560 万次恐慌 北京…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T12:52:45.000Z",
+      "firstSeenAt": "2026-12-01T11:46:51.290Z",
+      "day": "2026-11-30",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "1cvohvvxrie",
@@ -640,18 +730,19 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "agent",
-      "score": 24.5,
+      "score": 25,
       "metrics": {
-        "points": 180,
+        "points": 195,
         "comments": 28
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699057",
       "aiAttempts": 1,
       "ai": {
-        "summary": "AlexNot 是一个纯符号化的 ARC-AGI-1/2 求解器。",
+        "title": "AlexNot：纯符号 ARC-AGI 求解器",
+        "summary": "AlexNot 是一个纯符号的 ARC-AGI-1/2 求解器，专注于符号推理。",
         "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:39.613Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -710,7 +801,7 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "paper",
-      "score": 49.4,
+      "score": 60,
       "ai": {
         "summary": "AI留给密码学的时间不多了。",
         "category": "paper",
@@ -744,8 +835,8 @@
         ],
         "firstPublishedAt": "2026-11-30T12:37:07.651Z",
         "metrics": {
-          "points": 161,
-          "comments": 90
+          "points": 686,
+          "comments": 344
         }
       }
     },
@@ -805,16 +896,17 @@
       "category": "opensource",
       "score": 36,
       "metrics": {
-        "points": 767,
-        "comments": 383
+        "points": 896,
+        "comments": 442
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50698903",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Nvdriver 是一个开源 Rust Linux 内核驱动。",
+        "title": "Nvdriver：开源 Rust Linux 内核驱动",
+        "summary": "Nvdriver 是一款开源的 Rust 内核驱动，旨在为 Nvidia GPU 提供支持。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:23.047Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -832,8 +924,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1019,
-        "comments": 348
+        "points": 1072,
+        "comments": 362
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50698797",
       "dupOf": "17u8of1em1d"
@@ -1496,12 +1588,30 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "agent",
-      "score": 22,
+      "score": 30,
       "ai": {
         "summary": "TRAE 个人开发助理 2.0 发布，支持移动端和云端电脑。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:54.196Z"
+      },
+      "related": [
+        {
+          "id": "nlqzppesg7",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/IIqY1nQBwRTDSkWU.html",
+          "title": "TRAE个人开发助理2.0发布：上线移动端和云端电脑，自动化任务主动接管",
+          "publishedAt": "2026-12-01T07:08:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-11-30T07:40:00.000Z"
       }
     },
     {
@@ -2004,12 +2114,30 @@
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-30",
       "category": "model",
-      "score": 28,
+      "score": 36,
       "ai": {
         "summary": "阶跃星辰认领匿名模型 HungerG，印奇透露其为 Step 5 早期测试版。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-11-30T04:14:19.725Z"
+      },
+      "related": [
+        {
+          "id": "g8uhc4twii",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4093444399448840",
+          "title": "国模认领匿名HungerG，万亿参数内AA榜全球第一，Token用量爆砍53%",
+          "publishedAt": "2026-12-01T11:04:45.042Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-30T03:33:48.683Z"
       }
     },
     {
@@ -2417,7 +2545,7 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "multimodal",
-      "score": 42,
+      "score": 50,
       "related": [
         {
           "id": "1nsz8eh0d8j",
@@ -2426,13 +2554,22 @@
           "url": "https://www.jiqizhixin.com/articles/2026-11-30-10",
           "title": "字节跳动发布音频创作模型Seed Audio 1.5",
           "publishedAt": "2026-11-30T07:53:00.000Z"
+        },
+        {
+          "id": "1i8gr4tteni",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
+          "title": "字节跳动发布音频创作模型Seed Audio 1.5",
+          "publishedAt": "2026-12-01T07:17:00.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "seed",
-          "jiqizhixin"
+          "jiqizhixin",
+          "leiphone"
         ],
         "firstPublishedAt": "2026-11-30T02:00:00.000Z"
       },
@@ -2657,16 +2794,17 @@
       "category": "model",
       "score": 27.9,
       "metrics": {
-        "points": 128,
+        "points": 129,
         "comments": 18
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50694426",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Looped Models 是一种快速多 token 预测器。",
+        "title": "Looped Models：快速多 Token 预测器",
+        "summary": "Looped Models 是一种快速多 Token 预测器，旨在提升生成效率。",
         "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:39.613Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -2783,18 +2921,19 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 31.3,
+      "score": 31.6,
       "metrics": {
-        "points": 279,
-        "comments": 234
+        "points": 286,
+        "comments": 245
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50694304",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Nvidia 预计削减 Q4 游戏 GPU 供应。",
+        "title": "英伟达削减 Q4 游戏显卡供应",
+        "summary": "英伟达据报进一步削减 Q4 游戏显卡供应，引发市场关注。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:23.047Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -3189,10 +3328,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "LongWM-Bench 评估长交互世界模型，发现视觉一致性不等于可靠控制。",
+        "title": "LongWM-Bench：长交互世界模型基准",
+        "summary": "LongWM-Bench 评估长交互场景下的世界模型，揭示视觉一致性与控制能力的差异。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:39.613Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -3217,10 +3357,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "MediaStormBench-CameraLog 评估多模态模型识别相机日志曲线的能力。",
-        "category": "paper",
+        "title": "MediaStormBench-CameraLog：多模态模型识别相机日志曲线",
+        "summary": "MediaStormBench-CameraLog 是一个多模态基准，用于测试模型识别相机日志曲线的能力。",
+        "category": "multimodal",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T00:04:39.613Z"
+        "at": "2026-12-01T11:50:06.656Z"
       }
     },
     {
@@ -3267,8 +3408,8 @@
       "category": "agent",
       "score": 34.6,
       "metrics": {
-        "points": 518,
-        "comments": 192
+        "points": 523,
+        "comments": 198
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50693649",
       "aiAttempts": 2,
@@ -3349,7 +3490,7 @@
       "score": 31.3,
       "metrics": {
         "points": 291,
-        "comments": 200
+        "comments": 202
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50692564",
       "aiAttempts": 2,
@@ -3423,8 +3564,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 638,
-        "comments": 585
+        "points": 643,
+        "comments": 607
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
       "aiAttempts": 2,
@@ -3472,10 +3613,10 @@
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 31.5,
+      "score": 31.6,
       "metrics": {
-        "points": 322,
-        "comments": 156
+        "points": 329,
+        "comments": 158
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50690625",
       "aiAttempts": 2,
