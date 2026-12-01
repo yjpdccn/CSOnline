@@ -104,10 +104,10 @@
       "firstSeenAt": "2026-11-29T03:45:05.512Z",
       "day": "2026-11-28",
       "category": "agent",
-      "score": 24.9,
+      "score": 25.2,
       "metrics": {
-        "points": 143,
-        "comments": 104
+        "points": 148,
+        "comments": 107
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50677861",
       "aiAttempts": 1,
@@ -232,10 +232,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 30.4,
+      "score": 30.5,
       "metrics": {
-        "points": 319,
-        "comments": 98
+        "points": 323,
+        "comments": 99
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676752",
       "ai": {
@@ -382,8 +382,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 985,
-        "comments": 391
+        "points": 995,
+        "comments": 398
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390",
       "aiAttempts": 2,
@@ -719,7 +719,7 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 67.9,
+      "score": 68,
       "ai": {
         "summary": "谷歌更新 SRE 著作，拥抱 AI 时代。",
         "category": "industry",
@@ -790,10 +790,18 @@
           "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
           "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
           "publishedAt": "2026-11-29T12:37:38.000Z"
+        },
+        {
+          "id": "20hl6y38i3o",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50698797",
+          "title": "People report Claude sabotages any ML-related projects/tasks",
+          "publishedAt": "2026-11-30T12:09:28.000Z"
         }
       ],
       "story": {
-        "reports": 9,
+        "reports": 10,
         "sources": [
           "infoq-cn",
           "hackernews",
@@ -806,8 +814,8 @@
         ],
         "firstPublishedAt": "2026-11-27T08:28:08.000Z",
         "metrics": {
-          "points": 818,
-          "comments": 343
+          "points": 1019,
+          "comments": 348
         }
       }
     },
@@ -999,7 +1007,7 @@
       "firstSeenAt": "2026-11-28T04:44:30.684Z",
       "day": "2026-11-28",
       "category": "industry",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "1r5dzi30egg",
@@ -1008,13 +1016,22 @@
           "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
           "title": "OpenAI 反诉苹果窃取商业机密",
           "publishedAt": "2026-11-27T19:38:37.000Z"
+        },
+        {
+          "id": "rgkzt10ne5",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "publishedAt": "2026-11-30T19:14:07.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-flash",
-          "the-decoder"
+          "the-decoder",
+          "verge-ai"
         ],
         "firstPublishedAt": "2026-11-27T19:38:37.000Z"
       },

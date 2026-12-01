@@ -1074,7 +1074,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 3731
+        "stars": 4105
       },
       "aiAttempts": 2,
       "ai": {
@@ -1711,7 +1711,7 @@
       "categoryLocked": true,
       "score": 53.4,
       "metrics": {
-        "stars": 3788,
+        "stars": 4198,
         "points": 236,
         "comments": 60
       },
@@ -1991,7 +1991,7 @@
       "firstSeenAt": "2026-11-25T20:27:54.042Z",
       "day": "2026-11-25",
       "category": "paper",
-      "score": 42.9,
+      "score": 43.2,
       "ai": {
         "summary": "Infrathon 推出首个 Long Horizon AI Infra 优化 Benchmark。",
         "category": "paper",
@@ -2016,7 +2016,7 @@
         ],
         "firstPublishedAt": "2026-11-25T06:37:00.000Z",
         "metrics": {
-          "upvotes": 117,
+          "upvotes": 123,
           "comments": 4
         }
       }
@@ -2300,6 +2300,30 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-25T20:28:55.316Z"
       }
+    },
+    {
+      "id": "12yjlgsbya6",
+      "key": "hf:inclusionai/ming-image-0.2-design",
+      "title": "inclusionAI/Ming-Image-0.2-Design",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "excerpt": "Hugging Face 趋势榜第 10 名 · 文生图 · 344 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-25T04:02:44.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-11-25",
+      "category": "multimodal",
+      "categoryLocked": true,
+      "keywords": [
+        "图像生成"
+      ],
+      "score": 20.8,
+      "metrics": {
+        "likes": 344
+      },
+      "skipLlm": true
     },
     {
       "id": "lbz8llctqm",

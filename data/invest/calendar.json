@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-11-30T04:13:24.746Z",
+  "updatedAt": "2026-12-01T00:02:36.578Z",
   "events": [
-    {
-      "id": "wscn-15865",
-      "at": "2026-11-30T01:05:00.000Z",
-      "country": "日本",
-      "title": "日本央行行长植田和男公开讲话",
-      "importance": 3,
-      "kind": "event",
-      "source": "华尔街见闻"
-    },
-    {
-      "id": "wscn-1599741",
-      "at": "2026-11-30T01:30:00.000Z",
-      "country": "中国",
-      "title": "11月官方制造业PMI",
-      "importance": 4,
-      "kind": "data",
-      "source": "华尔街见闻",
-      "previous": "49.3",
-      "forecast": "49.4",
-      "actual": "49.4"
-    },
-    {
-      "id": "wscn-15870",
-      "at": "2026-11-30T04:02:00.000Z",
-      "country": "欧元区",
-      "title": "欧洲央行行长拉加德出席公开听证会",
-      "importance": 3,
-      "kind": "event",
-      "source": "华尔街见闻",
-      "dateOnly": true
-    },
     {
       "id": "wscn-1599782",
       "at": "2026-12-01T01:45:00.000Z",
@@ -164,6 +133,17 @@
       "kind": "event",
       "source": "华尔街见闻",
       "dateOnly": true
+    },
+    {
+      "id": "wscn-1600013",
+      "at": "2026-12-15T02:00:00.000Z",
+      "country": "中国",
+      "title": "1至11月全国房地产开发投资 · 11月规模以上工业增加值同比 · 1至11月社会消费品零售总额同比 等 4 项",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "-21.6",
+      "unit": "%"
     }
   ],
   "fomc": [

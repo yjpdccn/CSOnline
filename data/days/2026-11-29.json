@@ -14,13 +14,19 @@
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-29",
       "category": "industry",
-      "score": 23,
+      "score": 23.3,
       "metrics": {
-        "points": 108,
-        "comments": 95
+        "points": 112,
+        "comments": 97
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50688934",
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "Perplexity 和 Cloudflare 的决策模型被认为存在中国偏见。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "vnkeeoyvtw",
@@ -37,7 +43,14 @@
       "day": "2026-11-29",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "印度 AI 编程工具 Rocket 宣布关闭",
+        "summary": "Rocket 是 Lovable 和 Replit 的竞争对手，因融资失败面临资金短缺。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "1kjuzlf74hu",
@@ -118,11 +131,17 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 563,
-        "comments": 365
+        "points": 595,
+        "comments": 373
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50687973",
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "用户因使用 Gemini 账号被封。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:39.613Z"
+      }
     },
     {
       "id": "a1pp4cx53h",
@@ -137,9 +156,16 @@
       "publishedAt": "2026-11-29T14:00:22.000Z",
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-29",
-      "category": "industry",
+      "category": "paper",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "哲学家称 AI 意识论点荒谬",
+        "summary": "Thomas Nagel 认为将意识归因于 AI 系统是荒谬的，并批评 Anthropic 对 Claude 的关怀。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "18xa5hjm9tw",
@@ -317,7 +343,14 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "AI 购物代理在黑色星期五花费超 1 万美元",
+        "summary": "Stripe 数据显示，AI 购物代理在黑色星期五的交易量大幅上升。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "1oxtc5xjyv2",
@@ -335,10 +368,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 35.6,
+      "score": 35.8,
       "metrics": {
-        "points": 618,
-        "comments": 299
+        "points": 662,
+        "comments": 319
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50686688",
       "ai": {
@@ -362,9 +395,16 @@
       "publishedAt": "2026-11-29T10:14:12.000Z",
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-29",
-      "category": "industry",
-      "score": 15,
-      "aiAttempts": 1
+      "category": "model",
+      "score": 21,
+      "aiAttempts": 1,
+      "ai": {
+        "title": "GPT-6.2 Astra 历史谜题耗时 22 分钟",
+        "summary": "GPT-6.2 Astra 在 22 分钟内解决了困扰历史学家多年的谜题。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "17db5o7jqil",
@@ -384,7 +424,14 @@
         "AI 编程"
       ],
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "业余天文学家用 OpenAI Codex 寻找系外行星",
+        "summary": "业余天文学家利用 OpenAI 工具在旧 NASA 数据中发现可能的系外行星。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
     },
     {
       "id": "26khkwg6gj4",
@@ -547,12 +594,30 @@
       "keywords": [
         "语音"
       ],
-      "score": 22,
+      "score": 30,
       "ai": {
         "summary": "腾讯将于 11 月 30 日发布 AI 原生语音助手 Chatterfly。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:06:31.671Z"
+      },
+      "related": [
+        {
+          "id": "e3mkvaged5",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4092456360837892",
+          "title": "腾讯推出Chatterfly：为何单独做一款语音助手？",
+          "publishedAt": "2026-11-30T16:25:16.452Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-29T07:40:32.000Z"
       }
     },
     {
@@ -885,6 +950,24 @@
       "dupOf": "17u8of1em1d"
     },
     {
+      "id": "16yckjj658d",
+      "key": "url:infoq.cn/article/K7VIeR6Zx9TtE019AlYH",
+      "title": "Agent 的快思考与慢思考：决策模型如何加速响应 ｜ 技术实践",
+      "url": "https://www.infoq.cn/article/K7VIeR6Zx9TtE019AlYH?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-29T04:00:00.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-11-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
       "id": "20ejjskwlg0",
       "key": "url:qbitai.com/2026/11/513611.html",
       "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
@@ -1121,9 +1204,9 @@
       "firstSeenAt": "2026-11-29T13:03:53.814Z",
       "day": "2026-11-29",
       "category": "paper",
-      "score": 21.8,
+      "score": 22,
       "metrics": {
-        "points": 120,
+        "points": 124,
         "comments": 25
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50681474",

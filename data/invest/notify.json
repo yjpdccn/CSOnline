@@ -1,19 +1,9 @@
 {
   "sent": {
-    "alert:move:a500:2026-11-27": {
-      "hash": "move:a500:2026-11-27",
-      "label": "中证A500 11月27日上涨 5.2%",
-      "kind": "event"
-    },
-    "alert:move:csi300:2026-11-27": {
-      "hash": "move:csi300:2026-11-27",
-      "label": "沪深300 11月27日上涨 4.2%",
-      "kind": "event"
-    },
-    "alert:policy:1rn6olw5t57": {
-      "hash": "policy:1rn6olw5t57",
-      "label": "中国人民银行发布《中国金融稳定报告（2026）》",
-      "kind": "event"
+    "alert:monthly:2026-12": {
+      "hash": "monthly:2026-12",
+      "label": "12月定投扣款核对",
+      "kind": "reminder"
     },
     "alert:replace:008702:008701": {
       "hash": "replace:008702:008701",
@@ -54,14 +44,9 @@
       "hash": "replace:000218:008701",
       "label": "B组 · 国泰黄金ETF联接A（000218）",
       "kind": "suggestion"
-    },
-    "fees:2026-11": {
-      "hash": "fees:2026-11",
-      "label": "费率小建议",
-      "kind": "reminder"
     }
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-11-28T04:44:30.684Z"
+  "lastSentAt": "2026-12-01T00:02:36.578Z"
 }

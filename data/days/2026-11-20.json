@@ -2499,16 +2499,8 @@
       "firstSeenAt": "2026-11-21T03:58:30.074Z",
       "day": "2026-11-20",
       "category": "opensource",
-      "score": 64,
+      "score": 56.1,
       "related": [
-        {
-          "id": "2cb7wjjlzgo",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "title": "thinkingmachines/Inkling-2-Mini",
-          "publishedAt": "2026-11-17T00:26:57.000Z"
-        },
         {
           "id": "20d2qaol6bg",
           "sourceId": "the-decoder",
@@ -2535,15 +2527,15 @@
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 4,
         "sources": [
           "hf-blog",
-          "hf-models",
-          "the-decoder"
+          "the-decoder",
+          "hf-models"
         ],
-        "firstPublishedAt": "2026-11-17T00:26:57.000Z",
+        "firstPublishedAt": "2026-11-20T00:00:00.000Z",
         "metrics": {
-          "likes": 5486
+          "likes": 307
         }
       },
       "ai": {
@@ -3086,7 +3078,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 75614,
+        "stars": 76195,
         "starsToday": 1141
       },
       "ai": {
@@ -3118,7 +3110,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 9262,
+        "stars": 9771,
         "starsToday": 936
       },
       "ai": {
@@ -3146,7 +3138,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 18813,
+        "stars": 19413,
         "starsToday": 983
       },
       "ai": {
@@ -3471,25 +3463,7 @@
         "Agent",
         "本地部署"
       ],
-      "score": 38,
-      "related": [
-        {
-          "id": "ya2r0ixv2w",
-          "sourceId": "reddit-localllama",
-          "sourceName": "r/LocalLLaMA",
-          "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxxs0a/small_gemma_4_tokenizers_were_recently_updated_by/",
-          "title": "Small Gemma 4 tokenizers were recently updated by Google - fix for an issue that caused nonsense output when encountering certain tokens",
-          "publishedAt": "2026-11-16T18:55:18.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "google-dev",
-          "reddit-localllama"
-        ],
-        "firstPublishedAt": "2026-11-16T18:55:18.000Z"
-      },
+      "score": 30,
       "ai": {
         "title": "使用 Tunix 和 Gemma 4 在 Google TPUs 上进行多轮强…",
         "summary": "开发者利用 Tunix 和 Gemma 4 在 Cloud TPUs 上训练多轮工具使用型 LLM Agent。",

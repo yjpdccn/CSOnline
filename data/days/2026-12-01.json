@@ -1,0 +1,661 @@
+{
+  "day": "2026-12-01",
+  "items": [
+    {
+      "id": "1kc2zuxf4vw",
+      "key": "url:36kr.com/newsflashes/4092900420190978",
+      "title": "SpaceX据悉计划使用布鲁姆能源的燃料电池系统为德克萨斯州AI数据中心供电",
+      "url": "https://36kr.com/newsflashes/4092900420190978",
+      "excerpt": "根据一份提交给美国德克萨斯州空气质量监管部门的文件，SpaceX计划在其位于德克萨斯州的“星际基地”（Starbase）使用布鲁姆能源公司（Bloom Energy）的燃料电池系统，为一座大型人工智能（AI）数据中心供电。根据11月13日向德克萨斯州环境质量委员会（TCEQ）提交的该数据中心空气质量许可申请，计划安装的系统发电能力约为4.3吉瓦（GW）。（新浪财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:59:30.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "SpaceX 计划使用布鲁姆能源的燃料电池系统为德克萨斯州 AI 数据中心供电。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
+    },
+    {
+      "id": "zlhjkfblb5",
+      "key": "url:36kr.com/newsflashes/4092893325509378",
+      "title": "OpenAI限制对破解加密技术的相关研究",
+      "url": "https://36kr.com/newsflashes/4092893325509378",
+      "excerpt": "据报道，OpenAI首席研究官Mark Chen近日告诉公司研究人员，停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。Mark Chen提醒员工，公司需要“谨慎行事”。他表示，一旦在加密技术领域取得突破，其造成的冲击可能比近期多个网站紧急修复的安全漏洞更加严重，甚至可能“让整个互联网陷入瘫痪”。（财联社）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:55:20.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI 限制对破解加密技术的相关研究。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
+    },
+    {
+      "id": "28fk2ar0gig",
+      "key": "url:36kr.com/newsflashes/4092352831324673",
+      "title": "10天8板全筑股份：自11月17日起10个交易日累计涨幅97.73%，12月1日起停牌核查",
+      "url": "https://36kr.com/newsflashes/4092352831324673",
+      "excerpt": "36氪获悉，全筑股份公告，公司股价自2026年11月17日以来，10个交易日内累计8个涨停，累计涨幅约97.73%，触及3次涨幅异动。公司股票于11月26日、27日和30日连续三个交易日内日收盘价格涨幅偏离值累计达20%，截至11月30日已连续五个交易日涨停。为维护投资者利益，公司股票将于12月1日开市起停牌，自披露核查公告后复牌。公司前期设立子公司华芯全筑智源（上海）科技有限公司，该子公司不涉及光刻机业务，尚未开展业务，也未有实质性的技术和资源储备。公司前期设立子公司云阙智算（苏州）物联科技有限公司，该子公司不涉及算力租赁业务，主要提供系统运维服务，…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:26:25.610Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "全筑股份股价连续涨停，公司宣布停牌核查。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
+    },
+    {
+      "id": "dx00ixu7ut",
+      "key": "url:36kr.com/newsflashes/4092863369904646",
+      "title": "Anthropic发布格密码学研究论文，称尚未对现实安全系统构成威胁",
+      "url": "https://36kr.com/newsflashes/4092863369904646",
+      "excerpt": "当地时间11月30日，Anthropic宣布发布一系列关于格密码学的理论研究论文，相关成果由尚未公开的Claude模型辅助发现。研究提出一种量子算法，理论上可比现有方法更快地解决部分结构化格问题，涉及后量子密码标准ML-KEM和ML-DSA所依赖的数学基础，但仅适用于远大于现实应用的密钥规模。对于当前实际使用的密钥规模，该算法仍远慢于已有方法，无法对广泛部署的安全系统构成实际威胁。Anthropic表示，研究降低了其对结构化格长期安全性的信心，但认为ML-KEM和ML-DSA仍是目前最强的公钥密码算法之一。与此同时，另外三篇论文提高了其对非结构化格安全…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:15:55.292Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 22,
+      "ai": {
+        "summary": "Anthropic 发布格密码学研究论文，称尚未对现实安全系统构成威胁。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      },
+      "dupOf": "1ip0wejtie8"
+    },
+    {
+      "id": "2epcoz5y72k",
+      "key": "url:36kr.com/newsflashes/4092347167605505",
+      "title": "Anthropic CEO：自研下一代大模型主动推迟预训练六周",
+      "url": "https://36kr.com/newsflashes/4092347167605505",
+      "excerpt": "Anthropic首席执行官达里奥·阿莫代（Dario Amodei）近日发布《我们必须把控前沿节奏2》，延续此前AI“控速”主张，抛出前沿AI监管立法五大核心原则，同时披露公司一系列自愿落地的安全举措，其中包括将下一代前沿模型预训练至少延后六周，优先加固对齐能力与模型权重安全防护。（新浪财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:14:39.199Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "Anthropic CEO 推迟下一代大模型预训练六周。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      }
+    },
+    {
+      "id": "1qyg0b8jj1w",
+      "key": "url:36kr.com/newsflashes/4092344779473409",
+      "title": "苹果与多家新闻机构合作，为Siri AI提供内容支撑",
+      "url": "https://36kr.com/newsflashes/4092344779473409",
+      "excerpt": "11月30日，苹果宣布与美联社、《卫报》、英国广播公司、《华盛顿邮报》等多家新闻机构达成商业合作，将过往报道与实时新闻内容接入Siri AI的知识库回答中。（界面）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T23:10:14.876Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 34,
+      "ai": {
+        "summary": "苹果与多家新闻机构合作，为 Siri AI 提供内容支撑。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:04:54.196Z"
+      },
+      "related": [
+        {
+          "id": "5l370y4bl4",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "title": "Apple 与新闻出版商合作提升 Siri AI",
+          "publishedAt": "2026-11-30T15:05:53.000Z"
+        },
+        {
+          "id": "1phma3c8dxi",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "publishedAt": "2026-11-30T15:15:41.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "36kr-flash",
+          "techcrunch-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-11-30T15:05:53.000Z"
+      }
+    },
+    {
+      "id": "1c7taih9k8a",
+      "key": "url:theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "excerpt": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T23:06:28.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "神秘网络安全论文引发 AI 界恐慌",
+        "summary": "Anthropic 员工发布的关于格密码学事件审查组的神秘网站引发行业关注。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "15q6o7r9aet",
+      "key": "url:cirg.org/statements/1?dedupe=",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T22:55:32.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 25.4,
+      "metrics": {
+        "points": 161,
+        "comments": 90
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707834",
+      "ai": {
+        "title": "Anthropic 关于格密码学的初步评估",
+        "summary": "对 Anthropic 关于格密码学（CIRG）的发现进行初步评估。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      },
+      "dupOf": "1ip0wejtie8"
+    },
+    {
+      "id": "1mzq22u99ac",
+      "key": "url:huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 开源生态秋季报告",
+        "summary": "Hugging Face 发布 2026 年秋季开源生态报告。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "2g9kvrxwixq",
+      "key": "url:techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 呼吁放缓 AI 发展",
+        "summary": "OpenAI 呼吁对超级智能的发展设定限制，但未提出政府监管方案。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1ze7fpbtd0f",
+      "key": "url:theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "excerpt": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"s…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T20:32:52.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "SAT 考生数据泄露事件与 AI",
+        "summary": "College Board 称 SAT 考生数据泄露可能涉及 AI 辅助攻击。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1dofys5ygr9",
+      "key": "url:techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "excerpt": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T20:09:28.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "OpenAI 最新模型破解历史谜题",
+        "summary": "OpenAI 最新模型成功破解了一幅匿名 1808 年素描本的作者身份。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1y3o83tzf29",
+      "key": "url:the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+      "excerpt": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW an…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T20:00:35.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 15,
+      "ai": {
+        "title": "SpaceXSI 将 Cursor 整合进 Grok Build",
+        "summary": "SpaceXSI 将 Cursor 及其 AI 编码工具整合进新的 Grok Build 品牌。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "4vprx66t6b",
+      "key": "url:simonwillison.net/2026/Nov/30/week-progress",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visu…",
+      "lang": "en",
+      "sourceId": "simonw",
+      "sourceName": "Simon Willison",
+      "sourceGroup": "blogger",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 14,
+      "ai": {
+        "title": "Anthropic 订阅额度可视化工具",
+        "summary": "开发者制作工具可视化 Anthropic 订阅额度使用情况。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "adqrwwkv0k",
+      "key": "url:crowdgpt.net/",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T19:48:01.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "score": 28.8,
+      "metrics": {
+        "points": 256,
+        "comments": 98
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50705136",
+      "ai": {
+        "title": "CrowdGPT：协作训练的 AI",
+        "summary": "介绍 CrowdGPT 这一通过协作方式训练的 AI 项目。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1w641qeasq8",
+      "key": "url:the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity",
+      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+      "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+      "excerpt": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T19:38:08.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 倾向于放弃超级智能",
+        "summary": "OpenAI 表示宁愿放弃超级智能，也不愿构建可能失控的超级智能。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "rgkzt10ne5",
+      "key": "url:theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "excerpt": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In th…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T19:14:07.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "dupOf": "1al0vwvxn2s"
+    },
+    {
+      "id": "1yt2zlj31x2",
+      "key": "url:the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers",
+      "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+      "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+      "excerpt": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now. The article Anthropic reportedly used Cla…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T19:10:31.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 用 Claude 发现加密漏洞",
+        "summary": "Anthropic 的 Claude 发现了用于抗量子计算的格密码学加密中的漏洞。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "eleza0xgm7",
+      "key": "url:careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T18:11:45.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 26.8,
+      "metrics": {
+        "points": 168,
+        "comments": 155
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50703563",
+      "ai": {
+        "title": "DoorDash 将 LLM 搜索成本降低 98%",
+        "summary": "DoorDash 宣称通过优化将 LLM 搜索成本降低 98%，同时保持准确率。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1ta9kmxq62j",
+      "key": "url:microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "excerpt": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findi…",
+      "lang": "en",
+      "sourceId": "microsoft-research",
+      "sourceName": "Microsoft Research",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T17:00:54.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "AI 模型“遗忘”测试：信息真的消失了吗？",
+        "summary": "微软研究通过改变提问方式发现，标准测试可能无法准确反映 AI 模型是否真正“遗忘”了信息。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "l1of2johnn",
+      "key": "url:blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "lang": "en",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 30,
+      "ai": {
+        "title": "Agent 如何重塑软件工程",
+        "summary": "Google 分享了自主 Agent 和 Gemini 4 如何改变日常软件工程工作。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "zoekc1rbv1",
+      "key": "url:developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips",
+      "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "excerpt": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP…",
+      "lang": "en",
+      "sourceId": "google-dev",
+      "sourceName": "Google 开发者博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "在 Ironwood 上测试 MoE 模型训练：扩展至 8K 芯片",
+        "summary": "文章介绍如何使用 MaxText 和 JAX 在 8,192 个 Ironwood 芯片上扩展 DeepSeek-V3 等混合专家模型。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "23j3crmih4m",
+      "key": "url:techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "AI 驱动的化学发现指向“外星科学”",
+        "summary": "Google 和 Molecule.one 利用 AI 发现商业相关化学反应，展示自动化实验室的潜力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "18xf5ceeaem",
+      "key": "url:techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "Google 回收有争议的 AI 训练政策",
+        "summary": "在消费者倡导者和法律调查的压力下，Google 收回其有争议的 AI 训练政策。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "e3mkvaged5",
+      "key": "url:36kr.com/p/4092456360837892",
+      "title": "腾讯推出Chatterfly：为何单独做一款语音助手？",
+      "url": "https://36kr.com/p/4092456360837892",
+      "excerpt": "超3万人参与内测，国内收费模式待定",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-11-30T16:25:16.452Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22,
+      "dupOf": "aadcow7da6"
+    },
+    {
+      "id": "28ymzh557wy",
+      "key": "url:huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "score": 34,
+      "ai": {
+        "title": "Olmicro：开源的高效小模型",
+        "summary": "Hugging Face 推出名为 Olmicro 的高效小模型，强调开源构建。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    },
+    {
+      "id": "1d3n5l69a41",
+      "key": "url:techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "firstSeenAt": "2026-12-01T00:02:36.578Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "Nvidia 加强芯片管控",
+        "summary": "Nvidia 通过新招聘和追踪要求收紧芯片控制，以打击走私和非法转移。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-01T00:03:44.330Z"
+      }
+    }
+  ]
+}
