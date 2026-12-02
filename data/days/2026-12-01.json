@@ -2,6 +2,467 @@
   "day": "2026-12-01",
   "items": [
     {
+      "id": "dwifxc8k89",
+      "key": "url:huggingface.co/blog/allenai/dr-tulu2",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 34,
+      "ai": {
+        "title": "DR Tulu 2：开源深度研究代理",
+        "summary": "DR Tulu 2 在多样化模拟环境中训练，用于深度研究。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "4aisc3xxc5",
+      "key": "url:huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "score": 30,
+      "ai": {
+        "title": "VAKRA 教会 CUGA 配置工程",
+        "summary": "VAKRA 项目分享了配置工程的经验。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "g3tqeos",
+      "key": "url:weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T15:41:50.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 467,
+        "comments": 346
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50716345",
+      "ai": {
+        "title": "Anthropic 在一年中最忙的一周暂停服务",
+        "summary": "Anthropic 在业务高峰期暂停服务，具体原因不明。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "7i723di0he",
+      "key": "url:theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "excerpt": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns p…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T15:21:28.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "bc662tkdxi",
+      "key": "url:techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "excerpt": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T15:10:22.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "j7rthjakgb",
+      "key": "url:qbitai.com/2026/12/514312.html",
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "excerpt": "“造车不是主要瓶颈了”",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T15:03:19.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
+      "id": "z2e6om43is",
+      "key": "url:theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "excerpt": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, bui…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T14:55:32.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 19
+    },
+    {
+      "id": "1i6e1s01v71",
+      "key": "url:techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "excerpt": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "1hydt0q4oi5",
+      "key": "url:qbitai.com/2026/12/514272.html",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "excerpt": "技术红利正在向建模之外的制作链条扩散。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T13:33:08.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1qihjq6wnix",
+      "key": "url:the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss",
+      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "excerpt": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 bil…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T13:29:36.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "u2vma6lsch",
+      "key": "url:geekpark.net/news/374752",
+      "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+      "url": "http://www.geekpark.net/news/374752",
+      "excerpt": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年 1 月。 同一天，OpenAI CEO Sam Altman 等人也联名发文，主张超级智能比人聪明多少应该有上限。 Anthropic 点名要限的这种自进化，另一个名字叫递归自我改进，缩写是…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T13:28:22.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "5irrpbdv2n",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4093621832794885",
+          "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+          "publishedAt": "2026-12-02T00:06:43.268Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "geekpark",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-01T13:28:22.000Z"
+      }
+    },
+    {
+      "id": "digjf0m0o1",
+      "key": "url:36kr.com/p/4093614174503683",
+      "title": "“初级工程师才是现在最惨的！” 98% 代码已由AI代写，Simon Willison挑明残酷真相：程序员在新时代更累了，数学界更惨",
+      "url": "https://36kr.com/p/4093614174503683",
+      "excerpt": "站在一屋子一千名（湾区）工程师面前，几乎找不到还在手动敲大量代码的人。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T13:08:51.922Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18,
+      "related": [
+        {
+          "id": "1d6at9xo9p7",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4094454943580681",
+          "title": "“初级工程师才是现在最惨的！” 98% 代码已由 AI 代写，Simon Willison 挑明残酷真相：程序员在新时代更累了，数学界更惨",
+          "publishedAt": "2026-12-02T04:40:46.457Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-01T13:08:51.922Z"
+      }
+    },
+    {
+      "id": "16y8ar8yzf2",
+      "key": "url:36kr.com/p/4093491524654727",
+      "title": "从帮手到对手，用AI工作后，我们变“蠢”了吗？",
+      "url": "https://36kr.com/p/4093491524654727",
+      "excerpt": "文章探讨AI时代企业与劳动者的复杂博弈",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T13:06:42.644Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "thwl7l99aw",
+      "key": "url:36kr.com/p/4093472187979398",
+      "title": "美国巨头“摔杯为号”，同意推迟模型训练，人类应该拿回AI的控制权了",
+      "url": "https://36kr.com/p/4093472187979398",
+      "excerpt": "下一代模型预训练将推迟至明年1月",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T13:05:55.680Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1oj0zp70y8j",
+      "key": "url:36kr.com/p/4093459671766914",
+      "title": "AI办公，谁是第一？",
+      "url": "https://36kr.com/p/4093459671766914",
+      "excerpt": "第一名，也是一门生意。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T12:58:17.985Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1wjem7w3jid",
+      "key": "url:36kr.com/p/4093521064646272",
+      "title": "作业帮的海外“男友工厂”",
+      "url": "https://36kr.com/p/4093521064646272",
+      "excerpt": "从搜题到造梦，作业帮的AI新副本。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T12:52:16.356Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1upu7fiyh71",
+      "key": "url:the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral",
+      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+      "excerpt": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T12:31:34.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 19
+    },
+    {
+      "id": "2fqivpep3vv",
+      "key": "url:the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously",
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "excerpt": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder.",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T12:28:12.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 15
+    },
+    {
+      "id": "1z8kw03ym7",
+      "key": "url:lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T12:13:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "score": 29,
+      "metrics": {
+        "points": 218,
+        "comments": 184
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50713966",
+      "ai": {
+        "title": "Squashfs 修复大量 AI 相关问题",
+        "summary": "Squashfs 项目修复了 AI 相关的代码和风格问题。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "1nyhscp5khw",
+      "key": "url:geekpark.net/news/374751",
+      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "url": "http://www.geekpark.net/news/374751",
+      "excerpt": "作者｜ Moonshot 编辑｜郑玄 这是我第三次体验 AI 视频创作工具 LibTV，这一次，我拿它来玩梗了。 第一次体验 LibTV 时，我花了不少时间研究它的无限画布，琢磨不同模型、素材和节点之间如何协作。后来 LibTV 上线了 Agent，我又尝试全程只用自然语言，和 AI 一起做短片。 12 月 1 日，LibTV 正式推出了 APP，这次的 Slogan 是「无限画布，装进口袋！」 下载 APP 后，我没想过要做什么正经的创作项目，反而用手机做了不少抽象的 GTA 二创视频。 这一次，我真的觉得 LibTV「好玩」起来了。 01 做 AI…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T12:01:09.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "multimodal",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "sr4qoj3shf",
+      "key": "url:mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-01T12:00:23.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 30,
+      "ai": {
+        "title": "Voxtral Transcribe 3：转录技术突破",
+        "summary": "Voxtral Transcribe 3 支持超 50 种语言，实现实时转录。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "nrwn7f05u7",
+      "key": "url:theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "excerpt": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-01T11:48:41.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "26s9iwjw6un",
+      "key": "gh:paipiange/uncensored-nsfw-ai-zh",
+      "title": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "excerpt": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T11:45:03.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 17.4,
+      "metrics": {
+        "stars": 542
+      }
+    },
+    {
       "id": "bsjcua0zmt",
       "key": "url:36kr.com/p/4093482907534085",
       "title": "220万美元买下父母旅行社，他用AI爆改婚礼生意",
@@ -21,6 +482,37 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T11:51:05.696Z"
+      }
+    },
+    {
+      "id": "hqnx9uzras",
+      "key": "url:draftmux.raine.dev/",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T11:29:50.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 27.2,
+      "metrics": {
+        "points": 206,
+        "comments": 96
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50713581",
+      "ai": {
+        "title": "Show HN：代码代理文本润色 GUI",
+        "summary": "开发者展示工具，用于润色代码代理生成的文本。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-02T08:56:03.908Z"
       }
     },
     {
@@ -242,6 +734,26 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-01T11:51:05.696Z"
       }
+    },
+    {
+      "id": "2q0ozk6zf7",
+      "key": "url:leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
+      "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+      "url": "https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
+      "excerpt": "图注：树根科技平衡重无人叉车亮相上海宝马展 好家伙，这么猛了吗？ 走进三一重起宁乡产业园的起重机臂架焊接车间，弧光闪烁、火花四溅，几台机械臂正忙着焊接大型金属构件。 这可是个技术活儿。以往，老师傅得穿着厚重的防护装备，紧盯熔池，凭借多年积累的经验不断调整手上的动作。 如今，机器人也练出了这套本事，能像老师傅一样「边看、边判断、边调整」。 上岗近一年，已经实打实地干了不少活儿——累计焊接 7.2 万米，探伤合格率超 99%，要知道人工合格率才85%左右。 图注：智能焊接机器人所在的产线 车间之外，AI 也派上了用场。 在南部某省运河疏浚工程施工现场，挖掘…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T10:30:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "dupOf": "n62evyw2e9"
     },
     {
       "id": "1i0n0tjn0f4",
@@ -543,6 +1055,41 @@
       }
     },
     {
+      "id": "jgtkendwkp",
+      "key": "url:leiphone.com/category/transportation/smEWOSnOltaYHI4V.html",
+      "title": "地平线HSD的三年：一群人的绝地突围，和苏箐的证明之战",
+      "url": "https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html",
+      "excerpt": "编者按： 中国智能驾驶的十年创新史，绕不开两个名字：地平线和Momenta。 2015年，余凯带着百度IDL那批做深度学习的人出来，决定去做芯片；2016年9月，曹旭东、夏炎从商汤出来，决定去做算法。 两拨人事出一源——都是2012年AlexNet之后，中国最早一批把深度学习当真的人。 十年过去，这两家公司成了这个行业里绕不开的两个坐标：地平线把征程系列做成了中国智驾的算力底座，是继Mobileye、英伟达之后全球第三家规模化供应智驾芯片的厂家；Momenta从算法起家，把城区NOA做成了Tier 1里最硬的一张牌。 这是一对相爱相杀的对手，也是中国智…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T09:58:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "kmpea7688y",
+      "key": "url:leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+      "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
+      "url": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+      "excerpt": "在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？ 检验检测或许是一个。 这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错。 过去几年，检验检测行业并非没有尝试过自动化。许多客户最初希望把实验室改造成工厂流水线，后来发现行不通：第三方检测一天要测二三十种样品，多的上百种，属于“重人力”“可替代”的行业。 这是前地平线、爱芯元智高管龚惠民看到的机会。 2026年9月…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-01T09:46:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
       "id": "ko8vo82qin",
       "key": "url:qbitai.com/2026/12/514193.html",
       "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
@@ -573,12 +1120,30 @@
       "firstSeenAt": "2026-12-01T11:46:51.290Z",
       "day": "2026-12-01",
       "category": "opensource",
-      "score": 22,
+      "score": 30,
       "ai": {
         "summary": "百度开源新作，将 GPT-6.2 级视觉能力塞进 0.5B 模型。",
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T11:50:06.656Z"
+      },
+      "related": [
+        {
+          "id": "1rhr2emjgd8",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4094426618839554",
+          "title": "刚刚，OpenAI全新GPT-6.2登场",
+          "publishedAt": "2026-12-02T03:13:17.830Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-01T09:25:58.000Z"
       }
     },
     {
@@ -775,7 +1340,25 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1rfsvlk9nbw",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/AMagQR0OG5ktWENMNg1R?utm_source=rss&utm_medium=article",
+          "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+          "publishedAt": "2026-12-02T02:28:44.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-01T07:43:56.070Z"
+      }
     },
     {
       "id": "21uynv91ifw",
@@ -1111,10 +1694,18 @@
           "url": "https://36kr.com/p/4093061401543169",
           "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
           "publishedAt": "2026-12-01T02:51:01.288Z"
+        },
+        {
+          "id": "1n1hzya7e17",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4094383002829319",
+          "title": "ChatGPT发布4周年，世界“天翻地覆”",
+          "publishedAt": "2026-12-02T01:26:49.469Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "geekpark",
           "36kr-ai"
@@ -1491,10 +2082,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 25,
+      "score": 29.4,
       "metrics": {
-        "points": 183,
-        "comments": 41
+        "points": 311,
+        "comments": 62
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50710269",
       "ai": {
@@ -2117,10 +2708,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "论文提出 Paintress 代码条件世界模型，结合几何代理与图像渲染。",
+        "title": "Eidetic Code 世界模型",
+        "summary": "论文提出 Paintress 模型，结合可执行几何代理。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T11:49:01.886Z"
+        "at": "2026-12-02T08:56:03.908Z"
       }
     },
     {
@@ -2207,10 +2799,59 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "论文提出分层循环记忆机制，提升视觉 Transformer 的视频识别能力。",
+        "title": "原生可扩展记忆模型",
+        "summary": "论文提出分层循环记忆机制，提升视频识别准确率。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-01T11:49:01.886Z"
+        "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "2byckaefagh",
+      "key": "arxiv:2611.41434",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "url": "https://huggingface.co/papers/2611.41434",
+      "excerpt": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizo…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 24.7,
+      "metrics": {
+        "upvotes": 88,
+        "comments": 2
+      }
+    },
+    {
+      "id": "214k868vv8q",
+      "key": "arxiv:2611.37452",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "excerpt": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning improves both reliance and accuracy.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "推理模型"
+      ],
+      "score": 23.5,
+      "metrics": {
+        "upvotes": 73,
+        "comments": 4
       }
     },
     {
@@ -2227,12 +2868,30 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-12-01",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "SpaceX 计划使用布鲁姆能源的燃料电池系统为德克萨斯州 AI 数据中心供电。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:54.196Z"
+      },
+      "related": [
+        {
+          "id": "11bb3k6n976",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "title": "SpaceX 计划用 1.3 万个燃料电池为 Starmind 数据中心供电",
+          "publishedAt": "2026-12-01T20:16:23.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-11-30T23:59:30.000Z"
       }
     },
     {
@@ -2475,8 +3134,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 686,
-        "comments": 344
+        "points": 804,
+        "comments": 436
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50707834",
       "dupOf": "1ip0wejtie8"
@@ -2494,10 +3153,10 @@
       "firstSeenAt": "2026-12-01T11:46:51.290Z",
       "day": "2026-12-01",
       "category": "opensource",
-      "score": 26.6,
+      "score": 28.9,
       "metrics": {
-        "points": 197,
-        "comments": 81
+        "points": 258,
+        "comments": 100
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50707490",
       "ai": {
@@ -2665,10 +3324,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-12-01",
       "category": "opensource",
-      "score": 34.5,
+      "score": 35.1,
       "metrics": {
-        "points": 488,
-        "comments": 191
+        "points": 592,
+        "comments": 239
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50705136",
       "ai": {
@@ -2755,10 +3414,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-12-01",
       "category": "industry",
-      "score": 29.3,
+      "score": 30.7,
       "metrics": {
-        "points": 227,
-        "comments": 185
+        "points": 264,
+        "comments": 210
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50703563",
       "ai": {
@@ -2784,12 +3443,35 @@
       "day": "2026-12-01",
       "category": "model",
       "categoryLocked": true,
-      "score": 21.6,
+      "score": 24.3,
       "metrics": {
-        "likes": 117
+        "likes": 217
       },
       "skipLlm": true,
       "dupOf": "29chgwcqphe"
+    },
+    {
+      "id": "cl94gvwk8g",
+      "key": "gh:uplandmiller/claude-code-cli-studio-x64",
+      "title": "uplandmiller/claude-code-cli-studio-x64",
+      "url": "https://github.com/uplandmiller/claude-code-cli-studio-x64",
+      "excerpt": "Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T17:14:24.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 17,
+      "metrics": {
+        "stars": 495
+      }
     },
     {
       "id": "1ta9kmxq62j",

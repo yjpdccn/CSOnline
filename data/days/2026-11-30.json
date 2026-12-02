@@ -71,6 +71,28 @@
       }
     },
     {
+      "id": "259spmdj71q",
+      "key": "url:scottaaronson.blog/?p=10405",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "excerpt": "See alsohttps://twitter.com/justalexoki/status/2127397764250456277https://www.theguardian.com/technology/2026/nov/30/anthropic...",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T15:41:36.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-30",
+      "category": "paper",
+      "score": 36,
+      "metrics": {
+        "points": 558,
+        "comments": 772
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
+      "dupOf": "ymdc80d28i"
+    },
+    {
       "id": "1phma3c8dxi",
       "key": "url:theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
@@ -170,13 +192,31 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "ai": {
         "title": "黄仁勋称 Nvidia 将加强 AI 出口管制合规",
         "summary": "Nvidia CEO 宣布将增强合规流程，阻止被禁国家获取先进芯片。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:39.613Z"
+      },
+      "related": [
+        {
+          "id": "1kwmeqp7rni",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "publishedAt": "2026-12-01T23:45:58.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "verge-ai",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-11-30T15:03:11.000Z"
       }
     },
     {
@@ -193,13 +233,31 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 30,
+      "score": 38,
       "ai": {
         "title": "Google 推出搜索服务历史记录模型训练控制",
         "summary": "Google 推出可拒绝 AI 训练的设置。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:23.047Z"
+      },
+      "related": [
+        {
+          "id": "11q97zlxry7",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "publishedAt": "2026-12-01T22:15:33.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "google-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-11-30T15:00:00.000Z"
       }
     },
     {
@@ -555,10 +613,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "opensource",
-      "score": 34.3,
+      "score": 34.4,
       "metrics": {
-        "points": 513,
-        "comments": 174
+        "points": 529,
+        "comments": 183
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699217",
       "ai": {
@@ -626,10 +684,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "paper",
-      "score": 30.6,
+      "score": 31.4,
       "metrics": {
-        "points": 247,
-        "comments": 248
+        "points": 267,
+        "comments": 282
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699176",
       "aiAttempts": 1,
@@ -730,9 +788,9 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "agent",
-      "score": 25,
+      "score": 25.4,
       "metrics": {
-        "points": 195,
+        "points": 204,
         "comments": 28
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50699057",
@@ -835,8 +893,8 @@
         ],
         "firstPublishedAt": "2026-11-30T12:37:07.651Z",
         "metrics": {
-          "points": 686,
-          "comments": 344
+          "points": 804,
+          "comments": 436
         }
       }
     },
@@ -896,8 +954,8 @@
       "category": "opensource",
       "score": 36,
       "metrics": {
-        "points": 896,
-        "comments": 442
+        "points": 937,
+        "comments": 463
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50698903",
       "aiAttempts": 1,
@@ -924,8 +982,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1072,
-        "comments": 362
+        "points": 1102,
+        "comments": 373
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50698797",
       "dupOf": "17u8of1em1d"
@@ -1996,6 +2054,29 @@
       }
     },
     {
+      "id": "erf7g8b9yy",
+      "key": "gh:rickhayashi296/codex-executor-luau",
+      "title": "rickhayashi296/codex-executor-luau",
+      "url": "https://github.com/rickhayashi296/codex-executor-luau",
+      "excerpt": "Codex Executor Luau, Codex Executor Luau Windows, Codex Executor Luau, Codex Executor",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T04:33:21.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 17.1,
+      "metrics": {
+        "stars": 499
+      }
+    },
+    {
       "id": "1c26go2szrj",
       "key": "url:36kr.com/newsflashes/4091713061042824",
       "title": "腾讯Marvis与铭凡达成系统级预装合作，AI管家成为迷你主机出厂设置",
@@ -2098,6 +2179,26 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-30T04:14:19.725Z"
+      }
+    },
+    {
+      "id": "2a91qz4xycn",
+      "key": "gh:mays69426/oobabooga-webui",
+      "title": "mays69426/oobabooga-webui",
+      "url": "https://github.com/mays69426/oobabooga-webui",
+      "excerpt": "Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T03:35:52.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 16.9,
+      "metrics": {
+        "stars": 482
       }
     },
     {
@@ -2792,9 +2893,9 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "model",
-      "score": 27.9,
+      "score": 28,
       "metrics": {
-        "points": 129,
+        "points": 131,
         "comments": 18
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50694426",
@@ -2921,10 +3022,10 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 31.6,
+      "score": 31.7,
       "metrics": {
-        "points": 286,
-        "comments": 245
+        "points": 289,
+        "comments": 249
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50694304",
       "aiAttempts": 1,
@@ -3406,10 +3507,10 @@
       "firstSeenAt": "2026-11-30T04:13:24.746Z",
       "day": "2026-11-30",
       "category": "agent",
-      "score": 34.6,
+      "score": 34.7,
       "metrics": {
-        "points": 523,
-        "comments": 198
+        "points": 530,
+        "comments": 202
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50693649",
       "aiAttempts": 2,
@@ -3490,7 +3591,7 @@
       "score": 31.3,
       "metrics": {
         "points": 291,
-        "comments": 202
+        "comments": 203
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50692564",
       "aiAttempts": 2,

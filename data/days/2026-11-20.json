@@ -1052,7 +1052,7 @@
       "day": "2026-11-20",
       "category": "industry",
       "score": 18,
-      "dupOf": "11c399ac607"
+      "dupOf": "11pwg8lgzpm"
     },
     {
       "id": "134hpzanyrz",
@@ -2157,8 +2157,41 @@
       "firstSeenAt": "2026-11-20T03:59:11.537Z",
       "day": "2026-11-20",
       "category": "industry",
-      "score": 18,
-      "dupOf": "11c399ac607"
+      "score": 26,
+      "related": [
+        {
+          "id": "d0x3119qja",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4077268679086982",
+          "title": "刚刚，Anthropic 敲钟上市，史上最大 IPO 却让硅谷吵翻了",
+          "publishedAt": "2026-11-19T23:37:32.784Z"
+        },
+        {
+          "id": "1fpt1vtrnqf",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4077584643675013",
+          "title": "抢跑 OpenAI 敲出史上最大 IPO，Anthropic 却惹怒了半个硅谷",
+          "publishedAt": "2026-11-20T10:17:04.694Z"
+        },
+        {
+          "id": "h5ckdkz3k9",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4080938958214279",
+          "title": "史上最大IPO，14位中国年轻人暴富",
+          "publishedAt": "2026-11-22T23:33:54.866Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-11-19T23:37:32.784Z"
+      }
     },
     {
       "id": "dkdx9h14bq",
@@ -2758,7 +2791,7 @@
       "day": "2026-11-20",
       "category": "industry",
       "score": 18,
-      "dupOf": "11c399ac607"
+      "dupOf": "11pwg8lgzpm"
     },
     {
       "id": "w3ofv0v300",
@@ -3086,7 +3119,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 76745,
+        "stars": 77427,
         "starsToday": 1141
       },
       "ai": {
@@ -3118,7 +3151,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 9998,
+        "stars": 10342,
         "starsToday": 936
       },
       "ai": {
@@ -3146,7 +3179,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 19903,
+        "stars": 20559,
         "starsToday": 983
       },
       "ai": {
@@ -3549,7 +3582,7 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-19T19:29:33.117Z"
       },
-      "dupOf": "2b6wnmit9x1"
+      "dupOf": "11c399ac607"
     },
     {
       "id": "1idruc5fg0c",

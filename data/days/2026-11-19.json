@@ -108,7 +108,7 @@
       "day": "2026-11-19",
       "category": "industry",
       "score": 18,
-      "dupOf": "2b6wnmit9x1"
+      "dupOf": "11c399ac607"
     },
     {
       "id": "l2lg47sp78",
@@ -375,7 +375,7 @@
       "day": "2026-11-19",
       "category": "industry",
       "score": 18,
-      "dupOf": "2b6wnmit9x1"
+      "dupOf": "11c399ac607"
     },
     {
       "id": "1nqediejpgt",
@@ -1845,69 +1845,14 @@
       "firstSeenAt": "2026-11-19T19:28:42.947Z",
       "day": "2026-11-19",
       "category": "industry",
-      "score": 59.8,
-      "related": [
-        {
-          "id": "3d6ose6zax",
-          "sourceId": "techcrunch-ai",
-          "sourceName": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-          "title": "Anthropic IPO 定价高于预期",
-          "publishedAt": "2026-11-18T22:11:15.000Z"
-        },
-        {
-          "id": "1drnq5nca23",
-          "sourceId": "36kr-flash",
-          "sourceName": "36氪快讯",
-          "url": "https://36kr.com/newsflashes/4076679384732809",
-          "title": "超过10万名英国散户投资者争相认购Anthropic IPO股票",
-          "publishedAt": "2026-11-19T12:52:43.229Z"
-        },
-        {
-          "id": "13wlo3tdvw9",
-          "sourceId": "36kr-flash",
-          "sourceName": "36氪快讯",
-          "url": "https://36kr.com/newsflashes/4076797734458503",
-          "title": "Anthropic上市首日开盘价预计较IPO发行价高20%",
-          "publishedAt": "2026-11-19T14:53:06.722Z"
-        },
-        {
-          "id": "1pjfg6hhzpk",
-          "sourceId": "techcrunch-ai",
-          "sourceName": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-          "title": "Anthropic 纳斯达克开盘价 111 美元，高于 IPO 价格",
-          "publishedAt": "2026-11-19T16:59:23.000Z"
-        },
-        {
-          "id": "1wrevriioa3",
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50578794",
-          "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-          "publishedAt": "2026-11-20T17:44:01.000Z"
-        }
-      ],
-      "story": {
-        "reports": 6,
-        "sources": [
-          "jiqizhixin",
-          "techcrunch-ai",
-          "36kr-flash",
-          "hackernews"
-        ],
-        "firstPublishedAt": "2026-11-18T22:11:15.000Z",
-        "metrics": {
-          "points": 184,
-          "comments": 187
-        }
-      },
+      "score": 18,
       "ai": {
         "summary": "Anthropic IPO 定价 83 美元/股，投资者疯抢。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-19T19:30:01.017Z"
-      }
+      },
+      "dupOf": "11c399ac607"
     },
     {
       "id": "hd6begbu4a",
@@ -3217,7 +3162,7 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-19T04:14:03.067Z"
       },
-      "dupOf": "2b6wnmit9x1"
+      "dupOf": "11c399ac607"
     },
     {
       "id": "j2ddtsa17w",
@@ -3478,34 +3423,13 @@
       "firstSeenAt": "2026-11-19T04:11:26.145Z",
       "day": "2026-11-19",
       "category": "opensource",
-      "score": 47.9,
+      "score": 30,
       "ai": {
         "title": "DaisyRose-27B 推进后训练效率",
         "summary": "Hugging Face 推出 DaisyRose-27B，提升后训练效率。",
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-11-19T04:14:03.067Z"
-      },
-      "related": [
-        {
-          "id": "23acm0e9awt",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/RadixArk/DaisyRose-27B",
-          "title": "RadixArk/DaisyRose-27B",
-          "publishedAt": "2026-11-18T05:31:35.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "hf-blog",
-          "hf-models"
-        ],
-        "firstPublishedAt": "2026-11-18T05:31:35.000Z",
-        "metrics": {
-          "likes": 292
-        }
       }
     },
     {
@@ -3588,7 +3512,7 @@
       "categoryLocked": true,
       "score": 20.7,
       "metrics": {
-        "stars": 13394,
+        "stars": 13535,
         "starsToday": 246
       },
       "ai": {

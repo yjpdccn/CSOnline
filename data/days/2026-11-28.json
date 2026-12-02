@@ -232,7 +232,7 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 30.5,
+      "score": 46.5,
       "metrics": {
         "points": 323,
         "comments": 99
@@ -244,6 +244,29 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-28T18:54:03.283Z"
+      },
+      "related": [
+        {
+          "id": "k43rjpnrdx",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/Root0ne/gguf-radar",
+          "title": "Root0ne/gguf-radar",
+          "publishedAt": "2026-11-27T16:43:35.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "hackernews",
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-11-27T16:43:35.000Z",
+        "metrics": {
+          "points": 323,
+          "comments": 99,
+          "stars": 600
+        }
       }
     },
     {
@@ -814,8 +837,8 @@
         ],
         "firstPublishedAt": "2026-11-27T08:28:08.000Z",
         "metrics": {
-          "points": 1072,
-          "comments": 362
+          "points": 1102,
+          "comments": 373
         }
       }
     },
@@ -1112,6 +1135,29 @@
       }
     },
     {
+      "id": "1h7fxjcvvsq",
+      "key": "gh:firecrawl/yoji",
+      "title": "firecrawl/yoji",
+      "url": "https://github.com/firecrawl/yoji",
+      "excerpt": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-27T22:17:06.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 16.8,
+      "metrics": {
+        "stars": 475
+      }
+    },
+    {
       "id": "1ekxq1kdkx9",
       "key": "url:oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
@@ -1183,6 +1229,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-28T04:45:53.901Z"
       }
+    },
+    {
+      "id": "15lk2i16jzk",
+      "key": "hf:sliderforthewin/looped-qwen3.8-27b",
+      "title": "sliderforthewin/Looped-Qwen3.8-27B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 176 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-27T19:12:45.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-28",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 23.3,
+      "metrics": {
+        "likes": 176
+      },
+      "skipLlm": true
     },
     {
       "id": "2bdpx8beg6c",
@@ -1257,6 +1324,30 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-27T19:56:22.876Z"
       }
+    },
+    {
+      "id": "k43rjpnrdx",
+      "key": "gh:root0ne/gguf-radar",
+      "title": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "excerpt": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-27T16:43:35.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "开源模型"
+      ],
+      "score": 17.9,
+      "metrics": {
+        "stars": 600
+      },
+      "dupOf": "2cjzf7hbm4p"
     },
     {
       "id": "23xkj4hadmu",

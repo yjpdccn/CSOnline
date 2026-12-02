@@ -53,6 +53,31 @@
       }
     },
     {
+      "id": "169d95xl82z",
+      "key": "gh:mocasus/unprompted",
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "excerpt": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-29T15:09:21.000Z",
+      "firstSeenAt": "2026-12-02T08:54:46.445Z",
+      "day": "2026-11-29",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "MCP",
+        "AI 编程"
+      ],
+      "score": 17.2,
+      "metrics": {
+        "stars": 513
+      }
+    },
+    {
       "id": "1kjuzlf74hu",
       "key": "url:qbitai.com/2026/11/513767.html",
       "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
@@ -544,12 +569,30 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "树根科技在起重机焊接车间展示智能焊接机器人。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-11-29T13:06:31.671Z"
+      },
+      "related": [
+        {
+          "id": "2q0ozk6zf7",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/ar4D2DhEJUfWqH1T.html",
+          "title": "既做智能体又造机器人，树根科技在下一盘什么棋？",
+          "publishedAt": "2026-12-01T10:30:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-11-29T07:48:00.000Z"
       }
     },
     {
@@ -1350,14 +1393,26 @@
       "firstSeenAt": "2026-11-28T18:53:29.395Z",
       "day": "2026-11-29",
       "category": "model",
-      "score": 20,
+      "score": 44.7,
       "ai": {
         "title": "代码驱动的 AI 图像生成更实用",
         "summary": "前沿大模型在视觉推理和创意设计上表现优于传统图像模型。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-11-28T18:54:03.283Z"
-      }
+      },
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50724017"
+        }
+      ],
+      "metrics": {
+        "points": 187,
+        "comments": 105
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50724017"
     }
   ]
 }
