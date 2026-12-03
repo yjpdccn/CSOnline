@@ -2,6 +2,428 @@
   "day": "2026-12-02",
   "items": [
     {
+      "id": "1ugnxv4ko8x",
+      "key": "url:huggingface.co/blog/allenai/molmoweb2",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T15:59:23.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 34
+    },
+    {
+      "id": "1tcqivnn695",
+      "key": "url:nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T15:41:51.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 40,
+      "metrics": {
+        "points": 503,
+        "comments": 1420
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730556",
+      "dupOf": "juvv11jnqy"
+    },
+    {
+      "id": "ltjxptislr",
+      "key": "url:huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T15:06:47.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "qiz2jysvvm",
+      "key": "url:gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T14:48:05.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 30.1,
+      "metrics": {
+        "points": 230,
+        "comments": 254
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50729675"
+    },
+    {
+      "id": "1tcua5zt6mr",
+      "key": "url:the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers",
+      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "excerpt": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article Ope…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T14:43:22.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "mq42aowo7r",
+      "key": "url:techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T14:35:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "dupOf": "1220mbjntzv"
+    },
+    {
+      "id": "1vxnkrwa772",
+      "key": "url:eugenrochko.com/robots",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T14:34:39.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 486,
+        "comments": 697
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50729515"
+    },
+    {
+      "id": "1zqe59zkczt",
+      "key": "url:jiqizhixin.com/articles/2026-12-02-15",
+      "title": "openPangu首发昇腾950低精度训练，全面解锁国产算力潜力",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-02-15",
+      "excerpt": "编辑｜陈陈、Panda国产大模型与国产算力的协同，正在从模型适配走向生产级验证。就在昨晚，DeepSeek 正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码，覆盖核心算子、通信与内存管理、推理流程和任务调度等关键环节。更值得关注的是，DeepSeek 披露，基于昇腾950 部署的...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T14:34:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "18zj2s5bo3c",
+      "key": "url:theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "excerpt": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tier…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T14:30:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "od26bxf2l3",
+      "key": "url:jiqizhixin.com/articles/2026-12-02-14",
+      "title": "GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-02-14",
+      "excerpt": "「从今年 4 月开始做开源，到如今 Archify 突破 10 万 Star，这一路在 B 站认识了很多志同道合的朋友，也收获了很多意见、鼓励和启发。」前几天，UP 主「也无风雨也雾晴」在 B 站发了这样一条动态，他的开源项目 Archify 能把代码库变成可交互的架构图。集合 B 站开发者同...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T14:27:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "opensource",
+      "score": 22
+    },
+    {
+      "id": "13ulidpdkw9",
+      "key": "url:jiqizhixin.com/articles/2026-12-02-13",
+      "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-02-13",
+      "excerpt": "本文第一作者郑轩宇为可灵 AI Kling-Keye 视频理解组 Tech Leader、多模态大模型算法专家，为 Keye-VL 系列核心贡献者，研究方向聚焦通用视频理解、视频 Agent 与 Code2Video 等。通讯作者为 Kling-Keye Tech Leader 文彬。用 Cl...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T14:24:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "multimodal",
+      "keywords": [
+        "Agent",
+        "视频生成"
+      ],
+      "score": 22
+    },
+    {
+      "id": "zs33au29rv",
+      "key": "url:techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "2ykr1bbj8t",
+      "key": "url:qbitai.com/2026/12/514522.html",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "excerpt": "人类不在，AI先替老马小播（ber）一会儿～",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T13:14:04.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "12cx9n07fpa"
+    },
+    {
+      "id": "2c98iuu04to",
+      "key": "url:techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "excerpt": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T13:01:50.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "sglq31kvpd",
+      "key": "url:techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas",
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "excerpt": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "j4y9fpa7p9",
+      "key": "url:techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "qcrcc7l671",
+      "key": "url:the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior",
+      "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "excerpt": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, puttin…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:59:04.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "28lcsm56r6i",
+      "key": "url:the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout",
+      "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+      "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+      "excerpt": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:43:38.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "yrmo0ibl4o",
+      "key": "url:the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment",
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "excerpt": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlig…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:42:42.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "16oucsjxjji",
+      "key": "url:the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "excerpt": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and model…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:41:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "nefe3yr4da",
+      "key": "url:theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "excerpt": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:27:57.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "rm5uo2ta21",
+      "key": "url:theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "excerpt": "I guess he’s retired the leather. | Photo: AFP via Getty Images It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment.…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "18f7rb03twh",
+      "key": "url:zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T11:52:13.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 34.3,
+      "metrics": {
+        "points": 388,
+        "comments": 286
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50727922"
+    },
+    {
+      "id": "16uwrsmc5y3",
+      "key": "url:mistral.ai/news/keyrings-textorca-watermark",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T10:46:44.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 30
+    },
+    {
       "id": "12wvk7s6wh3",
       "key": "url:36kr.com/newsflashes/4094957420380934",
       "title": "绿盟科技：AI安全业务尚处于起步阶段，收入占比较小",
@@ -34,6 +456,21 @@
       "score": 28
     },
     {
+      "id": "1q835gr34jg",
+      "key": "url:mistral.ai/news/content-authenticity",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T10:43:32.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "score": 30
+    },
+    {
       "id": "28ee5xs69d4",
       "key": "url:36kr.com/newsflashes/4094954308272649",
       "title": "腾讯混元：Hy4系列模型单日Tokens调用量突破100万亿",
@@ -49,6 +486,27 @@
       "category": "industry",
       "score": 18,
       "dupOf": "1k7wueqlr9j"
+    },
+    {
+      "id": "15xfdkljlm",
+      "key": "url:leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "excerpt": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。 图：CoRL 2026 官方博客头图 “大模型编排＋技能库调用”，已经是巨头们的共同动作。 榜单那边的变化更直接。 GPT-6 Astra 在具身领域小…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T10:23:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "推理模型",
+        "具身智能"
+      ],
+      "score": 18
     },
     {
       "id": "c0b97d7myb",
@@ -149,6 +607,41 @@
       "score": 18
     },
     {
+      "id": "63q3uhn3p",
+      "key": "url:leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+      "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
+      "url": "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+      "excerpt": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合： 他们都出自同一个地方 —— 阿里。 盖坤，可灵 AI 公司董事兼 CEO，原快手高级副总裁，阿里妈妈 P10 出身； 周畅，字节 Seed 多模态方向核心负责人，原阿里达摩院通义千问技术负责人； 张迪，阿里集团VP，HappyHorse 视频生成项目负责人，原阿里妈妈技术专家。 有人说，从杭州走出的多模态“一门三杰”，如今分赴三家大厂，各自手握重兵，把一场关于多…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T09:46:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "multimodal",
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 18
+    },
+    {
+      "id": "i89mipis63",
+      "key": "url:leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+      "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
+      "url": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+      "excerpt": "2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。 这种反常与果断，几乎贯穿了他近几年的每一次关键抉择。 2022 年初，经剑桥导师——欧洲 HCI+AR 交互领军者 Per Ola Kristensson 引荐，尚未毕业但已提前修完课程和论文的沈俊潇，一边挂着 PhD、一边全职加入 Meta Reality Labs Research 做 AR/VR 视觉算法。 平台、待遇、项目都…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T09:44:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
       "id": "1pnbv7zepth",
       "key": "url:jiqizhixin.com/articles/2026-12-02-10",
       "title": "研究者离职后公开信爆火：Anthropic又当又立，并不能让世界变得更好",
@@ -162,6 +655,25 @@
       "firstSeenAt": "2026-12-02T11:10:21.185Z",
       "day": "2026-12-02",
       "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2ckoofj5hft",
+      "key": "url:leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+      "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
+      "url": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+      "excerpt": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。 作者丨张岂萍 编辑丨张 驰 AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。 问题在于，现有的生成方法各有短板。文生图模型生成的通常是一张完整的图片，文字、背景和装饰元素融合在一起，缺少可以单独修改的结构。而传统布局生成方法虽然保留了文字和图片的位置、大小等信息，却又难以呈现渐变、阴影、滤镜等复杂视觉效果。 获评 ACM MM 2026 最佳论文的《DesignAsCode: Bridging Structu…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T09:37:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "paper",
+      "keywords": [
+        "图像生成"
+      ],
       "score": 18
     },
     {
@@ -213,6 +725,22 @@
       "firstSeenAt": "2026-12-02T11:10:21.185Z",
       "day": "2026-12-02",
       "category": "paper",
+      "score": 18
+    },
+    {
+      "id": "1ggjvzbg39",
+      "key": "url:qbitai.com/2026/12/514512.html",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "url": "https://www.qbitai.com/2026/12/514512.html",
+      "excerpt": "一次性看懂中国人工智能的全貌",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T09:03:48.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
       "score": 18
     },
     {
@@ -299,6 +827,40 @@
         "Agent"
       ],
       "score": 18
+    },
+    {
+      "id": "2nag6scklj",
+      "key": "url:openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 38,
+      "related": [
+        {
+          "id": "1cdw0j4llbe",
+          "sourceId": "anthropic",
+          "sourceName": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "publishedAt": "2026-12-02T17:00:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "anthropic"
+        ],
+        "firstPublishedAt": "2026-12-02T08:00:00.000Z"
+      }
     },
     {
       "id": "jpa9jlsh1t",
@@ -407,7 +969,25 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "2ykr1bbj8t",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514522.html",
+          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+          "publishedAt": "2026-12-02T13:14:04.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-02T07:23:52.980Z"
+      }
     },
     {
       "id": "25d36y9i3h9",
@@ -460,6 +1040,38 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-02T11:11:14.306Z"
       }
+    },
+    {
+      "id": "u7st575nr4",
+      "key": "url:qbitai.com/2026/12/514496.html",
+      "title": "啥？连影视飓风也开始做benchmark了？",
+      "url": "https://www.qbitai.com/2026/12/514496.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T06:44:06.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "model",
+      "score": 24
+    },
+    {
+      "id": "1zlsms9w7zs",
+      "key": "url:qbitai.com/2026/12/514476.html",
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "url": "https://www.qbitai.com/2026/12/514476.html",
+      "excerpt": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-02T06:36:55.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "x1f48hlvja"
     },
     {
       "id": "42s664gesu",
@@ -630,6 +1242,57 @@
         "语音"
       ],
       "score": 22
+    },
+    {
+      "id": "vsd0cohae1",
+      "key": "url:mistral.ai/news/glm-5-4",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T05:19:19.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "model",
+      "score": 52,
+      "related": [
+        {
+          "id": "28yxy033mz3",
+          "sourceId": "geekpark",
+          "sourceName": "极客公园",
+          "url": "http://www.geekpark.net/news/374703",
+          "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+          "publishedAt": "2026-11-30T14:10:44.000Z"
+        },
+        {
+          "id": "1afad73dldd",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
+          "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
+          "publishedAt": "2026-12-01T02:43:00.000Z"
+        },
+        {
+          "id": "1hhcvtyxrc",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+          "title": "智谱GLM-5.4上架百度词元所",
+          "publishedAt": "2026-12-03T03:44:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "mistral",
+          "geekpark",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-11-30T14:10:44.000Z"
+      }
     },
     {
       "id": "d5w5pjgvm7",
@@ -1356,6 +2019,22 @@
       }
     },
     {
+      "id": "18cqmti6nf1",
+      "key": "url:openai.com/index/expanding-our-salesforce-partnership",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 30
+    },
+    {
       "id": "kpqknblrgn",
       "key": "url:geekpark.net/news/374758",
       "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
@@ -1482,10 +2161,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.5,
+      "score": 22.1,
       "metrics": {
-        "upvotes": 55,
-        "comments": 1
+        "upvotes": 60,
+        "comments": 2
       },
       "ai": {
         "title": "Sage-Med-Harness：医疗 Agent 扩展",
@@ -1513,10 +2192,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.9,
+      "score": 29.1,
       "metrics": {
-        "upvotes": 90,
-        "comments": 2
+        "upvotes": 157,
+        "comments": 4
       },
       "ai": {
         "title": "Freehand：通用 Agent 框架",
@@ -1617,6 +2296,118 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-02T11:11:14.306Z"
+      }
+    },
+    {
+      "id": "zz4raqohmm",
+      "key": "url:openai.com/business/customer-stories/godaddy",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "n6nqjvqw4u",
+      "key": "url:openai.com/business/customer-stories/momentic",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 30
+    },
+    {
+      "id": "1220mbjntzv",
+      "key": "url:openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "industry",
+      "score": 38,
+      "related": [
+        {
+          "id": "mq42aowo7r",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "publishedAt": "2026-12-02T14:35:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-02T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "26rq5hnm9fw",
+      "key": "url:huggingface.co/blog/voice-code-bench",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 30
+    },
+    {
+      "id": "1lj5jth7xjt",
+      "key": "arxiv:2612.02431",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "https://huggingface.co/papers/2612.02431",
+      "excerpt": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-02",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 23,
+      "metrics": {
+        "upvotes": 68,
+        "comments": 3
       }
     },
     {
@@ -1733,13 +2524,35 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 19,
+      "score": 53,
       "ai": {
         "title": "SpaceX 计划每年向太空发射 190 亿美元芯片",
         "summary": "SpaceX 与 NVIDIA 揭示 Starmind 星座的芯片配置。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-02T08:55:47.892Z"
+      },
+      "related": [
+        {
+          "id": "1tcqivnn695",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50730556",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "publishedAt": "2026-12-02T15:41:51.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-01T21:31:12.000Z",
+        "metrics": {
+          "points": 503,
+          "comments": 1420
+        }
       }
     },
     {
@@ -1778,10 +2591,10 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "agent",
-      "score": 21.8,
+      "score": 23.3,
       "metrics": {
-        "points": 127,
-        "comments": 18
+        "points": 158,
+        "comments": 20
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50721160",
       "ai": {
@@ -2134,8 +2947,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 1517,
-        "comments": 604
+        "points": 1797,
+        "comments": 704
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50718402",
       "ai": {
@@ -2165,7 +2978,7 @@
       ],
       "score": 48.3,
       "metrics": {
-        "points": 176,
+        "points": 177,
         "comments": 4
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50718410",
@@ -2195,7 +3008,7 @@
         ],
         "firstPublishedAt": "2026-12-01T17:45:00.000Z",
         "metrics": {
-          "points": 176,
+          "points": 177,
           "comments": 4
         }
       },
@@ -2399,10 +3212,10 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "model",
-      "score": 39.5,
+      "score": 40.7,
       "metrics": {
-        "points": 407,
-        "comments": 175
+        "points": 460,
+        "comments": 203
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50717029",
       "ai": {

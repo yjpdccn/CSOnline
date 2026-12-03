@@ -208,10 +208,18 @@
           "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
           "title": "The unfolding Jensen Huang scandal: a timeline",
           "publishedAt": "2026-12-01T23:45:58.000Z"
+        },
+        {
+          "id": "b823p6vp9i",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+          "publishedAt": "2026-12-02T16:55:23.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "verge-ai",
           "techcrunch-ai"
@@ -425,25 +433,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 32,
-      "related": [
-        {
-          "id": "1afad73dldd",
-          "sourceId": "leiphone",
-          "sourceName": "雷峰网",
-          "url": "https://www.leiphone.com/category/yanxishe/Xv7G7T9Xyq2i2IXh.html",
-          "title": "实测GLM-5.4：智谱押注「泛 Coding」，我们让它和GPT-6.2 Astra来了场创作较量",
-          "publishedAt": "2026-12-01T02:43:00.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "geekpark",
-          "leiphone"
-        ],
-        "firstPublishedAt": "2026-11-30T14:10:44.000Z"
-      }
+      "score": 24,
+      "dupOf": "vsd0cohae1"
     },
     {
       "id": "1dl4cl5fl7c",
@@ -625,7 +616,8 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:03:44.330Z"
-      }
+      },
+      "dupOf": "6kwt0vdlrv"
     },
     {
       "id": "2db24riw3y8",
@@ -893,8 +885,8 @@
         ],
         "firstPublishedAt": "2026-11-30T12:37:07.651Z",
         "metrics": {
-          "points": 804,
-          "comments": 437
+          "points": 809,
+          "comments": 438
         }
       }
     },
@@ -1873,12 +1865,30 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "具身智能迈向规模化应用，2026年成关键之年。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:05:10.895Z"
+      },
+      "related": [
+        {
+          "id": "1zlsms9w7zs",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514476.html",
+          "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+          "publishedAt": "2026-12-02T06:36:55.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-11-30T06:45:00.000Z"
       }
     },
     {
@@ -3506,6 +3516,23 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:23.047Z"
       }
+    },
+    {
+      "id": "29jp0nlx9av",
+      "key": "url:machinelearning.apple.com/research/efficiency-structured-pruning",
+      "title": "On the Efficiency of Structured Pruning in Small Language Model Pretraining",
+      "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+      "excerpt": "Companies that deploy generative language models on edge devices often need to train small models from scratch due to legal, data-governance, or product-customization requirements. An alternative approach is to train an enlarged model and compress it to the target size via struc…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-11-30",
+      "category": "paper",
+      "score": 30
     },
     {
       "id": "i576yojbi3",

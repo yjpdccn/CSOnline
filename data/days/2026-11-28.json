@@ -232,7 +232,7 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 46.5,
+      "score": 46.8,
       "metrics": {
         "points": 323,
         "comments": 99
@@ -265,7 +265,7 @@
         "metrics": {
           "points": 323,
           "comments": 99,
-          "stars": 605
+          "stars": 638
         }
       }
     },
@@ -415,6 +415,26 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-11-28T18:54:03.283Z"
+      }
+    },
+    {
+      "id": "4sstggp1qb",
+      "key": "gh:deeix-ai/cpui",
+      "title": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "excerpt": "Native desktop apps in Rust, rendered on the CPU.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-28T09:44:59.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-11-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 17.4,
+      "metrics": {
+        "stars": 537
       }
     },
     {
@@ -728,6 +748,29 @@
       "score": 18,
       "aiAttempts": 1,
       "dupOf": "2f8bk2nhsr4"
+    },
+    {
+      "id": "1k5xkncau9f",
+      "key": "gh:itsthecsguy/ratchet",
+      "title": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "excerpt": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-28T03:22:29.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-11-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15.9,
+      "metrics": {
+        "stars": 377
+      }
     },
     {
       "id": "17u8of1em1d",
@@ -1152,9 +1195,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 16.9,
+      "score": 17.2,
       "metrics": {
-        "stars": 480
+        "stars": 515
       }
     },
     {
@@ -1303,6 +1346,31 @@
       }
     },
     {
+      "id": "o9ava7z4xj",
+      "key": "gh:lumtekvn/lumreels",
+      "title": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "excerpt": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-27T17:34:40.000Z",
+      "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-11-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "MCP",
+        "语音"
+      ],
+      "score": 16.6,
+      "metrics": {
+        "stars": 446
+      }
+    },
+    {
       "id": "g4vxtp6me6",
       "key": "url:the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models",
       "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
@@ -1343,9 +1411,9 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 18,
+      "score": 18.2,
       "metrics": {
-        "stars": 605
+        "stars": 638
       },
       "dupOf": "2cjzf7hbm4p"
     },

@@ -1,18 +1,6 @@
 {
-  "updatedAt": "2026-12-02T11:10:21.185Z",
+  "updatedAt": "2026-12-03T13:18:39.157Z",
   "events": [
-    {
-      "id": "wscn-1599818",
-      "at": "2026-12-02T13:15:00.000Z",
-      "country": "美国",
-      "title": "11月ADP就业人数变动(万人)",
-      "importance": 3,
-      "kind": "data",
-      "source": "华尔街见闻",
-      "previous": "8.6",
-      "forecast": "8",
-      "unit": "万人"
-    },
     {
       "id": "wscn-1599849",
       "at": "2026-12-03T13:30:00.000Z",
@@ -133,6 +121,38 @@
       "source": "华尔街见闻",
       "previous": "0.2",
       "unit": "%"
+    },
+    {
+      "id": "wscn-1600107",
+      "at": "2026-12-17T12:00:00.000Z",
+      "country": "英国",
+      "title": "央行政策利率",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "4",
+      "unit": "%"
+    },
+    {
+      "id": "wscn-1600109",
+      "at": "2026-12-17T13:15:00.000Z",
+      "country": "欧元区",
+      "title": "欧洲央行主要再融资利率 · 欧洲央行存款便利利率",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "2.65",
+      "unit": "%"
+    },
+    {
+      "id": "wscn-1600118",
+      "at": "2026-12-17T13:30:00.000Z",
+      "country": "美国",
+      "title": "12月12日当周首次申请失业救济人数(万人)",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "unit": "万人"
     }
   ],
   "fomc": [

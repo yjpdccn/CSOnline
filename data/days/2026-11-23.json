@@ -2107,7 +2107,7 @@
         "Agent",
         "开源模型"
       ],
-      "score": 53.7,
+      "score": 38,
       "ai": {
         "summary": "蚂蚁开源医疗模型LingSante-3.1-flash，在多项评测中达SOTA。",
         "category": "opensource",
@@ -2115,14 +2115,6 @@
         "at": "2026-11-23T03:44:20.384Z"
       },
       "related": [
-        {
-          "id": "3of725e352",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-          "title": "inclusionAI/LingSante-3.1-flash",
-          "publishedAt": "2026-11-19T04:30:30.000Z"
-        },
         {
           "id": "26yr5spsued",
           "sourceId": "leiphone",
@@ -2149,17 +2141,13 @@
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 4,
         "sources": [
           "36kr-flash",
-          "hf-models",
           "leiphone",
           "jiqizhixin"
         ],
-        "firstPublishedAt": "2026-11-19T04:30:30.000Z",
-        "metrics": {
-          "likes": 189
-        }
+        "firstPublishedAt": "2026-11-23T03:17:19.852Z"
       }
     },
     {

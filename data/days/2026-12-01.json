@@ -63,8 +63,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 475,
-        "comments": 351
+        "points": 506,
+        "comments": 371
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50716345",
       "ai": {
@@ -416,10 +416,10 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-01",
       "category": "opensource",
-      "score": 29.2,
+      "score": 29.7,
       "metrics": {
-        "points": 224,
-        "comments": 188
+        "points": 240,
+        "comments": 190
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50713966",
       "ai": {
@@ -513,9 +513,9 @@
       "day": "2026-12-01",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 18.2,
+      "score": 20.8,
       "metrics": {
-        "stars": 639
+        "stars": 1038
       },
       "aiAttempts": 1,
       "ai": {
@@ -564,10 +564,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 27.4,
+      "score": 28.1,
       "metrics": {
-        "points": 210,
-        "comments": 96
+        "points": 230,
+        "comments": 102
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50713581",
       "ai": {
@@ -2079,7 +2079,25 @@
       "firstSeenAt": "2026-12-01T11:46:51.290Z",
       "day": "2026-12-01",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1rnq7qg88f8",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+          "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+          "publishedAt": "2026-12-03T07:33:59.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-01T03:24:01.303Z"
+      }
     },
     {
       "id": "2z6fp0e0mf",
@@ -2145,9 +2163,9 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 29.4,
+      "score": 29.7,
       "metrics": {
-        "points": 311,
+        "points": 320,
         "comments": 62
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50710269",
@@ -2314,7 +2332,7 @@
       "day": "2026-12-01",
       "category": "model",
       "score": 24,
-      "dupOf": "28yxy033mz3"
+      "dupOf": "vsd0cohae1"
     },
     {
       "id": "175ozinl2a3",
@@ -3229,8 +3247,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 804,
-        "comments": 437
+        "points": 809,
+        "comments": 438
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50707834",
       "dupOf": "1ip0wejtie8"
@@ -3248,10 +3266,10 @@
       "firstSeenAt": "2026-12-01T11:46:51.290Z",
       "day": "2026-12-01",
       "category": "opensource",
-      "score": 28.9,
+      "score": 29.1,
       "metrics": {
-        "points": 259,
-        "comments": 100
+        "points": 262,
+        "comments": 104
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50707490",
       "ai": {
@@ -3538,9 +3556,9 @@
       "day": "2026-12-01",
       "category": "model",
       "categoryLocked": true,
-      "score": 24.5,
+      "score": 25.8,
       "metrics": {
-        "likes": 224
+        "likes": 287
       },
       "skipLlm": true,
       "dupOf": "29chgwcqphe"

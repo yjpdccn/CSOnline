@@ -3119,7 +3119,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 77496,
+        "stars": 78315,
         "starsToday": 1141
       },
       "ai": {
@@ -3151,7 +3151,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 10380,
+        "stars": 10809,
         "starsToday": 936
       },
       "ai": {
@@ -3179,7 +3179,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 20644,
+        "stars": 21376,
         "starsToday": 983
       },
       "ai": {
@@ -3574,7 +3574,7 @@
       "firstSeenAt": "2026-11-19T19:28:42.947Z",
       "day": "2026-11-20",
       "category": "industry",
-      "score": 15,
+      "score": 40.8,
       "ai": {
         "title": "Anthropic 纳斯达克开盘价 111 美元，高于 IPO 价格",
         "summary": "Anthropic IPO 定价为 83 美元，上市后股价上涨至 111 美元，融资超 800 亿美元。",
@@ -3582,7 +3582,28 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-19T19:29:33.117Z"
       },
-      "dupOf": "11c399ac607"
+      "related": [
+        {
+          "id": "1wrevriioa3",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50578794",
+          "title": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
+          "publishedAt": "2026-11-20T17:44:01.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-11-19T16:59:23.000Z",
+        "metrics": {
+          "points": 184,
+          "comments": 187
+        }
+      }
     },
     {
       "id": "1idruc5fg0c",
