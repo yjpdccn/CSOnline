@@ -2,6 +2,410 @@
   "day": "2026-12-03",
   "items": [
     {
+      "id": "1bn84ljk7kl",
+      "key": "url:huggingface.co/blog/allenai/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T15:55:32.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "score": 30,
+      "ai": {
+        "title": "Molmo 3：为开放视觉语言模型带来 3D 理解与定位",
+        "summary": "Molmo 3 是一个开放视觉语言模型，增强了 3D 理解和定位能力。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "29qtu87y0rg",
+      "key": "gh:minimax-ai/minimax-m4",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "keywords": [
+        "开源模型"
+      ],
+      "score": 52.7,
+      "metrics": {
+        "points": 396,
+        "comments": 144,
+        "stars": 370
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
+      "alsoOn": [
+        {
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        }
+      ],
+      "dupOf": "8s2c4s1u3m"
+    },
+    {
+      "id": "28p16qyndcy",
+      "key": "url:techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "excerpt": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T15:48:02.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Warren 批评黄仁勋在芯片销售及与特朗普关系上的行为。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "k7unxeru0a",
+      "key": "url:techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "excerpt": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T15:17:42.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Dew 推出 Mac 浏览器，对标 Arc 并内置 AI 代理。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "1ok50dt88b1",
+      "key": "url:theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "excerpt": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell t…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T15:16:24.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "因 AI 加密风险警告，比特币价格暴跌至两年低点。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "1sbjbllimu",
+      "key": "gh:rx-003/g1-multiline-research",
+      "title": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "excerpt": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T15:07:52.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 15.8,
+      "metrics": {
+        "stars": 369
+      },
+      "ai": {
+        "title": "RX-003/g1-multiline-research：Google One…",
+        "summary": "包含 AI 可执行手册和踩坑清单，用于复现 Google One 多商品订阅链路。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "1kvy19bs1j6",
+      "key": "url:theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "excerpt": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clin…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Zocdoc CEO 表示，AI 代理不会取代其网站业务。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "bqf1eigwni",
+      "key": "url:the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges",
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "excerpt": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two yea…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T14:21:39.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Cloudflare 加速量子安全加密迁移，德国网络安全机构加入预警。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "1x1f9rup1hr",
+      "key": "url:techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "excerpt": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T14:20:33.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Automattic 收购 Miles，以增强 WordPress 的 AI 设计能力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "1us1exrywai",
+      "key": "url:the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor",
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "excerpt": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitor…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T14:15:24.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "score": 21,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "领先 AI 模型监控难度增加，GPT-6 和 Claude 5.2 表现异常。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "2ab2fnjy7rx",
+      "key": "url:the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "excerpt": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model wei…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-03T14:00:08.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "score": 21,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Mistral AI 将 Transformer 架构应用于车辆碰撞物理模拟。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
+    },
+    {
+      "id": "1kvnll24guh",
+      "key": "url:openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 30,
+      "ai": {
+        "title": "Intuit 与 OpenAI 合作构建 NightFalcon",
+        "summary": "NightFalcon 结合 Intuit 的业务背景和 OpenAI 的网络安全能力，自动化调查并指导修复。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:05:30.246Z"
+      }
+    },
+    {
+      "id": "1id67veih6f",
+      "key": "url:blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "lang": "en",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "multimodal",
+      "score": 30,
+      "ai": {
+        "title": "Gemini 2026 年假期趋势与提示词",
+        "summary": "Google 展示了 Gemini 对 2026 年假期购物、旅行和厨房用品的趋势分析及提示词。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:05:30.246Z"
+      }
+    },
+    {
+      "id": "har5vlizbr",
+      "key": "url:infoq.cn/article/h6bhTudo7gSSKDCXsqzA",
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T13:47:44.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1i8x7t96bt9",
+      "key": "url:infoq.cn/article/48uOux7Pw8YGiXpbBMMl",
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T13:42:25.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1g0p24675bz",
+      "key": "url:qbitai.com/2026/12/514860.html",
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T13:41:53.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "gdyc9if2qu"
+    },
+    {
+      "id": "mvbb69ju2v",
+      "key": "url:qbitai.com/2026/12/514845.html",
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "url": "https://www.qbitai.com/2026/12/514845.html",
+      "excerpt": "奇点真的存在",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T13:39:44.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "213wnm96b6e"
+    },
+    {
+      "id": "u97cj5r6rc",
+      "key": "url:ruxytrace.com/research/thought-transfer",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T13:20:42.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "score": 33.6,
+      "metrics": {
+        "points": 209,
+        "comments": 112
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
+      "aiAttempts": 1
+    },
+    {
       "id": "15oza7ig01",
       "key": "url:36kr.com/p/4096443626390536",
       "title": "老套路受限之后，AI短剧有什么新路走？",
@@ -133,6 +537,22 @@
       "score": 18
     },
     {
+      "id": "1efi6y2oov6",
+      "key": "url:qbitai.com/2026/12/514773.html",
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "excerpt": "小鹏图灵世界模型完成重要升级",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T12:28:22.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
       "id": "18l5gqcgmdp",
       "key": "url:36kr.com/p/4096392014054664",
       "title": "2026，AI广告片迎来“斩杀线”？",
@@ -181,6 +601,64 @@
       "score": 18
     },
     {
+      "id": "miinvxcvs6",
+      "key": "url:mistral.ai/news/mistral-crash-dynamics",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T12:00:09.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "score": 60.2,
+      "metrics": {
+        "points": 141,
+        "comments": 12
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50745806"
+        }
+      ],
+      "ai": {
+        "title": "Mistral 发布 Crash Dynamics 预测碰撞轨迹",
+        "summary": "Mistral 推出 Crash Dynamics，能在几秒内以毫米级精度预测全车碰撞轨迹。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:05:30.246Z"
+      }
+    },
+    {
+      "id": "fe33autr1u",
+      "key": "url:openai.com/index/how-we-measure-alignment",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 如何衡量对齐",
+        "summary": "OpenAI 解释了通过静态评估、部署监控和对抗性审计来衡量模型对齐的方法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:05:30.246Z"
+      }
+    },
+    {
       "id": "1q83obo5wmd",
       "key": "url:36kr.com/newsflashes/4096430655784194",
       "title": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
@@ -194,6 +672,22 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "tajszhaas",
+      "key": "url:qbitai.com/2026/12/514731.html",
+      "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+      "url": "https://www.qbitai.com/2026/12/514731.html",
+      "excerpt": "配乐、音效、对话全拿捏",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T11:41:19.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "multimodal",
       "score": 18
     },
     {
@@ -397,7 +891,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic、OpenAI 等推动紧急升级高级加密标准",
+        "summary": "主要科技巨头联盟呼吁组织迅速采用高级加密标准，以应对 AI 带来的新威胁。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
     },
     {
       "id": "7i2zt3gqx1",
@@ -496,7 +997,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "NSA、CISA 和 ONCD 警告 AI 对当前加密系统的风险",
+        "summary": "美国机构警告 AI 模型可能破解当前加密系统的数学基础，并推动向后量子密码学迁移。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
     },
     {
       "id": "pkcjqhjf9y",
@@ -649,13 +1157,13 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "paper",
-      "score": 31.6,
+      "score": 36,
       "metrics": {
-        "points": 301,
-        "comments": 209
+        "points": 533,
+        "comments": 412
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50742477",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "剖析 AI 杀链。",
         "category": "paper",
@@ -696,6 +1204,45 @@
       "score": 18
     },
     {
+      "id": "1136xok5939",
+      "key": "url:openai.com/business/customer-stories/pillsbury",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 30,
+      "ai": {
+        "title": "Pillsbury 重构法律知识访问",
+        "summary": "Pillsbury 的首席 AI 官员分享了 AI 如何帮助律师利用公司过往工作，同时保留法律判断。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:05:30.246Z"
+      }
+    },
+    {
+      "id": "25vtrilmxlm",
+      "key": "url:qbitai.com/2026/12/514618.html",
+      "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+      "url": "https://www.qbitai.com/2026/12/514618.html",
+      "excerpt": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T07:58:57.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "1ghectzb03j",
       "key": "url:36kr.com/p/4096144036059013",
       "title": "15999的新PICO，装得下字节的新“世界”吗？",
@@ -707,6 +1254,22 @@
       "sourceGroup": "media-zh",
       "publishedAt": "2026-12-03T07:46:16.213Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "15b34667540",
+      "key": "url:qbitai.com/2026/12/514561.html",
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "excerpt": "投后总估值有望超240亿元",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-03T07:43:33.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "industry",
       "score": 18
@@ -950,7 +1513,7 @@
       "day": "2026-12-03",
       "category": "opensource",
       "score": 30,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "VisionPsy2 推动设备端视觉语言模型进入 10 亿参数以下领域。",
         "category": "opensource",
@@ -1166,7 +1729,25 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "opensource",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1g0p24675bz",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514860.html",
+          "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+          "publishedAt": "2026-12-03T13:41:53.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-03T02:29:00.000Z"
+      }
     },
     {
       "id": "263b4078y2k",
@@ -1302,17 +1883,18 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 26.1,
+      "score": 30.1,
       "metrics": {
-        "upvotes": 108,
+        "upvotes": 183,
         "comments": 1
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "EmbodiVerse：开放世界具身智能的通用物理智能基准。",
+        "title": "EmbodiVerse：开放世界具身智能基准测试",
+        "summary": "EmbodiVerse 是首个专注于开放世界具身智能的大规模基准测试，旨在评估物理 AI。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:05:30.246Z"
       }
     },
     {
@@ -1330,17 +1912,18 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.5,
+      "score": 21.9,
       "metrics": {
-        "upvotes": 55,
+        "upvotes": 59,
         "comments": 1
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "通过问题对齐的相对轨迹提升 MLLMs 的 4D 理解能力。",
+        "title": "从正确视角看运动：通过问题对齐的相对轨迹提升 MLLMs",
+        "summary": "Quartet4D 通过使用问题对齐的相对轨迹，改进了多模态大语言模型的 4D 理解能力。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {
@@ -1358,17 +1941,18 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.2,
+      "score": 24.9,
       "metrics": {
-        "upvotes": 82,
+        "upvotes": 91,
         "comments": 2
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "Beers：解锁预训练视觉语言模型的像素空间生成能力。",
-        "category": "paper",
+        "title": "Beers：解锁预训练视觉语言模型的像素空间生成",
+        "summary": "Beers 是一个端到端的多模态模型，旨在改进预训练视觉语言模型的生成能力。",
+        "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {
@@ -1386,17 +1970,173 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.3,
+      "score": 21.5,
       "metrics": {
-        "upvotes": 53,
+        "upvotes": 55,
         "comments": 1
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "3AGameFactory-GameBench：评估 LLM 真实游戏开发能力的基准。",
+        "title": "3AGameFactory-GameBench：评估 LLM 真实世界游戏开发…",
+        "summary": "GameBench 是一个全周期游戏生产基准，用于评估 LLM 的游戏开发能力。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "z6o8mvp0mf",
+      "key": "url:machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+      "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "excerpt": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the str…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "HyperTransport：T2I 生成模型的分摊条件化",
+        "summary": "提出 HyperTransport 方法，以低成本、可靠地控制 T2I 生成模型的行为。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "2e7cto5qhhp",
+      "key": "url:machinelearning.apple.com/research/fastframes-video-generation",
+      "title": "FastFrames: Video Generation at Interactive Latency",
+      "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "excerpt": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 30,
+      "ai": {
+        "title": "FastFrames：交互式延迟的视频生成",
+        "summary": "FastFrames 模型旨在解决现有视频生成模型交互延迟过高的问题。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "r522aafrkx",
+      "key": "url:machinelearning.apple.com/research/optimal-hypothesis-selection",
+      "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+      "url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+      "excerpt": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p t…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "统计最优且近线性时间假设选择",
+        "summary": "提出一种统计最优且近线时间的假设选择算法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "1obgrls2qog",
+      "key": "url:machinelearning.apple.com/research/informative-point-selection",
+      "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+      "url": "https://machinelearning.apple.com/research/informative-point-selection",
+      "excerpt": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter.…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "Points That Matter：训练无关指代分割的信息点选择",
+        "summary": "研究如何选择最有效的点提示，以提升指代分割的准确性。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "25704m9bhm1",
+      "key": "arxiv:2612.01618",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "url": "https://huggingface.co/papers/2612.01618",
+      "excerpt": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 22.8,
+      "metrics": {
+        "upvotes": 67,
+        "comments": 2
+      },
+      "ai": {
+        "title": "WeGen2：统一多模态创建的原生像素空间建模",
+        "summary": "WeGen2 是一个统一的多模态基础模型，用于文本、图像和上下文的生成与编辑。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "csbmipd5hb",
+      "key": "arxiv:2612.03900",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "excerpt": "DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients, or explicit likelihoods.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 22.3,
+      "metrics": {
+        "upvotes": 62,
+        "comments": 2
+      },
+      "ai": {
+        "title": "DiffusionPOND：用于少步扩散模型的可扩展在线强化学习",
+        "summary": "DiffusionPOND 是一个在线强化学习框架，用于训练少步生成模型。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {
@@ -1412,18 +2152,72 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 34.6,
+      "score": 34.9,
       "metrics": {
-        "points": 884,
-        "comments": 199
+        "points": 984,
+        "comments": 224
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "后量子 WireGuard、WireGuard v2 以及其他 AI 发现。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-03T13:20:46.302Z"
+      }
+    },
+    {
+      "id": "2a3t3y87kw7",
+      "key": "url:thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T21:04:24.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "industry",
+      "score": 25.3,
+      "metrics": {
+        "points": 155,
+        "comments": 95
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736151",
+      "ai": {
+        "title": "将 1994 年切诺基吉普车连接到 ChatGPT",
+        "summary": "用户将 1994 年的切诺基吉普车改装，使其能与 ChatGPT 交互。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
+      "id": "1zmp5pp3g4i",
+      "key": "gh:luka0x12/lyra",
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "excerpt": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T20:52:39.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 17.8,
+      "metrics": {
+        "stars": 590
+      },
+      "ai": {
+        "title": "luka0x12/Lyra：使用 RTX 3060 Ti 训练的 326M 参…",
+        "summary": "Lyra 是一个从头训练的 326M 参数解码器 Transformer 模型。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {
@@ -1462,12 +2256,19 @@
       "publishedAt": "2026-12-02T20:37:49.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent",
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "著名黑客 George Hotz 承认 AI 现在比他更聪明",
+        "summary": "George Hotz 在博客中承认，当前 AI 模型（如 Astra 6.2）在代码编写方面已超越他。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
     },
     {
       "id": "2d11ca4jrco",
@@ -1484,11 +2285,11 @@
       "category": "paper",
       "score": 40,
       "metrics": {
-        "points": 786,
-        "comments": 509
+        "points": 852,
+        "comments": 554
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Anthropic 和 OpenAI 应该公开其内部模型。",
         "category": "paper",
@@ -1509,17 +2310,18 @@
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
-      "category": "industry",
+      "category": "paper",
       "keywords": [
         "推理模型"
       ],
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "OpenAI 经济研究探讨前沿推理模型的使用情况。",
-        "category": "industry",
+        "title": "前沿智能需求增长",
+        "summary": "OpenAI 研究显示企业对前沿推理模型的使用正在增长，且不同角色和能力的使用方式各异。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:05:30.246Z"
       }
     },
     {
@@ -1535,14 +2337,15 @@
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
-      "category": "agent",
+      "category": "industry",
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Leave a Nest 的 CIO 分享 dot 如何帮助发现过时幻灯片。",
-        "category": "agent",
+        "title": "Leave a Nest CIO 利用 dot 检测过时幻灯片",
+        "summary": "Leave a Nest 的 CIO 分享了其 dot 工具如何帮助检测过时幻灯片并处理 IT 请求。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:05:30.246Z"
       }
     },
     {
@@ -1646,18 +2449,19 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 27.1,
+      "score": 27.8,
       "metrics": {
-        "points": 176,
-        "comments": 156
+        "points": 189,
+        "comments": 169
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50733215",
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 采用是一个组织设计问题。",
+        "title": "AI 采用是一个组织设计问题",
+        "summary": "讨论了在组织层面实施 AI 面临的挑战，认为其本质是组织架构问题。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {
@@ -1674,7 +2478,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Pre-AI 奖规则让 Clay 数学研究所不确定谁获得黎曼猜想百万美元奖金",
+        "summary": "由于 Anthropic 的 Claude 参与了黎曼猜想证明，Clay 数学研究所正在审查获奖资格。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
     },
     {
       "id": "11x7xx54ax2",
@@ -1695,9 +2506,9 @@
         "Agent",
         "MCP"
       ],
-      "score": 27.4,
+      "score": 28,
       "metrics": {
-        "stars": 3057
+        "stars": 5129
       },
       "ai": {
         "title": "forma: 专为 AI 代理设计的轻量级 3D 建模引擎",
@@ -1745,6 +2556,29 @@
       }
     },
     {
+      "id": "s0ve0cw7p4",
+      "key": "url:engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "excerpt": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fr…",
+      "lang": "en",
+      "sourceId": "meta-engineering",
+      "sourceName": "Meta 工程博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-03",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "使用 AI 扩展 AEGIS-128L 的密码分析前沿",
+        "summary": "利用 AI 改进了 AEGIS-128L 密码的安全性评估，超越了现有最佳结果。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:06:57.742Z"
+      }
+    },
+    {
       "id": "1zk331w3pzx",
       "key": "url:blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
       "title": "Gemini 4 Live and Gemini 4 Live Translate",
@@ -1757,9 +2591,9 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "agent",
-      "score": 30.1,
+      "score": 30.3,
       "metrics": {
-        "points": 128,
+        "points": 132,
         "comments": 23
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50732125",
@@ -1781,11 +2615,11 @@
         ],
         "firstPublishedAt": "2026-12-02T17:13:01.000Z",
         "metrics": {
-          "points": 128,
+          "points": 132,
           "comments": 23
         }
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Gemini 4 Live 和 Gemini 4 Live Translate 相关信息。",
         "category": "agent",
@@ -1811,7 +2645,14 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Sonar CEO 表示，AI 编码代理仍需人类协助以确保正确信息。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
     },
     {
       "id": "1cdw0j4llbe",
@@ -1844,14 +2685,15 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
-      "category": "industry",
+      "category": "paper",
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Google Cloud 在 Ironwood 上对 DeepSeek-V3 671B 进行基准测试。",
-        "category": "industry",
+        "title": "在 Ironwood 上对 MoE 训练进行基准测试",
+        "summary": "Google Cloud 详述了在 Ironwood TPU 上对 DeepSeek-V3 671B 进行预训练的基准测试结果。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:05:30.246Z"
       }
     },
     {
@@ -1883,19 +2725,20 @@
       "publishedAt": "2026-12-02T16:04:33.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
-      "category": "paper",
-      "score": 26.9,
+      "category": "industry",
+      "score": 27,
       "metrics": {
-        "points": 161,
-        "comments": 180
+        "points": 162,
+        "comments": 185
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50730923",
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 在中期内的准备情况。",
-        "category": "paper",
+        "title": "AI 为中期做准备",
+        "summary": "探讨 AI 技术在长期发展中的潜在影响和准备。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-03T13:20:46.302Z"
+        "at": "2026-12-04T01:06:57.742Z"
       }
     },
     {

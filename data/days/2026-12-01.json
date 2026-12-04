@@ -63,8 +63,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 506,
-        "comments": 371
+        "points": 507,
+        "comments": 373
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50716345",
       "ai": {
@@ -89,13 +89,47 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-01",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "ai": {
         "title": "黄仁勋：我在与华裔雇员互动时未将其视为间谍",
         "summary": "Nvidia CEO 黄仁勋在国会作证时否认曾认为华裔雇员是间谍或中国资产。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-02T11:11:14.306Z"
+      },
+      "related": [
+        {
+          "id": "1cona6iwvdh",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+          "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+          "publishedAt": "2026-12-03T17:36:34.000Z"
+        },
+        {
+          "id": "1k4nc6xw1wi",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "publishedAt": "2026-12-03T19:52:11.000Z"
+        },
+        {
+          "id": "13vp543uvuz",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "publishedAt": "2026-12-04T00:35:52.000Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "verge-ai",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-01T15:21:28.000Z"
       }
     },
     {
@@ -513,9 +547,9 @@
       "day": "2026-12-01",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.8,
+      "score": 21.1,
       "metrics": {
-        "stars": 1038
+        "stars": 1089
       },
       "aiAttempts": 1,
       "ai": {
@@ -3556,9 +3590,9 @@
       "day": "2026-12-01",
       "category": "model",
       "categoryLocked": true,
-      "score": 25.8,
+      "score": 26.5,
       "metrics": {
-        "likes": 287
+        "likes": 326
       },
       "skipLlm": true,
       "dupOf": "29chgwcqphe"

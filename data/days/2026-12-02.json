@@ -17,7 +17,28 @@
       "keywords": [
         "Agent"
       ],
-      "score": 34
+      "score": 34,
+      "aiAttempts": 1
+    },
+    {
+      "id": "hese1krckd",
+      "key": "url:praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+      "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T15:51:19.000Z",
+      "firstSeenAt": "2026-12-04T01:03:44.249Z",
+      "day": "2026-12-02",
+      "category": "opensource",
+      "score": 20.6,
+      "metrics": {
+        "points": 102,
+        "comments": 19
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730725"
     },
     {
       "id": "1tcqivnn695",
@@ -34,8 +55,8 @@
       "category": "industry",
       "score": 40,
       "metrics": {
-        "points": 503,
-        "comments": 1420
+        "points": 556,
+        "comments": 1640
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50730556",
       "dupOf": "juvv11jnqy"
@@ -53,7 +74,8 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "qiz2jysvvm",
@@ -68,12 +90,13 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30.1,
+      "score": 30.5,
       "metrics": {
-        "points": 230,
-        "comments": 254
+        "points": 238,
+        "comments": 269
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50729675"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50729675",
+      "aiAttempts": 1
     },
     {
       "id": "1tcua5zt6mr",
@@ -129,10 +152,11 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 486,
-        "comments": 697
+        "points": 492,
+        "comments": 717
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50729515"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50729515",
+      "aiAttempts": 1
     },
     {
       "id": "1zqe59zkczt",
@@ -386,7 +410,25 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 23,
+      "related": [
+        {
+          "id": "vtjsmkmsoa",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "publishedAt": "2026-12-04T00:14:12.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "verge-ai",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-02T12:00:00.000Z"
+      }
     },
     {
       "id": "18f7rb03twh",
@@ -401,12 +443,13 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 34.3,
+      "score": 34.9,
       "metrics": {
-        "points": 388,
-        "comments": 286
+        "points": 418,
+        "comments": 297
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50727922"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50727922",
+      "aiAttempts": 1
     },
     {
       "id": "16uwrsmc5y3",
@@ -421,7 +464,8 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "12wvk7s6wh3",
@@ -468,7 +512,8 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "agent",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "28ee5xs69d4",
@@ -860,6 +905,13 @@
           "anthropic"
         ],
         "firstPublishedAt": "2026-12-02T08:00:00.000Z"
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "多家科技巨头支持向后量子密码学标准过渡。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
       }
     },
     {
@@ -1104,7 +1156,7 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "nra9fde8mw",
@@ -1113,13 +1165,22 @@
           "url": "https://36kr.com/p/4094580094468614",
           "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
           "publishedAt": "2026-12-02T07:44:26.365Z"
+        },
+        {
+          "id": "mvbb69ju2v",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514845.html",
+          "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+          "publishedAt": "2026-12-03T13:39:44.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "jiqizhixin",
-          "36kr-ai"
+          "36kr-ai",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-02T06:26:00.000Z"
       }
@@ -1292,6 +1353,13 @@
           "leiphone"
         ],
         "firstPublishedAt": "2026-11-30T14:10:44.000Z"
+      },
+      "ai": {
+        "title": "GLM-5.4 上线 Mistral Cloud",
+        "summary": "Mistral Cloud 提供 GLM-5.4，支持图像输入与百万级上下文。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
       }
     },
     {
@@ -2032,7 +2100,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 与 Salesforce 扩展合作",
+        "summary": "双方扩大合作，将销售和营销工作流引入 ChatGPT 和 Dots。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
+      }
     },
     {
       "id": "kpqknblrgn",
@@ -2349,7 +2424,7 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "industry",
+      "category": "agent",
       "score": 38,
       "related": [
         {
@@ -2368,6 +2443,13 @@
           "techcrunch-ai"
         ],
         "firstPublishedAt": "2026-12-02T00:00:00.000Z"
+      },
+      "ai": {
+        "title": "Dots 功能向 ChatGPT Plus 用户开放",
+        "summary": "ChatGPT Plus 用户现在可以使用 Dots，获得跨应用任务处理助手。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T01:08:18.906Z"
       }
     },
     {
@@ -2550,8 +2632,8 @@
         ],
         "firstPublishedAt": "2026-12-01T21:31:12.000Z",
         "metrics": {
-          "points": 503,
-          "comments": 1420
+          "points": 556,
+          "comments": 1640
         }
       }
     },
@@ -2947,8 +3029,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 1797,
-        "comments": 704
+        "points": 1814,
+        "comments": 713
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50718402",
       "ai": {
@@ -3214,8 +3296,8 @@
       "category": "model",
       "score": 40.7,
       "metrics": {
-        "points": 460,
-        "comments": 203
+        "points": 461,
+        "comments": 205
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50717029",
       "ai": {
