@@ -39,11 +39,11 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 52.7,
+      "score": 57.5,
       "metrics": {
-        "points": 396,
-        "comments": 144,
-        "stars": 370
+        "points": 513,
+        "comments": 174,
+        "stars": 768
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
       "alsoOn": [
@@ -72,10 +72,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Warren 批评黄仁勋在芯片销售及与特朗普关系上的行为。",
+        "title": "Warren 质疑黄仁勋",
+        "summary": "Warren 质疑黄仁勋对华芯片销售及与特朗普的关系。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-04T01:08:18.906Z"
+        "at": "2026-12-04T11:33:24.565Z"
       }
     },
     {
@@ -91,17 +92,18 @@
       "publishedAt": "2026-12-03T15:17:42.000Z",
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Dew 推出 Mac 浏览器，对标 Arc 并内置 AI 代理。",
-        "category": "agent",
+        "title": "Dew 浏览器对标 Arc",
+        "summary": "Dew 浏览器对标 Arc，内置 AI 代理。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-04T01:08:18.906Z"
+        "at": "2026-12-04T11:33:24.565Z"
       }
     },
     {
@@ -119,7 +121,7 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "因 AI 加密风险警告，比特币价格暴跌至两年低点。",
         "category": "industry",
@@ -147,11 +149,11 @@
         "stars": 369
       },
       "ai": {
-        "title": "RX-003/g1-multiline-research：Google One…",
-        "summary": "包含 AI 可执行手册和踩坑清单，用于复现 Google One 多商品订阅链路。",
+        "title": "Google One 订阅链路复现",
+        "summary": "复现 Google One 多商品订阅链路，包含 AI 手册。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-04T01:06:57.742Z"
+        "at": "2026-12-04T11:33:24.565Z"
       }
     },
     {
@@ -172,7 +174,7 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Zocdoc CEO 表示，AI 代理不会取代其网站业务。",
         "category": "agent",
@@ -195,7 +197,7 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Cloudflare 加速量子安全加密迁移，德国网络安全机构加入预警。",
         "category": "industry",
@@ -218,7 +220,7 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Automattic 收购 Miles，以增强 WordPress 的 AI 设计能力。",
         "category": "industry",
@@ -239,14 +241,15 @@
       "publishedAt": "2026-12-03T14:15:24.000Z",
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
-      "category": "model",
-      "score": 21,
+      "category": "industry",
+      "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "领先 AI 模型监控难度增加，GPT-6 和 Claude 5.2 表现异常。",
-        "category": "model",
+        "title": "AI 模型监控难度增加",
+        "summary": "AI 模型监控难度增加，安全网 AI 监控器受关注。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-04T01:08:18.906Z"
+        "at": "2026-12-04T11:33:24.565Z"
       }
     },
     {
@@ -262,14 +265,15 @@
       "publishedAt": "2026-12-03T14:00:08.000Z",
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
-      "category": "model",
-      "score": 21,
+      "category": "paper",
+      "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Mistral AI 将 Transformer 架构应用于车辆碰撞物理模拟。",
-        "category": "model",
+        "title": "Mistral AI 车辆碰撞模型",
+        "summary": "Mistral AI 将 Transformer 架构应用于车辆碰撞物理。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-04T01:08:18.906Z"
+        "at": "2026-12-04T11:33:24.565Z"
       }
     },
     {
@@ -396,14 +400,21 @@
       "publishedAt": "2026-12-03T13:20:42.000Z",
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
-      "category": "model",
-      "score": 33.6,
+      "category": "paper",
+      "score": 28.5,
       "metrics": {
-        "points": 209,
-        "comments": 112
+        "points": 231,
+        "comments": 123
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "将人类思维迁移至 Qwen",
+        "summary": "探讨将人类思维迁移至 Qwen 的方法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:33:24.565Z"
+      }
     },
     {
       "id": "15oza7ig01",
@@ -614,10 +625,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "model",
-      "score": 60.2,
+      "score": 61.4,
       "metrics": {
-        "points": 141,
-        "comments": 12
+        "points": 165,
+        "comments": 15
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
       "alsoOn": [
@@ -1159,8 +1170,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 533,
-        "comments": 412
+        "points": 541,
+        "comments": 433
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50742477",
       "aiAttempts": 2,
@@ -1396,7 +1407,34 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 34,
+      "related": [
+        {
+          "id": "rdng0b63by",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4097343127946244",
+          "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+          "publishedAt": "2026-12-04T03:14:41.786Z"
+        },
+        {
+          "id": "12psuibea8j",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514926.html",
+          "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+          "publishedAt": "2026-12-04T03:57:24.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "infoq-cn",
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-03T06:49:52.000Z"
+      }
     },
     {
       "id": "6gfbw88nrg",
@@ -1676,6 +1714,28 @@
       "score": 18
     },
     {
+      "id": "5m59sjeo7m",
+      "key": "hf:qwen/qwen4-35b-a3b",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "excerpt": "Hugging Face 趋势榜第 1 名 · 图文理解 · 2,881 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "firstSeenAt": "2026-12-04T11:32:44.476Z",
+      "day": "2026-12-03",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 34,
+      "metrics": {
+        "likes": 2881
+      },
+      "skipLlm": true,
+      "dupOf": "z6ljgu7814"
+    },
+    {
       "id": "1zno28a4kfd",
       "key": "url:jiqizhixin.com/articles/2026-12-03-4",
       "title": "零隙智能×奇点逃逸：让智能体优化推理引擎，330亿参数视频模型最快每3秒产出一条5秒视频",
@@ -1885,8 +1945,8 @@
       "categoryLocked": true,
       "score": 30.1,
       "metrics": {
-        "upvotes": 183,
-        "comments": 1
+        "upvotes": 241,
+        "comments": 2
       },
       "aiAttempts": 1,
       "ai": {
@@ -1912,10 +1972,10 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.9,
+      "score": 23.1,
       "metrics": {
-        "upvotes": 59,
-        "comments": 1
+        "upvotes": 70,
+        "comments": 2
       },
       "aiAttempts": 1,
       "ai": {
@@ -2098,10 +2158,10 @@
       "day": "2026-12-03",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.8,
+      "score": 24.7,
       "metrics": {
-        "upvotes": 67,
-        "comments": 2
+        "upvotes": 87,
+        "comments": 3
       },
       "ai": {
         "title": "WeGen2：统一多模态创建的原生像素空间建模",
@@ -2152,10 +2212,10 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 34.9,
+      "score": 35,
       "metrics": {
-        "points": 984,
-        "comments": 224
+        "points": 989,
+        "comments": 231
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
       "aiAttempts": 2,
@@ -2179,10 +2239,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 25.3,
+      "score": 28.5,
       "metrics": {
-        "points": 155,
-        "comments": 95
+        "points": 231,
+        "comments": 121
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736151",
       "ai": {
@@ -2208,9 +2268,9 @@
       "day": "2026-12-03",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 17.8,
+      "score": 20.9,
       "metrics": {
-        "stars": 590
+        "stars": 1058
       },
       "ai": {
         "title": "luka0x12/Lyra：使用 RTX 3060 Ti 训练的 326M 参…",
@@ -2285,8 +2345,8 @@
       "category": "paper",
       "score": 40,
       "metrics": {
-        "points": 852,
-        "comments": 554
+        "points": 869,
+        "comments": 559
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
       "aiAttempts": 2,
@@ -2452,7 +2512,7 @@
       "score": 27.8,
       "metrics": {
         "points": 189,
-        "comments": 169
+        "comments": 171
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50733215",
       "aiAttempts": 1,
@@ -2508,7 +2568,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5129
+        "stars": 6547
       },
       "ai": {
         "title": "forma: 专为 AI 代理设计的轻量级 3D 建模引擎",
@@ -2646,7 +2706,7 @@
         "AI 编程"
       ],
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Sonar CEO 表示，AI 编码代理仍需人类协助以确保正确信息。",
         "category": "agent",
@@ -2729,7 +2789,7 @@
       "score": 27,
       "metrics": {
         "points": 162,
-        "comments": 185
+        "comments": 186
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50730923",
       "aiAttempts": 1,

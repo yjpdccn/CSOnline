@@ -13,12 +13,19 @@
       "publishedAt": "2026-12-02T15:59:23.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "agent",
+      "category": "opensource",
       "keywords": [
         "Agent"
       ],
       "score": 34,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "Hugging Face 推出 MolmoWeb 2：强化学习驱动的开放视觉…",
+        "summary": "Hugging Face 发布 MolmoWeb 2，利用强化学习提升开放视觉 Web Agent 能力。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "hese1krckd",
@@ -33,12 +40,19 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-02",
       "category": "opensource",
-      "score": 20.6,
+      "score": 20.7,
       "metrics": {
-        "points": 102,
+        "points": 104,
         "comments": 19
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50730725"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730725",
+      "ai": {
+        "title": "Show HN: Warpspec 在 GPU 上进行 TLA+ 模型检查，速…",
+        "summary": "Warpspec 在 GPU 上运行 TLA+ 模型检查，速度比 TLC 快 4600 倍。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "1tcqivnn695",
@@ -55,8 +69,8 @@
       "category": "industry",
       "score": 40,
       "metrics": {
-        "points": 556,
-        "comments": 1640
+        "points": 560,
+        "comments": 1669
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50730556",
       "dupOf": "juvv11jnqy"
@@ -73,9 +87,16 @@
       "publishedAt": "2026-12-02T15:06:47.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "industry",
+      "category": "paper",
       "score": 30,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "EVA-Bench 支持多语言：揭示英语评分之外的模型表现",
+        "summary": "EVA-Bench 推出多语言支持，评估模型在非英语环境下的表现。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "qiz2jysvvm",
@@ -90,13 +111,19 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30.5,
+      "score": 30.6,
       "metrics": {
-        "points": 238,
-        "comments": 269
+        "points": 242,
+        "comments": 271
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50729675",
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "GameMaker 采用 Godot 的 AI 政策，旨在建立一致性。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "1tcua5zt6mr",
@@ -115,7 +142,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 在欧洲推出 Dots AI 助手，领先 Meta 和 Anthr…",
+        "summary": "OpenAI 在欧洲经济区率先向消费者推出 Dots AI 助手，提供主动式服务。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "mq42aowo7r",
@@ -152,11 +186,11 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 492,
-        "comments": 717
+        "points": 495,
+        "comments": 719
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50729515",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "1zqe59zkczt",
@@ -191,7 +225,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 将 Dots AI 助手引入 ChatGPT Plus 付费层",
+        "summary": "OpenAI 将 Dots AI 助手引入 ChatGPT Plus 付费层，降低使用门槛。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "od26bxf2l3",
@@ -243,7 +284,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AWS 首次在本地部署 Anthropic Claude",
+        "summary": "AWS 首次在本地部署 Anthropic Claude，将其纳入托管 AI 基础设施。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "2ykr1bbj8t",
@@ -276,7 +324,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Jio 与 Accenture 合作 4.8 亿美元进军美国企业 AI 市场",
+        "summary": "Jio 与 Accenture 成立合资企业，利用 Reliance 业务开发并销售 AI 产品。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "sglq31kvpd",
@@ -292,7 +347,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Motional 在拉斯维加斯推出全无人驾驶 Robotaxi 服务",
+        "summary": "Motional 在拉斯维加斯通过 Uber 推出全无人驾驶 Robotaxi 服务。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "j4y9fpa7p9",
@@ -307,11 +369,18 @@
       "publishedAt": "2026-12-02T13:00:00.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Ora 获 7500 万美元融资，专注让 Web 适配 AI Agent",
+        "summary": "Ora 获 Sequoia 等机构 7500 万美元融资，致力于让 Web 适配 AI Agent。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "qcrcc7l671",
@@ -326,8 +395,16 @@
       "publishedAt": "2026-12-02T12:59:04.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "industry",
-      "score": 15
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "Google DeepMind 发布 Cellgemma 模型预测细胞反应",
+        "summary": "Google DeepMind 发布 Cellgemma 模型，无需实验即可预测细胞对药物的反应。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      },
+      "dupOf": "9o6hv0h2uy"
     },
     {
       "id": "28lcsm56r6i",
@@ -342,11 +419,18 @@
       "publishedAt": "2026-12-02T12:43:38.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Meta 在美国推出售价 299 美元的 Muse AI 手持设备",
+        "summary": "Meta 在美国推出售价 299 美元的 Muse Charm 手持设备，内置 Muse AI Agent。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "yrmo0ibl4o",
@@ -362,7 +446,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 警告 FBI 处理 Claude 用户炸弹威胁事件",
+        "summary": "Anthropic 警告 FBI 处理 Claude 用户炸弹威胁，引发警方介入。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "16oucsjxjji",
@@ -378,7 +469,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AWS 发布 Trainium3SR 推理系统，计划增加 200 万张 Nvi…",
+        "summary": "AWS 发布 Trainium3SR 推理系统，计划在 2028 年底前增加 200 万张 Nvidia GPU。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "nefe3yr4da",
@@ -394,7 +492,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Google 在搜索中标记用户喜爱的网站",
+        "summary": "Google 在搜索和 AI 模式中标记用户喜爱的网站，提升内容发现体验。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
+      }
     },
     {
       "id": "rm5uo2ta21",
@@ -428,6 +533,13 @@
           "techcrunch-ai"
         ],
         "firstPublishedAt": "2026-12-02T12:00:00.000Z"
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "NVIDIA CEO 黄仁勋面临国会可能的调查，硅谷“英雄史观”引发争议。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
       }
     },
     {
@@ -443,13 +555,13 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 34.9,
+      "score": 35.2,
       "metrics": {
-        "points": 418,
-        "comments": 297
+        "points": 433,
+        "comments": 299
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50727922",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "16uwrsmc5y3",
@@ -463,9 +575,16 @@
       "publishedAt": "2026-12-02T10:46:44.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "industry",
-      "score": 30,
-      "aiAttempts": 1
+      "category": "model",
+      "score": 36,
+      "aiAttempts": 1,
+      "ai": {
+        "title": "Mistral AI 发布 Keyrings 和 TextOrca：抗干扰水印…",
+        "summary": "Mistral AI 推出 Keyrings 和 TextOrca，提供抗干扰水印及检测工具。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "12wvk7s6wh3",
@@ -511,9 +630,16 @@
       "publishedAt": "2026-12-02T10:43:32.000Z",
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "agent",
-      "score": 30,
-      "aiAttempts": 1
+      "category": "model",
+      "score": 36,
+      "aiAttempts": 1,
+      "ai": {
+        "title": "Mistral AI 发布生成式 AI 内容真实性与检测工具",
+        "summary": "Mistral AI 推出工具以提升生成式 AI 内容的真实性与透明度。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "28ee5xs69d4",
@@ -887,7 +1013,7 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 38,
+      "score": 46,
       "related": [
         {
           "id": "1cdw0j4llbe",
@@ -896,17 +1022,26 @@
           "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
           "title": "Joint statement on transition to post-quantum cryptography",
           "publishedAt": "2026-12-02T17:00:00.000Z"
+        },
+        {
+          "id": "267xng4ple9",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+          "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+          "publishedAt": "2026-12-04T11:27:36.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "openai",
-          "anthropic"
+          "anthropic",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-02T08:00:00.000Z"
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "多家科技巨头支持向后量子密码学标准过渡。",
         "category": "industry",
@@ -2367,10 +2502,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "EnvOpt 框架通过环境演化实现工具使用 Agent 的数据中心化递归自我改进。",
+        "title": "EnvOpt：工具使用 Agent 的闭环环境优化框架",
+        "summary": "EnvOpt 提供数据中心的递归自我改进框架，提升工具使用 Agent 性能。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-02T11:11:14.306Z"
+        "at": "2026-12-04T11:34:50.009Z"
       }
     },
     {
@@ -2388,7 +2524,14 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "GoDaddy 将 OpenAI Daybreak 集成到日常安全工作中",
+        "summary": "GoDaddy 使用 OpenAI Daybreak 加速代码审查与漏洞处理。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "n6nqjvqw4u",
@@ -2404,11 +2547,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Momentic 使用 GPT-6.2 测试软件，适应产品变化",
+        "summary": "Momentic 利用 GPT-6.2 代理测试软件工作流，适应产品变化。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "1220mbjntzv",
@@ -2465,11 +2615,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
-      "category": "multimodal",
+      "category": "paper",
       "keywords": [
         "语音"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Voice Code Bench 加入 Open ASR 排行榜",
+        "summary": "Voice Code Bench 加入 Open ASR 排行榜，推动语音识别基准测试。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
+      }
     },
     {
       "id": "1lj5jth7xjt",
@@ -2490,6 +2647,13 @@
       "metrics": {
         "upvotes": 68,
         "comments": 3
+      },
+      "ai": {
+        "title": "EvalOpt：基于人类反馈的开放任务评估器进化",
+        "summary": "EvalOpt 利用反馈和深度优先搜索进化评估器，更好地对齐人类偏好。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:34:50.009Z"
       }
     },
     {
@@ -2632,8 +2796,8 @@
         ],
         "firstPublishedAt": "2026-12-01T21:31:12.000Z",
         "metrics": {
-          "points": 556,
-          "comments": 1640
+          "points": 560,
+          "comments": 1669
         }
       }
     },
@@ -2912,6 +3076,33 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-02T08:56:03.908Z"
+      }
+    },
+    {
+      "id": "e3vl5v62c8",
+      "key": "gh:seearms/keystone",
+      "title": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "excerpt": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T19:40:17.000Z",
+      "firstSeenAt": "2026-12-04T11:32:44.476Z",
+      "day": "2026-12-02",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 15.5,
+      "metrics": {
+        "stars": 347
+      },
+      "ai": {
+        "title": "seeARMS/keystone：UniFi Protect 的开源 AI 密…",
+        "summary": "开源项目 seeARMS/keystone 为 UniFi Protect 提供本地 AI 密钥和端口，支持自然语言搜索。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-04T11:35:07.394Z"
       }
     },
     {
@@ -3208,7 +3399,7 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "paper",
-      "score": 38,
+      "score": 46,
       "ai": {
         "title": "CellGemma：预测细胞反应以加速癌症研究",
         "summary": "Google DeepMind 发布 CellGemma，助力癌症研究。",
@@ -3224,13 +3415,22 @@
           "url": "https://www.jiqizhixin.com/articles/2026-12-02-9",
           "title": "DeepMind推出CellGemma，让AI预测细胞如何回应治疗",
           "publishedAt": "2026-12-02T06:27:00.000Z"
+        },
+        {
+          "id": "qcrcc7l671",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+          "title": "Google DeepMind 发布 Cellgemma 模型预测细胞反应",
+          "publishedAt": "2026-12-02T12:59:04.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "deepmind",
-          "jiqizhixin"
+          "jiqizhixin",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-01T17:01:46.000Z"
       }
@@ -3272,13 +3472,31 @@
       "firstSeenAt": "2026-12-02T08:54:46.445Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 30,
+      "score": 38,
       "ai": {
         "title": "OpenAI 与 AWS 扩展合作",
         "summary": "OpenAI 与 AWS 扩展合作，助力企业加强网络防御。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-02T08:55:47.892Z"
+      },
+      "related": [
+        {
+          "id": "jlmdaz5oer",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
+          "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+          "publishedAt": "2026-12-04T01:30:07.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-01T16:30:00.000Z"
       }
     },
     {

@@ -547,16 +547,17 @@
       "day": "2026-12-01",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.1,
+      "score": 21.5,
       "metrics": {
-        "stars": 1089
+        "stars": 1172
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）。",
+        "title": "paipiange/uncensored-nsfw-ai-zh：无审查 NSF…",
+        "summary": "开源项目 paipiange/uncensored-nsfw-ai-zh 提供无审查 NSFW AI 图像与视频工具导航。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-02T11:11:14.306Z"
+        "at": "2026-12-04T11:35:07.394Z"
       }
     },
     {
@@ -1185,6 +1186,26 @@
         "具身智能"
       ],
       "score": 18
+    },
+    {
+      "id": "244zkyh979t",
+      "key": "gh:l0k1ngg/how-to-train-your-gpt-zh",
+      "title": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "excerpt": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T09:45:30.000Z",
+      "firstSeenAt": "2026-12-04T11:32:44.476Z",
+      "day": "2026-12-01",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 15.6,
+      "metrics": {
+        "stars": 349
+      }
     },
     {
       "id": "ko8vo82qin",
@@ -3590,9 +3611,9 @@
       "day": "2026-12-01",
       "category": "model",
       "categoryLocked": true,
-      "score": 26.5,
+      "score": 26.6,
       "metrics": {
-        "likes": 326
+        "likes": 337
       },
       "skipLlm": true,
       "dupOf": "29chgwcqphe"
