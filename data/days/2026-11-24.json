@@ -645,7 +645,7 @@
         "Agent"
       ],
       "score": 15,
-      "dupOf": "1yj509geq5j"
+      "dupOf": "1jplxl2f65m"
     },
     {
       "id": "1jbxj4z27yh",
@@ -2900,7 +2900,7 @@
         "Agent"
       ],
       "score": 19,
-      "dupOf": "1yj509geq5j"
+      "dupOf": "1jplxl2f65m"
     },
     {
       "id": "1dybb2k55hc",
@@ -2992,30 +2992,6 @@
       },
       "related": [
         {
-          "id": "betb9me774",
-          "sourceId": "infoq-cn",
-          "sourceName": "InfoQ 中文",
-          "url": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
-          "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
-          "publishedAt": "2026-11-22T02:00:00.000Z"
-        },
-        {
-          "id": "zosn80gf7d",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/",
-          "title": "廉价 AI 推理提供商窃取密钥",
-          "publishedAt": "2026-11-22T12:07:56.000Z"
-        },
-        {
-          "id": "1lp76ep5zp2",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/",
-          "title": "AI 编程 Agent 在模拟职场中任务完成率不足一成",
-          "publishedAt": "2026-11-22T15:15:48.000Z"
-        },
-        {
           "id": "1j7wttdatyi",
           "sourceId": "verge-ai",
           "sourceName": "The Verge AI",
@@ -3024,36 +3000,12 @@
           "publishedAt": "2026-11-23T16:30:11.000Z"
         },
         {
-          "id": "1jplxl2f65m",
-          "sourceId": "verge-ai",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-          "title": "Claude AI 现可自主审查并修复代码",
-          "publishedAt": "2026-11-23T20:00:00.000Z"
-        },
-        {
-          "id": "12mqq6ieq9g",
-          "sourceId": "techcrunch-ai",
-          "sourceName": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-          "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-          "publishedAt": "2026-11-23T22:05:50.000Z"
-        },
-        {
           "id": "17pz0py6yu4",
           "sourceId": "36kr-flash",
           "sourceName": "36氪快讯",
           "url": "https://36kr.com/newsflashes/4082944182326405",
           "title": "OpenAI联合思科发布开源项目Shirudo，实现不停机的AI智能体系统防护",
           "publishedAt": "2026-11-23T23:12:39.000Z"
-        },
-        {
-          "id": "ag04tuhoo8",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/",
-          "title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests on their own",
-          "publishedAt": "2026-11-24T11:26:23.000Z"
         },
         {
           "id": "2bxth9z91pn",
@@ -3065,16 +3017,14 @@
         }
       ],
       "story": {
-        "reports": 10,
+        "reports": 4,
         "sources": [
           "openai",
-          "infoq-cn",
-          "the-decoder",
           "verge-ai",
-          "techcrunch-ai",
-          "36kr-flash"
+          "36kr-flash",
+          "techcrunch-ai"
         ],
-        "firstPublishedAt": "2026-11-22T02:00:00.000Z"
+        "firstPublishedAt": "2026-11-23T16:30:11.000Z"
       }
     },
     {
@@ -3180,7 +3130,7 @@
       "firstSeenAt": "2026-11-23T22:36:01.609Z",
       "day": "2026-11-24",
       "category": "agent",
-      "score": 15,
+      "score": 31,
       "ai": {
         "title": "Claude AI 现可自主审查并修复代码",
         "summary": "Anthropic 推出 Claude Ship，Claude 能审查、修复并批准拉取请求。",
@@ -3188,7 +3138,33 @@
         "model": "glm-4.7-flash",
         "at": "2026-11-23T22:36:53.808Z"
       },
-      "dupOf": "1yj509geq5j"
+      "related": [
+        {
+          "id": "12mqq6ieq9g",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+          "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+          "publishedAt": "2026-11-23T22:05:50.000Z"
+        },
+        {
+          "id": "ag04tuhoo8",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropics-claude-ship-lets-ai-agents-review-fix-and-approve-pull-requests-on-their-own/",
+          "title": "Anthropic's Claude Ship lets AI agents review, fix, and approve pull requests on their own",
+          "publishedAt": "2026-11-24T11:26:23.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "verge-ai",
+          "techcrunch-ai",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-11-23T20:00:00.000Z"
+      }
     },
     {
       "id": "1hxj1k6x9fx",

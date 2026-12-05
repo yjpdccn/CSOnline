@@ -1013,41 +1013,15 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "industry",
-      "score": 46,
-      "related": [
-        {
-          "id": "1cdw0j4llbe",
-          "sourceId": "anthropic",
-          "sourceName": "Anthropic",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "publishedAt": "2026-12-02T17:00:00.000Z"
-        },
-        {
-          "id": "267xng4ple9",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-          "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-          "publishedAt": "2026-12-04T11:27:36.000Z"
-        }
-      ],
-      "story": {
-        "reports": 3,
-        "sources": [
-          "openai",
-          "anthropic",
-          "the-decoder"
-        ],
-        "firstPublishedAt": "2026-12-02T08:00:00.000Z"
-      },
+      "score": 30,
       "aiAttempts": 2,
       "ai": {
         "summary": "多家科技巨头支持向后量子密码学标准过渡。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-04T01:08:18.906Z"
-      }
+      },
+      "dupOf": "254ryfgtbad"
     },
     {
       "id": "jpa9jlsh1t",
@@ -2714,6 +2688,29 @@
       }
     },
     {
+      "id": "13onu4k8lur",
+      "key": "gh:openai/mcpfs",
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "excerpt": "MCP Filesystem Tools",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-01T22:52:12.000Z",
+      "firstSeenAt": "2026-12-05T19:13:41.706Z",
+      "day": "2026-12-02",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "MCP"
+      ],
+      "score": 21.6,
+      "metrics": {
+        "stars": 1207
+      }
+    },
+    {
       "id": "kg93q8brvm",
       "key": "url:blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
       "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
@@ -3093,9 +3090,9 @@
       "day": "2026-12-02",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 18.9,
+      "score": 20.7,
       "metrics": {
-        "stars": 736
+        "stars": 1029
       },
       "ai": {
         "title": "seeARMS/keystone：UniFi Protect 的开源 AI 密…",

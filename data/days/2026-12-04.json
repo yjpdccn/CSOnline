@@ -45,8 +45,15 @@
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
-      "category": "industry",
-      "score": 30
+      "category": "model",
+      "score": 36,
+      "ai": {
+        "title": "Ash：面向边缘的物理 AI 模型",
+        "summary": "Hugging Face 发布 Ash，一个专为边缘设备设计的物理 AI 模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:35.678Z"
+      }
     },
     {
       "id": "255ip4m2959",
@@ -62,7 +69,14 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "比尔·盖茨警告 AI 攻击将先于 AI 代码修复安全漏洞。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "e332o8ydfk",
@@ -84,9 +98,16 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 16,
+      "score": 19.3,
       "metrics": {
-        "stars": 390
+        "stars": 785
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Blender AI MCP 插件支持多模型和多智能体工作流。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
       }
     },
     {
@@ -120,9 +141,16 @@
       "day": "2026-12-04",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 16.1,
+      "score": 19.4,
       "metrics": {
-        "stars": 396
+        "stars": 802
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "MIT 发布免费 AI API，兼容 OpenAI 接口。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
       }
     },
     {
@@ -138,8 +166,15 @@
       "publishedAt": "2026-12-04T13:57:34.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
-      "category": "agent",
-      "score": 15
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "DoorDash 系统遭自动化 AI 工具攻击导致数据泄露。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "4xvx67vjr4",
@@ -154,12 +189,19 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 29.6,
+      "score": 30,
       "metrics": {
-        "points": 255,
-        "comments": 146
+        "points": 267,
+        "comments": 150
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50760716"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
+      "ai": {
+        "title": "OpenAI 收入未达标引发科技股抛售",
+        "summary": "市场担忧 OpenAI 收入未达标，引发科技股抛售。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:35.678Z"
+      }
     },
     {
       "id": "1so1iz1t1h7",
@@ -190,12 +232,19 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 35.8,
+      "score": 36,
       "metrics": {
-        "points": 582,
-        "comments": 324
+        "points": 610,
+        "comments": 345
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50760520"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
+      "ai": {
+        "title": "GCP AI 警报误发导致 7.6 万美元账单",
+        "summary": "用户因 GCP 20 分钟 AI 警报误发导致 7.6 万美元账单，被送交催收。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:35.678Z"
+      }
     },
     {
       "id": "12s2cni970m",
@@ -299,11 +348,18 @@
       "publishedAt": "2026-12-04T13:00:00.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "算力成本可能是限制 AI Agent 无序扩张的主要障碍。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "2ax6nym7jg3",
@@ -399,7 +455,14 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Google 要求网站升级加密以应对后量子密码学。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "pkbeo1s5u3",
@@ -498,7 +561,14 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "multimodal",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 视频可重构现实，辨别真伪难度增加。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "19a6ch5rwwa",
@@ -535,10 +605,10 @@
       "keywords": [
         "A2UI"
       ],
-      "score": 20.4,
+      "score": 30,
       "metrics": {
-        "stars": 17330,
-        "starsToday": 231
+        "stars": 18013,
+        "starsToday": 969
       },
       "ai": {
         "title": "OpenUI 生成式 UI 标准",
@@ -566,10 +636,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 16.1,
+      "score": 25.7,
       "metrics": {
-        "stars": 31442,
-        "starsToday": 102
+        "stars": 31819,
+        "starsToday": 513
       },
       "ai": {
         "title": "Infisical 安全平台",
@@ -625,7 +695,7 @@
       "day": "2026-12-04",
       "category": "paper",
       "score": 15,
-      "dupOf": "2nag6scklj"
+      "dupOf": "254ryfgtbad"
     },
     {
       "id": "1klgolpb171",
@@ -1105,6 +1175,33 @@
       "score": 18
     },
     {
+      "id": "275pkbv0ba",
+      "key": "gh:dimitrifourny/vibeos",
+      "title": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "excerpt": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T07:40:42.000Z",
+      "firstSeenAt": "2026-12-05T19:13:41.706Z",
+      "day": "2026-12-04",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 17.5,
+      "metrics": {
+        "stars": 553
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "LLM 编写的 Rust arm64 OS，无依赖且体积小。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
+    },
+    {
       "id": "1au60s0cdbx",
       "key": "url:leiphone.com/category/industrynews/zsTsif3G5uJLZLse.html",
       "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
@@ -1176,8 +1273,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 514,
-        "comments": 360
+        "points": 663,
+        "comments": 447
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
       "ai": {
@@ -1396,10 +1493,10 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 34.1,
+      "score": 34.3,
       "metrics": {
-        "points": 361,
-        "comments": 327
+        "points": 366,
+        "comments": 342
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
       "ai": {
@@ -2031,8 +2128,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 844,
-        "comments": 462
+        "points": 862,
+        "comments": 478
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
       "ai": {
@@ -2293,10 +2390,10 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "agent",
-      "score": 28.9,
+      "score": 29.1,
       "metrics": {
-        "points": 208,
-        "comments": 207
+        "points": 212,
+        "comments": 211
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
       "ai": {
@@ -2321,7 +2418,7 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "model",
-      "score": 86.8,
+      "score": 87.3,
       "related": [
         {
           "id": "29qtu87y0rg",
@@ -2359,22 +2456,31 @@
           "url": "https://36kr.com/newsflashes/4097700109567239",
           "title": "MiniMax发布新一代原生多模态旗舰模型M4",
           "publishedAt": "2026-12-04T09:43:57.000Z"
+        },
+        {
+          "id": "uxxhel7ued",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+          "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+          "publishedAt": "2026-12-05T13:10:04.000Z"
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 7,
         "sources": [
           "36kr-flash",
           "hackernews",
           "github-new",
           "36kr-ai",
-          "leiphone"
+          "leiphone",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-03T15:52:34.000Z",
         "metrics": {
-          "points": 563,
+          "points": 566,
           "comments": 204,
-          "stars": 924
+          "stars": 1015
         }
       },
       "ai": {
@@ -2526,7 +2632,7 @@
         ],
         "firstPublishedAt": "2026-12-03T02:45:46.000Z",
         "metrics": {
-          "likes": 4415
+          "likes": 5021
         }
       },
       "ai": {
@@ -2555,10 +2661,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.6,
+      "score": 25.3,
       "metrics": {
-        "upvotes": 87,
-        "comments": 2
+        "upvotes": 95,
+        "comments": 3
       },
       "ai": {
         "title": "首尔世界模型 2",
@@ -2585,7 +2691,7 @@
       "categoryLocked": true,
       "score": 30.2,
       "metrics": {
-        "upvotes": 233,
+        "upvotes": 234,
         "comments": 3
       },
       "ai": {
@@ -2611,12 +2717,12 @@
       "day": "2026-12-04",
       "category": "paper",
       "categoryLocked": true,
-      "score": 26.6,
+      "score": 27.3,
       "metrics": {
-        "upvotes": 115,
+        "upvotes": 126,
         "comments": 1
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "提出 Recurloop Transformer，探索在固定参数下的效率提升。",
         "category": "paper",
@@ -2642,10 +2748,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30.4,
+      "score": 30.5,
       "metrics": {
-        "upvotes": 276,
-        "comments": 8
+        "upvotes": 281,
+        "comments": 9
       },
       "ai": {
         "title": "GUI 定位能否匹配人类效率",
@@ -2673,7 +2779,14 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Sierra 利用 Codex 在两天内完成原本需三个月的工作。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
+      }
     },
     {
       "id": "102yhkb2gjg",
@@ -2693,10 +2806,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.1,
+      "score": 23.8,
       "metrics": {
-        "upvotes": 70,
+        "upvotes": 77,
         "comments": 2
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI Agent 在测试时执行程序以提升几何感知任务。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
       }
     },
     {
@@ -2952,10 +3072,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 30.9,
+      "score": 31,
       "metrics": {
-        "points": 262,
-        "comments": 241
+        "points": 263,
+        "comments": 242
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50752383",
       "ai": {
@@ -3002,10 +3122,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "opensource",
-      "score": 32.3,
+      "score": 32.4,
       "metrics": {
-        "points": 403,
-        "comments": 104
+        "points": 404,
+        "comments": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50751970",
       "ai": {
@@ -3203,10 +3323,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 23.6,
+      "score": 23.7,
       "metrics": {
-        "points": 116,
-        "comments": 102
+        "points": 117,
+        "comments": 103
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50749819",
       "ai": {
@@ -3488,8 +3608,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 803,
-        "comments": 624
+        "points": 817,
+        "comments": 626
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50748168",
       "ai": {

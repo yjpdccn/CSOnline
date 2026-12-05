@@ -39,11 +39,11 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 58.8,
+      "score": 59.3,
       "metrics": {
-        "points": 563,
+        "points": 566,
         "comments": 204,
-        "stars": 924
+        "stars": 1015
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
       "alsoOn": [
@@ -401,10 +401,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "paper",
-      "score": 29,
+      "score": 29.4,
       "metrics": {
-        "points": 243,
-        "comments": 128
+        "points": 257,
+        "comments": 130
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
       "aiAttempts": 1,
@@ -625,10 +625,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "model",
-      "score": 61.8,
+      "score": 62,
       "metrics": {
-        "points": 174,
-        "comments": 17
+        "points": 176,
+        "comments": 19
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
       "alsoOn": [
@@ -754,9 +754,16 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19,
+      "score": 19.1,
       "metrics": {
-        "stars": 751
+        "stars": 758
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Dictator for Windows 是一款可在任何应用中打字的 AI 代理。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-05T19:15:57.492Z"
       }
     },
     {
@@ -948,7 +955,25 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "axaenks72i",
+          "sourceId": "simonw",
+          "sourceName": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+          "title": "Anthropic 与 OpenAI 联合声明：关注密码学进展",
+          "publishedAt": "2026-12-05T18:13:53.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "simonw"
+        ],
+        "firstPublishedAt": "2026-12-03T10:22:24.736Z"
+      }
     },
     {
       "id": "1fb14s9pyg5",
@@ -1193,8 +1218,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 546,
-        "comments": 455
+        "points": 547,
+        "comments": 458
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50742477",
       "aiAttempts": 2,
@@ -1771,7 +1796,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 4415
+        "likes": 5021
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -2255,8 +2280,8 @@
       "category": "industry",
       "score": 35,
       "metrics": {
-        "points": 995,
-        "comments": 233
+        "points": 1000,
+        "comments": 237
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
       "aiAttempts": 2,
@@ -2280,10 +2305,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 30.4,
+      "score": 30.5,
       "metrics": {
-        "points": 277,
-        "comments": 161
+        "points": 279,
+        "comments": 166
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736151",
       "ai": {
@@ -2309,9 +2334,9 @@
       "day": "2026-12-03",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.7,
+      "score": 23.4,
       "metrics": {
-        "stars": 1448
+        "stars": 1625
       },
       "ai": {
         "title": "luka0x12/Lyra：使用 RTX 3060 Ti 训练的 326M 参…",
@@ -2386,8 +2411,8 @@
       "category": "paper",
       "score": 40,
       "metrics": {
-        "points": 877,
-        "comments": 565
+        "points": 880,
+        "comments": 567
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
       "aiAttempts": 2,
@@ -2506,7 +2531,7 @@
       "keywords": [
         "语音"
       ],
-      "score": 47.4,
+      "score": 55.4,
       "related": [
         {
           "id": "eqk1zlc9gm",
@@ -2515,13 +2540,22 @@
           "url": "https://news.ycombinator.com/item?id=50699217",
           "title": "用 Gemini 4 代码初始化 LLM 权重",
           "publishedAt": "2026-11-30T13:00:19.000Z"
+        },
+        {
+          "id": "2fyjq65hwt7",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+          "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+          "publishedAt": "2026-12-05T16:07:52.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "verge-ai",
-          "hackernews"
+          "hackernews",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-11-30T13:00:19.000Z",
         "metrics": {
@@ -2609,7 +2643,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 7981
+        "stars": 9385
       },
       "ai": {
         "title": "forma: 专为 AI 代理设计的轻量级 3D 建模引擎",
@@ -2770,7 +2804,7 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 30,
-      "dupOf": "2nag6scklj"
+      "dupOf": "254ryfgtbad"
     },
     {
       "id": "yua2cffj6m",
