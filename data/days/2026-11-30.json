@@ -216,10 +216,26 @@
           "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
           "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
           "publishedAt": "2026-12-02T16:55:23.000Z"
+        },
+        {
+          "id": "296cuhfama6",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+          "publishedAt": "2026-12-04T18:45:03.000Z"
+        },
+        {
+          "id": "fv78z730kb",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "publishedAt": "2026-12-04T18:52:15.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 5,
         "sources": [
           "verge-ai",
           "techcrunch-ai"
@@ -1384,6 +1400,30 @@
       "day": "2026-11-30",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "24ae9sjudzp",
+      "key": "gh:xuliang2024/wechat-notify-agent",
+      "title": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "excerpt": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T09:07:21.000Z",
+      "firstSeenAt": "2026-12-05T04:21:17.383Z",
+      "day": "2026-11-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 16.6,
+      "metrics": {
+        "stars": 451
+      }
     },
     {
       "id": "2bb5g8xtft4",
@@ -3689,6 +3729,26 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:39.613Z"
+      }
+    },
+    {
+      "id": "2bhqbrsky4",
+      "key": "gh:sfumato-ai/tela",
+      "title": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "excerpt": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-29T20:33:26.000Z",
+      "firstSeenAt": "2026-12-05T04:21:17.383Z",
+      "day": "2026-11-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 16.3,
+      "metrics": {
+        "stars": 421
       }
     },
     {

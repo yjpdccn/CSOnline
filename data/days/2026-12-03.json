@@ -39,11 +39,11 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 57.5,
+      "score": 58.8,
       "metrics": {
-        "points": 513,
-        "comments": 174,
-        "stars": 768
+        "points": 563,
+        "comments": 204,
+        "stars": 924
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
       "alsoOn": [
@@ -401,10 +401,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "paper",
-      "score": 28.5,
+      "score": 29,
       "metrics": {
-        "points": 231,
-        "comments": 123
+        "points": 243,
+        "comments": 128
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
       "aiAttempts": 1,
@@ -625,10 +625,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "model",
-      "score": 61.4,
+      "score": 61.8,
       "metrics": {
-        "points": 165,
-        "comments": 15
+        "points": 174,
+        "comments": 17
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
       "alsoOn": [
@@ -735,6 +735,29 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "14911zcf3a0",
+      "key": "gh:sarvarbekabdupattoyev/dictator-win",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "excerpt": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T11:33:09.000Z",
+      "firstSeenAt": "2026-12-05T04:21:17.383Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 19,
+      "metrics": {
+        "stars": 751
+      }
     },
     {
       "id": "zcary64jm1",
@@ -1170,8 +1193,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 541,
-        "comments": 433
+        "points": 546,
+        "comments": 455
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50742477",
       "aiAttempts": 2,
@@ -1373,7 +1396,25 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "z6g93p86lm",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+          "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+          "publishedAt": "2026-12-05T03:09:13.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-03T07:04:46.389Z"
+      }
     },
     {
       "id": "ofnk7l39kd",
@@ -1730,7 +1771,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 2881
+        "likes": 4415
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -2214,8 +2255,8 @@
       "category": "industry",
       "score": 35,
       "metrics": {
-        "points": 989,
-        "comments": 231
+        "points": 995,
+        "comments": 233
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
       "aiAttempts": 2,
@@ -2239,10 +2280,10 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 28.5,
+      "score": 30.4,
       "metrics": {
-        "points": 231,
-        "comments": 121
+        "points": 277,
+        "comments": 161
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50736151",
       "ai": {
@@ -2268,9 +2309,9 @@
       "day": "2026-12-03",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.9,
+      "score": 22.7,
       "metrics": {
-        "stars": 1058
+        "stars": 1448
       },
       "ai": {
         "title": "luka0x12/Lyra：使用 RTX 3060 Ti 训练的 326M 参…",
@@ -2345,8 +2386,8 @@
       "category": "paper",
       "score": 40,
       "metrics": {
-        "points": 869,
-        "comments": 559
+        "points": 877,
+        "comments": 565
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
       "aiAttempts": 2,
@@ -2509,10 +2550,10 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 27.8,
+      "score": 28.1,
       "metrics": {
-        "points": 189,
-        "comments": 171
+        "points": 193,
+        "comments": 177
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50733215",
       "aiAttempts": 1,
@@ -2568,7 +2609,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 6547
+        "stars": 7981
       },
       "ai": {
         "title": "forma: 专为 AI 代理设计的轻量级 3D 建模引擎",
@@ -2654,7 +2695,7 @@
       "score": 30.3,
       "metrics": {
         "points": 132,
-        "comments": 23
+        "comments": 24
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50732125",
       "related": [
@@ -2676,7 +2717,7 @@
         "firstPublishedAt": "2026-12-02T17:13:01.000Z",
         "metrics": {
           "points": 132,
-          "comments": 23
+          "comments": 24
         }
       },
       "aiAttempts": 2,
@@ -2832,7 +2873,7 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-03",
       "category": "industry",
-      "score": 23,
+      "score": 31,
       "related": [
         {
           "id": "238kw3ojte0",
@@ -2841,13 +2882,22 @@
           "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
           "title": "Instagram cracks down on undisclosed realistic AI-generated content",
           "publishedAt": "2026-12-02T16:00:00.000Z"
+        },
+        {
+          "id": "19a6ch5rwwa",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+          "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+          "publishedAt": "2026-12-04T11:38:39.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "verge-ai",
-          "techcrunch-ai"
+          "techcrunch-ai",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-02T16:00:00.000Z"
       },
