@@ -75,6 +75,13 @@ function settleMove(market: MarketFile, event: MarketEvent): MarketEvent | undef
   return close && { ...event, title: close.title, detail: close.detail };
 }
 
+/** A recorded event under the current rules: moves take the settled close, appointment-only policy news drops out. */
+function recheck(market: MarketFile, event: MarketEvent): MarketEvent | undefined {
+  if (event.kind === "move") return settleMove(market, event);
+  if (event.kind === "policy" && appointmentOnly(event.title)) return undefined;
+  return event;
+}
+
 /** Enter the low band under 20%, leave it above 25%; enter the high band over 80%, leave it under 75%. */
 export function nextBand(previous: ValuationBand | undefined, percentile: number): ValuationBand {
   const { low, high, margin } = INVEST_RULES.events.valuationBands;
@@ -112,7 +119,18 @@ const DECISION = /利率决议|利率决定|按兵不动|维持.{0,8}利率|宣�
 const PBOC_MOVE = /降准|降息|(?:下调|上调).{0,12}(?:LPR|贷款市场报价利率|存款准备金率|政策利率|逆回购利率)/;
 const MAJOR_BANKS = new Set(["cb:fed", "cb:ecb", "cb:boj", "cb:boe", "cb:pboc"]);
 const POLICY_TOPICS = new Set(["policy-cn", "policy-us", "pboc", "fed", "cb"]);
-const POLICY_ACTION = /宣布|出台|发布|实施|暂停|加征|关税|禁令|制裁|平准|入市|座谈会|一揽子|新政|紧急/;
+/** A policy headline announces something ("宣布", "发布") or names a measure. */
+const POLICY_MEASURE = /出台|实施|暂停|加征|关税|禁令|制裁|平准|入市|座谈会|一揽子|新政|紧急/;
+const POLICY_ACTION = new RegExp(`宣布|发布|${POLICY_MEASURE.source}`);
+/** Who takes which post: "特朗普宣布美国常驻联合国代表出任白宫新闻秘书". */
+const APPOINTMENT = /任命|提名|出任|接任|继任|担任|人选|履新/;
+/** Central banks, finance, commerce and trade, financial regulators, economic advisers and statistics offices. */
+const ECONOMIC_POST = /联储|央行|银行|财政|财长|财务大臣|财相|商务部|贸易|USTR|经济|金融|货币|证监会|证交会|证券|\bSEC\b|期货|外汇局|金管局|发改委|国资委|统计局|劳工|预算|\bIMF\b/;
+
+/** An appointment announced without a measure is policy news only when the post sets economic or financial policy. */
+function appointmentOnly(title: string): boolean {
+  return APPOINTMENT.test(title) && !POLICY_MEASURE.test(title) && !ECONOMIC_POST.test(title);
+}
 
 /** Rate decisions and widely covered policy news from the last day or two of ranked news. */
 function newsEvents(ranked: RankedCard[], now: Date): MarketEvent[] {
@@ -141,7 +159,7 @@ function newsEvents(ranked: RankedCard[], now: Date): MarketEvent[] {
     }
     if (policies < 2 && published >= policySince && topics.some((t) => POLICY_TOPICS.has(t)) && !PREVIEW.test(item.title)) {
       const wide = sources >= INVEST_RULES.events.policySources;
-      if (wide && POLICY_ACTION.test(item.title)) {
+      if (wide && POLICY_ACTION.test(item.title) && !appointmentOnly(item.title)) {
         policies++;
         out.push({ id: `policy:${item.id}`, kind: "policy", at: item.publishedAt, title, detail: `${item.sourceName} 等 ${sources} 家来源报道`, url: item.url });
       }
@@ -153,7 +171,7 @@ function newsEvents(ranked: RankedCard[], now: Date): MarketEvent[] {
 export function detectEvents(input: { market: MarketFile; ranked: RankedCard[]; previous: EventsFile | null; now: Date }): EventsFile {
   const { market, ranked, previous, now } = input;
   const cutoff = now.getTime() - RETENTION_DAYS * 86_400_000;
-  const kept = (previous?.events ?? []).filter((e) => Date.parse(e.at) >= cutoff).flatMap((e) => (e.kind === "move" ? (settleMove(market, e) ?? []) : [e]));
+  const kept = (previous?.events ?? []).filter((e) => Date.parse(e.at) >= cutoff).flatMap((e) => recheck(market, e) ?? []);
   const known = new Set(kept.map((e) => e.id));
   const valuation = valuations(market, previous?.bands ?? {});
   // The first run only records the bands: a crossing needs a band to cross from.

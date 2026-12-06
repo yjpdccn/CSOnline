@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { INVEST_SOURCES } from "@/config/invest-news";
-import { detectEvents, eventObservations, nextBand } from "@/lib/invest/events";
+import { detectEvents, eventObservations, nextBand, type EventsFile } from "@/lib/invest/events";
 import { compareFlashes, flashSignature } from "@/lib/invest/flash";
 import { mergeNews, rankNews, toInvestItem } from "@/lib/invest/news";
 import { diffNotifications, formatMessage } from "@/lib/invest/notify";
@@ -106,6 +106,26 @@ describe("major events", () => {
       ["rate", "日本央行将政策利率维持在1.25%不变，符合市场预期"],
       ["policy", "央行、证监会将于周一召开座谈会 研究推动支持资本市场工具使用"],
     ]);
+  });
+
+  it("skips appointments to posts that set no economic or financial policy", () => {
+    const policyNews = (title: string) => {
+      const items = ["wscn-global", "em-focus", "cls", "sina"].map((id, i) => flash(id, title, 60 + i));
+      return detectEvents({ market: market({}), ranked: rankNews(mergeNews([], items, NOW).items, NOW), previous: null, now: NOW }).events.map((e) => e.title);
+    };
+    expect(policyNews("特朗普宣布美国常驻联合国代表出任白宫新闻秘书")).toEqual([]);
+    expect(policyNews("特朗普宣布提名米兰出任美联储理事")).toEqual(["特朗普宣布提名米兰出任美联储理事"]);
+    expect(policyNews("国务院宣布任命吴清为中国证监会主席")).toEqual(["国务院宣布任命吴清为中国证监会主席"]);
+    expect(policyNews("特朗普宣布提名赫格塞斯出任国防部长 并对伊朗实施新制裁")).toHaveLength(1);
+    const recorded: EventsFile = {
+      updatedAt: "",
+      bands: {},
+      events: [
+        { id: "policy:2ahg7u33pxh", kind: "policy", at: "2026-11-02T01:30:00Z", title: "特朗普宣布美国常驻联合国代表出任白宫新闻秘书", detail: "华尔街见闻 等 4 家来源报道" },
+        { id: "policy:fed", kind: "policy", at: "2026-11-02T01:00:00Z", title: "特朗普宣布提名米兰出任美联储理事", detail: "华尔街见闻 等 4 家来源报道" },
+      ],
+    };
+    expect(detectEvents({ market: market({}), ranked: [], previous: recorded, now: NOW }).events.map((e) => e.id)).toEqual(["policy:fed"]);
   });
 
   it("does not take a meeting calendar or a meeting without a decision for a decision", () => {
