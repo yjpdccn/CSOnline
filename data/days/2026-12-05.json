@@ -18,10 +18,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 31.5,
+      "score": 33.7,
       "metrics": {
-        "points": 347,
-        "comments": 122
+        "points": 437,
+        "comments": 152
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
       "ai": {
@@ -69,7 +69,7 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 61.7,
+      "score": 61.8,
       "related": [
         {
           "id": "dw5bth0974",
@@ -106,8 +106,8 @@
         ],
         "firstPublishedAt": "2026-12-05T01:56:13.000Z",
         "metrics": {
-          "points": 253,
-          "comments": 157
+          "points": 254,
+          "comments": 160
         }
       },
       "ai": {
@@ -366,10 +366,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "industry",
-      "score": 22.9,
+      "score": 23.8,
       "metrics": {
-        "points": 126,
-        "comments": 49
+        "points": 144,
+        "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
       "ai": {
@@ -393,10 +393,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 20.7,
+      "score": 21.3,
       "metrics": {
-        "points": 109,
-        "comments": 13
+        "points": 119,
+        "comments": 14
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
       "aiAttempts": 1,
@@ -442,9 +442,9 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "model",
-      "score": 31,
+      "score": 31.2,
       "metrics": {
-        "points": 155,
+        "points": 159,
         "comments": 82
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
@@ -514,10 +514,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 21.3,
+      "score": 21.4,
       "metrics": {
-        "points": 101,
-        "comments": 42
+        "points": 102,
+        "comments": 43
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
       "ai": {
@@ -1631,10 +1631,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 29.7,
+      "score": 29.8,
       "metrics": {
-        "points": 253,
-        "comments": 157
+        "points": 254,
+        "comments": 160
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
       "ai": {
@@ -1794,8 +1794,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 797,
-        "comments": 413
+        "points": 805,
+        "comments": 419
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
       "aiAttempts": 1,
@@ -1854,6 +1854,28 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:15:57.492Z"
       }
+    },
+    {
+      "id": "100pvb8ynn6",
+      "key": "hf:sliderforthewin/looped-qwen4-35b-a3b",
+      "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 215 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-05T00:03:40.000Z",
+      "firstSeenAt": "2026-12-06T13:05:49.992Z",
+      "day": "2026-12-05",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 24.3,
+      "metrics": {
+        "likes": 215
+      },
+      "skipLlm": true,
+      "dupOf": "z6ljgu7814"
     },
     {
       "id": "fzma4lijc2",
@@ -1916,9 +1938,9 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 27.3,
+      "score": 43.5,
       "metrics": {
-        "points": 241,
+        "points": 244,
         "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
@@ -1928,6 +1950,29 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:14:56.970Z"
+      },
+      "related": [
+        {
+          "id": "6bhdpwlb07",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "title": "google-deepmind/formal-papers",
+          "publishedAt": "2026-12-04T17:14:54.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "hackernews",
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-04T17:14:54.000Z",
+        "metrics": {
+          "points": 244,
+          "comments": 52,
+          "stars": 618
+        }
       }
     },
     {
@@ -1966,10 +2011,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "opensource",
-      "score": 23,
+      "score": 23.1,
       "metrics": {
         "points": 128,
-        "comments": 52
+        "comments": 53
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
       "ai": {
@@ -2099,10 +2144,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "model",
-      "score": 40.1,
+      "score": 40.2,
       "metrics": {
         "points": 404,
-        "comments": 238
+        "comments": 241
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
       "aiAttempts": 1,
@@ -2160,6 +2205,27 @@
           "likes": 225
         }
       }
+    },
+    {
+      "id": "6bhdpwlb07",
+      "key": "gh:google-deepmind/formal-papers",
+      "title": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "excerpt": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T17:14:54.000Z",
+      "firstSeenAt": "2026-12-06T13:05:49.992Z",
+      "day": "2026-12-05",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 18.1,
+      "metrics": {
+        "stars": 618
+      },
+      "dupOf": "2dcmlwgdnwb"
     },
     {
       "id": "1h0ykywmtap",
@@ -2248,10 +2314,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 28.8,
+      "score": 28.9,
       "metrics": {
         "points": 235,
-        "comments": 133
+        "comments": 136
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50763084",
       "aiAttempts": 1,
@@ -2304,8 +2370,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 984,
-        "comments": 673
+        "points": 987,
+        "comments": 674
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
       "aiAttempts": 1,
