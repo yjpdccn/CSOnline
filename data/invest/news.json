@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-05T19:13:41.706Z",
+  "updatedAt": "2026-12-06T03:56:25.911Z",
   "items": [
+    {
+      "id": "q2cbp2x8nc",
+      "key": "sina:5261204",
+      "title": "华泰证券12月FOMC前瞻：预计将加息25bp",
+      "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccyzv4201423.d.html",
+      "lang": "zh",
+      "sourceId": "sina",
+      "sourceName": "新浪财经",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-06T01:39:00.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 18,
+      "topics": [
+        "fed",
+        "macro-us"
+      ],
+      "excerpt": "华泰证券研报表示，北京时间12月10日（周四）凌晨美联储将公布12月议息会议决定，考虑到经济基本面不弱、核心通胀粘性超预期、美联储委员普遍更鹰，华泰证券预计会议将加息25bp至4.00%—4.25%。同时，预计在新的经济预测摘要SEP中，美联储将下调增长、上调通胀预测，小幅上调失业率；预计点阵图显示2027年由维持利率不变转为至少加息1次，释放鹰派加息信号。向前看，基准情形下预计美联储于2027年1月下旬加息1次，后续利率路径取决于AI融资和流动性风险。若高利率下新云厂商信用风险爆发，可能倒逼美联储转向宽松。"
+    },
+    {
+      "id": "1mxo5yclld4",
+      "key": "url:cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "lang": "en",
+      "sourceId": "cnbc-top",
+      "sourceName": "CNBC",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-05T19:16:29.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 15,
+      "topics": [
+        "us-stocks"
+      ],
+      "excerpt": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short."
+    },
     {
       "id": "2kjrjvs54l",
       "key": "url:cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -27,6 +66,26 @@
       }
     },
     {
+      "id": "228uvy28vfm",
+      "key": "em:202612053948445867",
+      "title": "非农爆冷美股意外暴跌 年末行情还有戏吗？",
+      "url": "https://finance.eastmoney.com/a/202612053948445867.html",
+      "lang": "zh",
+      "sourceId": "em-commodity",
+      "sourceName": "东方财富·商品",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-05T16:01:00.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 18,
+      "topics": [
+        "us-stocks",
+        "macro-us"
+      ],
+      "excerpt": "美国关键非农数据意外爆冷。12月4日，美国劳工统计局公布的数据显示，11月季调后非农就业人数减少6000人，市场预期为增加9万人。9月和10月数据合计下修7.8万人，9月新增就业修正后仅剩3000人。分行业看，休闲和酒店业、运输仓储业以及政府部门是主要拖累，零售业和金融业也在减少岗位。医疗保健和制造业则分别新增1.7万和1.3万个岗位，后者持续受益于AI投资热潮和国防开支增加。"
+    },
+    {
       "id": "i5vsbi1b19",
       "key": "url:cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
       "title": "Trump names Michael Waltz as White House press secretary",
@@ -49,7 +108,8 @@
         "summary": "迈克尔·沃尔茨被任命为下一任白宫新闻秘书。",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:19:24.889Z"
-      }
+      },
+      "dupOf": "2ahg7u33pxh"
     },
     {
       "id": "1hkdpqg5u1r",
@@ -477,7 +537,7 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "industry",
-      "score": 34,
+      "score": 42,
       "topics": [
         "policy-us"
       ],
@@ -499,14 +559,23 @@
           "url": "https://www.cls.cn/detail/2553814",
           "title": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
           "publishedAt": "2026-12-05T04:24:48.000Z"
+        },
+        {
+          "id": "i5vsbi1b19",
+          "sourceId": "cnbc-top",
+          "sourceName": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+          "title": "特朗普任命迈克尔·沃尔茨为白宫新闻秘书",
+          "publishedAt": "2026-12-05T15:01:02.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "wscn-global",
           "em-focus",
-          "cls"
+          "cls",
+          "cnbc-top"
         ],
         "firstPublishedAt": "2026-12-05T04:24:00.000Z"
       }
@@ -23190,8 +23259,7 @@
       "topics": [
         "policy-us"
       ],
-      "excerpt": "美国总统特朗普再次推动为人工智能（AI）更名，称美国证券交易委员会计划强制使用“超级智能”一词，取代“人工智能”。彭博社报道，美国证交会可通过多种方式，要求上市企业遵循特朗普偏好的用语。根据现有法律，证交会有权界定相关术语，并告知企业，使用类似的用语可能误导投资者。",
-      "dupOf": "6d0zuypx27"
+      "excerpt": "美国总统特朗普再次推动为人工智能（AI）更名，称美国证券交易委员会计划强制使用“超级智能”一词，取代“人工智能”。彭博社报道，美国证交会可通过多种方式，要求上市企业遵循特朗普偏好的用语。根据现有法律，证交会有权界定相关术语，并告知企业，使用类似的用语可能误导投资者。"
     },
     {
       "id": "14o8038mbld",
@@ -23270,188 +23338,6 @@
         "policy-cn"
       ],
       "excerpt": "2026年11月29日，2026年中缅边民大联欢——纪念中缅边民联欢大会70周年活动在云南芒市举行。中共中央政治局委员、外交部长王毅与缅甸外长丁貌瑞共同向活动致贺信。王毅表示，70年前，中缅两国老一辈领导人共同出席中缅边民联欢大会，树立了邻国睦邻友好、民心相通的典范。70载风雨同舟，中缅胞波情谊历久弥坚。习近平主席2020年历史性访问缅甸，引领中缅关系进入构建命运共同体的新时代。今年6月，习近平主席同来华访问的敏昂莱总统会谈，就推进中缅命运共同体建设、拉紧民心纽带达成新的重要共识。中方愿同缅方落实两国元首会晤成果，传承世代友好，推进互利合作，促进边境和…"
-    },
-    {
-      "id": "sptse1jubl",
-      "key": "em:202611293942439885",
-      "title": "金价大跌，金店卖爆了",
-      "url": "https://finance.eastmoney.com/a/202611293942439885.html",
-      "lang": "zh",
-      "sourceId": "em-commodity",
-      "sourceName": "东方财富·商品",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-29T03:11:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 18,
-      "topics": [
-        "gold"
-      ],
-      "excerpt": "自今年9月以来，国际黄金价格已经连续3个月震荡下行。本周三（25日），现货黄金价格一度跌破每盎司3500美元的整数关口，创下自2025年9月以来新低。金价回调，消费者购金热情明显上涨。记者在深圳水贝市场走访中发现，有金店销量增长50%，周末店里人多到挤不进来。"
-    },
-    {
-      "id": "2ck6tb6r8b7",
-      "key": "em:202611293942431724",
-      "title": "期市再添丁！瓦楞纸期货和期权 定档12月18日",
-      "url": "https://finance.eastmoney.com/a/202611293942431724.html",
-      "lang": "zh",
-      "sourceId": "em-commodity",
-      "sourceName": "东方财富·商品",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-29T01:32:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 18,
-      "topics": [
-        "policy-cn"
-      ],
-      "excerpt": "11月27日，中国证监会公告，同意上海期货交易所（下称上期所）瓦楞纸期货和期权注册。同日，上期所就瓦楞纸期货、期权上市相关事宜连发多条公告，两大新品种合约和业务细则对外公布，并确定都将于12月18日正式上市。"
-    },
-    {
-      "id": "266h8hw90ul",
-      "key": "em:202611293942428380",
-      "title": "“抢金条像买白菜” 专家提示：黄金也能跌得像股票",
-      "url": "https://finance.eastmoney.com/a/202611293942428380.html",
-      "lang": "zh",
-      "sourceId": "em-commodity",
-      "sourceName": "东方财富·商品",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-29T00:59:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 18,
-      "topics": [
-        "gold"
-      ],
-      "excerpt": "长江商学院金融学教授李学楠提醒，黄金的价格波动可以比肩股票。“我们说黄金是避险的，但是这并不意味着它是一个低风险的资产。”"
-    },
-    {
-      "id": "ltkcthstfj",
-      "key": "sina:5245412",
-      "title": "经济日报金观平：稳资本市场就是稳发展大局",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakcei0025492.d.html",
-      "lang": "zh",
-      "sourceId": "sina",
-      "sourceName": "新浪财经",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-28T23:25:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 18,
-      "topics": [
-        "policy-cn"
-      ],
-      "excerpt": "稳资本市场至关重要，如何稳？国常会给出了方法论，“坚持逆周期调节和改革攻坚两手抓”。短期靠调节，长期靠改革，两手都要抓，两手都要硬，力争眼前企稳与长远发展的双重落地。 逆周期调节，破解“当下怎么稳”的问题。在全球经贸金融局势深刻调整的当前，作为信息市、情绪市，资本市场难免会因外围震荡而阶段性波动。逆周期调节，是在市场失灵时补位，在信心动摇时提供流动性背书，阻断“羊群式”恐慌的传染蔓延，让价格信号及时回归价值本源。会议直言“提供充足流动性保障”，意味着“国家队”稳市的弹药是充足的、稳市的工具是丰富的，有能力、有意愿在市场遭遇非理性下挫时入场。底线清晰、决…"
-    },
-    {
-      "id": "1nhv2jl8t5o",
-      "key": "url:cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-      "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-      "url": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
-      "lang": "en",
-      "sourceId": "cnbc-top",
-      "sourceName": "CNBC",
-      "sourceGroup": "media-en",
-      "publishedAt": "2026-11-28T22:40:57.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 15,
-      "topics": [
-        "policy-us"
-      ],
-      "excerpt": "\"He can't be a friend,\" Zelenskyy told the British broadcaster in Kyiv, likening Trump's statement to someone calling Adolf Hitler a friend during World War II.",
-      "ai": {
-        "title": "泽连斯基敦促美国向普京施压，质疑特朗普称其为'朋友'",
-        "summary": "泽连斯基称普京不可能是朋友，将其比作二战时称希特勒为朋友。",
-        "model": "glm-4.7-flash",
-        "at": "2026-11-29T03:49:09.305Z"
-      }
-    },
-    {
-      "id": "u5hvrwo49v",
-      "key": "url:cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "lang": "en",
-      "sourceId": "cnbc-top",
-      "sourceName": "CNBC",
-      "sourceGroup": "media-en",
-      "publishedAt": "2026-11-28T21:25:53.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 15,
-      "topics": [
-        "policy-us"
-      ],
-      "excerpt": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-      "ai": {
-        "title": "特朗普支持的 World Liberty Financial 声称 Binan…",
-        "summary": "特朗普家族支持的 World Liberty Financial 代币过去一天价值缩水超50%。",
-        "model": "glm-4.7-flash",
-        "at": "2026-11-29T03:49:09.305Z"
-      }
-    },
-    {
-      "id": "1adzr4sr9id",
-      "key": "em:202611283942407392",
-      "title": "瑞银：2027年白银反弹幅度或超黄金",
-      "url": "https://finance.eastmoney.com/a/202611283942407392.html",
-      "lang": "zh",
-      "sourceId": "em-commodity",
-      "sourceName": "东方财富·商品",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-28T19:35:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 18,
-      "topics": [
-        "gold"
-      ],
-      "excerpt": "27日，部分投资者赶在贵金属价格震荡回调之际逢低买入，推动国际金价和银价上涨。截至当天收盘，纽商所明年2月交割的黄金期货价格报每盎司3668.50美元，涨幅为2.91%；明年3月交割的白银期价报每盎司43.702美元，涨幅为7.81%。瑞银的最新报告指出，当前的白银价格较今年高点已暴跌近70%，这是数十年来最剧烈的抛售行情之一。"
-    },
-    {
-      "id": "6d0zuypx27",
-      "key": "sina:5245299",
-      "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
-      "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu8959035.d.html",
-      "lang": "zh",
-      "sourceId": "sina",
-      "sourceName": "新浪财经",
-      "sourceGroup": "media-zh",
-      "publishedAt": "2026-11-28T19:16:00.000Z",
-      "firstSeenAt": "2026-11-29T03:45:05.512Z",
-      "day": "2026-11-29",
-      "category": "industry",
-      "score": 26,
-      "topics": [
-        "policy-us"
-      ],
-      "excerpt": "特朗普在社交平台发文称，美国证券交易委员会主席保罗·阿特金斯很快会出台规定，强制要求将人工智能称作超级智能。“我们出色的证交会主席保罗·阿特金斯，很快就会强制使用这一称谓。”他写道。",
-      "related": [
-        {
-          "id": "1pddkyl6ph1",
-          "sourceId": "em-commodity",
-          "sourceName": "东方财富·商品",
-          "url": "https://finance.eastmoney.com/a/202611293942459143.html",
-          "title": "特朗普称美国证券交易委员会拟强制使用“SI”取代“AI”，“和我一样，他喜欢用词准确！”",
-          "publishedAt": "2026-11-29T06:10:00.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "sina",
-          "em-commodity"
-        ],
-        "firstPublishedAt": "2026-11-28T19:16:00.000Z"
-      }
     }
   ]
 }

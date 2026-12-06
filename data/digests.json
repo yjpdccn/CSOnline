@@ -1474,40 +1474,43 @@
   },
   "2026-12-06": {
     "day": "2026-12-06",
-    "generatedAt": "2026-12-05T19:18:12.822Z",
-    "itemCount": 72,
+    "generatedAt": "2026-12-06T03:59:37.284Z",
+    "itemCount": 73,
     "mode": "ai",
     "model": "glm-4.7-flash",
-    "overview": "OpenAI连发论文补齐庞加莱猜想拼图，Anthropic警告算力被高估，英伟达CUDA被开源。",
+    "overview": "OpenAI与Anthropic发现加密弱点，DeepMind发布Gemini Robotics 2.5。",
     "points": [
       {
-        "text": "OpenAI连发6篇论文补齐庞加莱猜想拼图。",
+        "text": "OpenAI与Anthropic发现互联网加密弱点，计划2027年升级。",
+        "refs": [
+          "24h35024w50",
+          "1ln3dnrjsw1",
+          "1lyaqmcio8p",
+          "pwz6pvvw7n"
+        ]
+      },
+      {
+        "text": "DeepMind推出Gemini Robotics 2.5，打造更安全、灵巧的机器人。",
+        "refs": [
+          "kyt9mpkmuf"
+        ]
+      },
+      {
+        "text": "OpenAI连发6篇论文，补齐庞加莱猜想相关拼图。",
         "refs": [
           "eld7ekd739"
         ]
       },
       {
-        "text": "Anthropic公开Loss曲线警告算力被高估。",
+        "text": "Anthropic公开预训练Loss曲线，警告外界高估最强模型训练算力。",
         "refs": [
           "1ndoyfz0wqt"
         ]
       },
       {
-        "text": "英伟达CUDA在GitHub被开源引发关注。",
+        "text": "DeepMind新论文反驳AI末日论，强调资源视角。",
         "refs": [
-          "2fqyyb39q76"
-        ]
-      },
-      {
-        "text": "Anthropic与OpenAI合作研究模型安全。",
-        "refs": [
-          "2dgfm5lbish"
-        ]
-      },
-      {
-        "text": "豆包工作在飞书发布AI同事。",
-        "refs": [
-          "25q14evgnbi"
+          "1l3uweqtegv"
         ]
       }
     ]

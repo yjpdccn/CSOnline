@@ -18,10 +18,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 23.8,
+      "score": 31.5,
       "metrics": {
-        "points": 144,
-        "comments": 51
+        "points": 347,
+        "comments": 122
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
       "ai": {
@@ -69,7 +69,7 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 61.6,
+      "score": 61.7,
       "related": [
         {
           "id": "dw5bth0974",
@@ -106,8 +106,8 @@
         ],
         "firstPublishedAt": "2026-12-05T01:56:13.000Z",
         "metrics": {
-          "points": 251,
-          "comments": 154
+          "points": 253,
+          "comments": 157
         }
       },
       "ai": {
@@ -354,6 +354,60 @@
       }
     },
     {
+      "id": "1nqr5pccn8g",
+      "key": "url:journals.sagepub.com/doi/10.1177/10949968261487442",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-05",
+      "category": "industry",
+      "score": 22.9,
+      "metrics": {
+        "points": 126,
+        "comments": 49
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
+      "ai": {
+        "title": "AI 驱动的诈骗经济：说服知识与消费者赋能",
+        "summary": "探讨 AI 驱动的诈骗经济及其对消费者的影响。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T03:57:16.018Z"
+      }
+    },
+    {
+      "id": "wik8wganvd",
+      "key": "url:rlvrbook.com/",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-05T14:18:04.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-05",
+      "category": "paper",
+      "score": 20.7,
+      "metrics": {
+        "points": 109,
+        "comments": 13
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "关于强化学习从可验证奖励中学习的电子书。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T03:58:41.376Z"
+      }
+    },
+    {
       "id": "bp5edf2umx",
       "key": "url:geekpark.net/news/374938",
       "title": "刘靖康对话 Tim：AI 时代，重新理解影像、记录与创造｜IF27",
@@ -387,19 +441,20 @@
       "publishedAt": "2026-12-05T14:04:26.000Z",
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
-      "category": "agent",
-      "score": 24.5,
+      "category": "model",
+      "score": 31,
       "metrics": {
-        "points": 147,
-        "comments": 74
+        "points": 155,
+        "comments": 82
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Claude 拒绝分享关于 Dario Amodei 妻子的信息。",
-        "category": "agent",
+        "title": "Claude 拒绝分享 Dario Amodei 妻子的信息",
+        "summary": "Claude 拒绝回答关于 Dario Amodei 妻子的具体问题。",
+        "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-05T19:14:56.970Z"
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {
@@ -444,6 +499,33 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:15:35.678Z"
+      }
+    },
+    {
+      "id": "84b1ni6jnh",
+      "key": "url:kidger.site/thoughts/just-know-stuff",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-05T13:36:57.000Z",
+      "firstSeenAt": "2026-12-06T03:56:25.911Z",
+      "day": "2026-12-05",
+      "category": "paper",
+      "score": 21.3,
+      "metrics": {
+        "points": 101,
+        "comments": 42
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
+      "ai": {
+        "title": "Just know stuff：如何在机器学习 Ph.D 中取得成功",
+        "summary": "2023 年文章，分享机器学习 Ph.D 的成功经验。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {
@@ -1549,10 +1631,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 29.6,
+      "score": 29.7,
       "metrics": {
-        "points": 251,
-        "comments": 154
+        "points": 253,
+        "comments": 157
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
       "ai": {
@@ -1712,16 +1794,17 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 784,
-        "comments": 400
+        "points": 797,
+        "comments": 413
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
       "aiAttempts": 1,
       "ai": {
-        "summary": "OpenAI Dot 自动发现新事物。",
+        "title": "我的 OpenAI Dot 未经询问就做出了发现",
+        "summary": "用户分享 OpenAI Dot 在未提示下做出发现的故事。",
         "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-05T19:14:56.970Z"
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {
@@ -1833,10 +1916,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 27.2,
+      "score": 27.3,
       "metrics": {
-        "points": 238,
-        "comments": 51
+        "points": 241,
+        "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
       "ai": {
@@ -1883,10 +1966,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "opensource",
-      "score": 22.8,
+      "score": 23,
       "metrics": {
-        "points": 125,
-        "comments": 50
+        "points": 128,
+        "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
       "ai": {
@@ -2015,19 +2098,20 @@
       "publishedAt": "2026-12-04T18:03:19.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
-      "category": "agent",
-      "score": 33.9,
+      "category": "model",
+      "score": 40.1,
       "metrics": {
-        "points": 395,
-        "comments": 234
+        "points": 404,
+        "comments": 238
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Claude 仍受旧版越狱攻击影响。",
-        "category": "agent",
+        "title": "Claude 仍受旧 jailbreak 漏洞影响",
+        "summary": "Claude 仍可被旧 jailbreak 技术绕过。",
+        "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-05T19:14:56.970Z"
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {
@@ -2047,13 +2131,34 @@
       "keywords": [
         "图像生成"
       ],
-      "score": 25,
+      "score": 41.5,
       "ai": {
         "title": "Black Forest Labs 发布 FLUX 3.1",
         "summary": "Black Forest Labs 推出 FLUX 3.1 图像模型，支持 1MP 图像三秒生成与编辑。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:15:35.678Z"
+      },
+      "related": [
+        {
+          "id": "20iq7mayaqw",
+          "sourceId": "hf-models",
+          "sourceName": "HF 热门模型",
+          "url": "https://huggingface.co/black-forest-labs/flung-8b",
+          "title": "black-forest-labs/flung-8b",
+          "publishedAt": "2026-12-04T09:17:50.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "the-decoder",
+          "hf-models"
+        ],
+        "firstPublishedAt": "2026-12-04T09:17:50.000Z",
+        "metrics": {
+          "likes": 225
+        }
       }
     },
     {
@@ -2139,22 +2244,23 @@
       "publishedAt": "2026-12-04T16:33:53.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
-      "category": "agent",
+      "category": "paper",
       "keywords": [
         "AI 编程"
       ],
-      "score": 28.5,
+      "score": 28.8,
       "metrics": {
-        "points": 229,
-        "comments": 128
+        "points": 235,
+        "comments": 133
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50763084",
       "aiAttempts": 1,
       "ai": {
-        "summary": "探讨编码与 vibe coding 之间的光谱。",
-        "category": "agent",
+        "title": "编码与 vibe 编码之间的光谱",
+        "summary": "探讨编程与 vibe 编码之间的区别和联系。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-05T19:14:56.970Z"
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {
@@ -2195,19 +2301,20 @@
       "publishedAt": "2026-12-04T16:00:11.000Z",
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
-      "category": "industry",
+      "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 971,
-        "comments": 655
+        "points": 984,
+        "comments": 673
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 是否重新发现了 NSA 2015 年已知的密码学攻击？",
-        "category": "industry",
+        "title": "AI 是否重新发现了 NSA 2015 年已知的加密攻击？",
+        "summary": "讨论 AI 是否重新发现了 NSA 已知的加密攻击。",
+        "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-05T19:14:56.970Z"
+        "at": "2026-12-06T03:57:16.018Z"
       }
     },
     {

@@ -2705,10 +2705,20 @@
       "keywords": [
         "MCP"
       ],
-      "score": 21.6,
+      "score": 45,
       "metrics": {
-        "stars": 1207
-      }
+        "stars": 1836,
+        "points": 121,
+        "comments": 58
+      },
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50773105"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773105"
     },
     {
       "id": "kg93q8brvm",
@@ -3090,9 +3100,9 @@
       "day": "2026-12-02",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.7,
+      "score": 21.2,
       "metrics": {
-        "stars": 1029
+        "stars": 1108
       },
       "ai": {
         "title": "seeARMS/keystone：UniFi Protect 的开源 AI 密…",
