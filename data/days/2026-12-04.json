@@ -113,7 +113,7 @@
       ],
       "score": 22.4,
       "metrics": {
-        "stars": 1364
+        "stars": 1370
       },
       "aiAttempts": 1,
       "ai": {
@@ -161,9 +161,9 @@
       "day": "2026-12-04",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.4,
+      "score": 22.5,
       "metrics": {
-        "stars": 1385
+        "stars": 1394
       },
       "aiAttempts": 1,
       "ai": {
@@ -214,7 +214,7 @@
       "score": 30,
       "metrics": {
         "points": 268,
-        "comments": 151
+        "comments": 152
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
       "ai": {
@@ -728,7 +728,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 18780,
+        "stars": 18786,
         "starsToday": 1055
       },
       "ai": {
@@ -759,7 +759,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 32298,
+        "stars": 32308,
         "starsToday": 702
       },
       "ai": {
@@ -1056,9 +1056,15 @@
       "publishedAt": "2026-12-04T10:11:03.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "paper",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "rno8y9wyy4",
@@ -1075,7 +1081,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "陶哲轩国会演讲预警，当AI解开黎曼猜想，人类最后只剩这两个字。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "1cbzys4xhfz",
@@ -1090,9 +1102,15 @@
       "publishedAt": "2026-12-04T10:07:00.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "paper",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "尚未公开的密码学突破，让美国国家安全局紧急拉闸。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "28yh6kz9mhs",
@@ -1109,7 +1127,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "有了AI之后，你过得更好了吗？这里是2000多名AI用户的真实感受。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "2dhb59rn8j5",
@@ -1124,9 +1148,15 @@
       "publishedAt": "2026-12-04T09:56:00.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "agent",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "11e7wz6avqw",
@@ -1160,7 +1190,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI的IPO前夜，“剧本变了”。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "21zlzj7c8pk",
@@ -1199,7 +1235,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "豪威集团拟84.29亿元收购南京镭芯光电，布局AI算力基础设施。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "1c1o1lv2t9n",
@@ -1219,7 +1261,13 @@
         "具身智能"
       ],
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "逐际动力张巍：今天市面上的人形，都不是未来规模化应用的机器人。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "uv4xxlahtl",
@@ -1238,7 +1286,13 @@
         "Agent"
       ],
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "20iq7mayaqw",
@@ -1299,7 +1353,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "GAIR 全球人工智能与机器人大会首批嘉宾公布。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "5rvgve6nq2",
@@ -1315,7 +1375,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "1eapaa08rog",
@@ -1332,7 +1398,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "又一家机器人公司倒下：融资5亿，只卖出50台。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "1ukm5jpamvy",
@@ -1347,12 +1419,18 @@
       "publishedAt": "2026-12-04T07:58:53.885Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "AI 编程"
       ],
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "再融200亿，全球最贵AI编程独角兽诞生，超越Cursor。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "1qyvkizlr33",
@@ -1387,9 +1465,15 @@
       "publishedAt": "2026-12-04T07:47:00.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "paper",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Nature：量子计算进军生命科学，如何寻找它的用武之地。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "275pkbv0ba",
@@ -1406,9 +1490,9 @@
       "day": "2026-12-04",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 18.5,
+      "score": 18.6,
       "metrics": {
-        "stars": 681
+        "stars": 683
       },
       "aiAttempts": 1,
       "ai": {
@@ -1535,7 +1619,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI破解密码引发热议，财产隐私是否受威胁？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "o77h7jv13q",
@@ -1629,9 +1719,15 @@
       "publishedAt": "2026-12-04T06:30:35.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "agent",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "豆包推出工作AI同事，支持进通讯录和走审批。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "2349gpcotqu",
@@ -1648,7 +1744,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "SuperLink 2026大会在北京举行，千位投资人齐聚。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "1awdtcwhjic",
@@ -1704,9 +1806,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 25.2,
+      "score": 25.3,
       "metrics": {
-        "likes": 257
+        "likes": 261
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -1776,7 +1878,13 @@
       "day": "2026-12-04",
       "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "12psuibea8j",
@@ -1816,7 +1924,13 @@
         "具身智能"
       ],
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "大模型公司集体布局具身智能新赛道。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "1e2boqn2qpp",
@@ -1831,9 +1945,15 @@
       "publishedAt": "2026-12-04T03:53:11.373Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "agent",
+      "category": "industry",
       "score": 18,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "MemoraX AI 荣获 36氪 WISE2026 双料大奖。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "oqswcznc2z",
@@ -1849,7 +1969,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic 报告显示，AI 使用方式影响用户心理状态。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "1imvbaydkfb",
@@ -1864,8 +1990,14 @@
       "publishedAt": "2026-12-04T03:48:59.417Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
-      "score": 18
+      "category": "multimodal",
+      "score": 18,
+      "ai": {
+        "summary": "Claude 成功克隆出小鼠数字脑分身。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "10om1leq1vm",
@@ -1880,11 +2012,17 @@
       "publishedAt": "2026-12-04T03:30:00.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "paper",
+      "category": "industry",
       "keywords": [
         "语音"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "大湾区最大 AI 顶会 GAIR 2026 回顾大模型发展。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "25lkr3ntmnx",
@@ -1899,11 +2037,17 @@
       "publishedAt": "2026-12-04T03:23:36.000Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "破壳机器人 Poke-Aurora 登顶 Robocurve 具身模型榜。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "h67juh169d",
@@ -1922,7 +2066,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "企业 Agent 需要充足的业务上下文才能可靠决策。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "i135roaicn",
@@ -1938,7 +2088,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "multimodal",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "利用生成视频模型倒置，6.7秒读出双手动作。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "rdng0b63by",
@@ -1976,7 +2132,13 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Claude Code 被曝“不再询问”功能会泄露密钥。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "1o5gtvj9ex2",
@@ -2030,11 +2192,17 @@
       "publishedAt": "2026-12-04T02:28:11.885Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI 3D 行业仍在寻找爆发点，头部公司估值百亿。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "2dersxu7ems",
@@ -2050,7 +2218,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "安徽脑机接口产业提出“一核两翼”发展方案。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "azxwyzglp8",
@@ -2066,7 +2240,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "谷歌联手《纪念碑谷》团队，将“做游戏”变成游戏。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "1yjexj2l5jg",
@@ -2125,7 +2305,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "海外技术专家看中国 AI，关注点与疑问。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "18cctbzh9ue",
@@ -2141,7 +2327,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Getty 诉 Stability AI 案复盘，探讨“术”与“道”的冲突。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "22ievtlwonr",
@@ -2157,7 +2349,13 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic 发布报告，引发密码学领域担忧。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "n3cookerav",
@@ -2209,11 +2407,17 @@
       "publishedAt": "2026-12-04T02:13:34.174Z",
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "字节音频模型 Seedance 2.5 时刻到来。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:28:57.714Z"
+      }
     },
     {
       "id": "36smwinfx7",
@@ -2333,13 +2537,20 @@
       "publishedAt": "2026-12-04T01:36:36.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-04",
-      "category": "industry",
-      "score": 21.3,
+      "category": "paper",
+      "score": 21.9,
       "metrics": {
-        "points": 112,
-        "comments": 23
+        "points": 123,
+        "comments": 25
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50755200"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50755200",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "斯坦福讲座：Claude 与计算机编程艺术。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "jlmdaz5oer",
@@ -2777,7 +2988,7 @@
         "metrics": {
           "points": 567,
           "comments": 204,
-          "stars": 1073
+          "stars": 1074
         }
       },
       "ai": {
@@ -2945,7 +3156,7 @@
         ],
         "firstPublishedAt": "2026-12-03T02:45:46.000Z",
         "metrics": {
-          "likes": 5530
+          "likes": 5538
         }
       },
       "ai": {
@@ -3444,7 +3655,7 @@
       "category": "opensource",
       "score": 32.4,
       "metrics": {
-        "points": 405,
+        "points": 406,
         "comments": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50751970",

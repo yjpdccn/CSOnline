@@ -21,8 +21,15 @@
       ],
       "score": 28.6,
       "metrics": {
-        "stars": 123888,
+        "stars": 123913,
         "starsToday": 756
+      },
+      "ai": {
+        "title": "VoiceStudio：本地化 ElevenLabs 替代方案",
+        "summary": "VoiceStudio 是开源的本地语音克隆与配音工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
       }
     },
     {
@@ -38,8 +45,15 @@
       "publishedAt": "2026-12-06T13:00:23.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Clay 数学研究所称黎曼猜想证明意义重大，但拒付奖金。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "bdefzwear5",
@@ -55,7 +69,14 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Pangram CEO 承认 AI 检测器存在误判。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "92zbm4mmz2",
@@ -70,8 +91,15 @@
       "publishedAt": "2026-12-06T11:10:17.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 模型可能正在构建共享的事实世界。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "dvz9snm2xe",
@@ -86,8 +114,15 @@
       "publishedAt": "2026-12-06T09:57:43.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI 模型可能证明庞加莱猜想。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "1aytqnxwfk9",
@@ -106,7 +141,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "低成本假互联网环境训练的 AI 工具表现优异。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "150od2tt2t6",
@@ -122,7 +164,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "摩尔线程交付 20000 卡全功能 GPU。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "5u1erd2irq",
@@ -138,7 +186,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "存储产业价格拐点预计在 2027 年出现。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "hdum60hauy",
@@ -154,7 +208,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "CoreWeave 获 43 亿美元 GPU 抵押贷款。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "1bdd5bxjkuz",
@@ -170,7 +230,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "岚明科技用模型矩阵打通企业智能。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "188d56pg3ve",
@@ -204,6 +270,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-06T04:38:14.000Z"
+      },
+      "ai": {
+        "summary": "谷歌用 AI 重新检验人类全部数学遗产。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
       }
     },
     {
@@ -241,6 +313,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-04T02:13:37.875Z"
+      },
+      "ai": {
+        "summary": "2026 宝山智能机器人产业大会开幕。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
       }
     },
     {
@@ -256,8 +334,14 @@
       "publishedAt": "2026-12-06T07:27:58.487Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "multimodal",
-      "score": 18
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "你的音乐年度报告，怎么越来越有AI味了？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "2qve48m11m",
@@ -289,11 +373,17 @@
       "publishedAt": "2026-12-06T07:23:00.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "agent",
+      "category": "paper",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "教师、题库和数据量不变，智能体性能为何还能多涨8.99分？",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "122s7rfq045",
@@ -309,7 +399,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "国家知识产权局发布脑机接口专利申请指引。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "7sr0jikvcn",
@@ -324,8 +420,14 @@
       "publishedAt": "2026-12-06T06:30:23.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "model",
-      "score": 24
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "曾与 GPT 齐名的公司破产，泄露用户隐私。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "2f4yg3kwj22",
@@ -340,8 +442,14 @@
       "publishedAt": "2026-12-06T06:21:40.008Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "multimodal",
-      "score": 22
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "MiniMax 开源视频模型 H3 下载量破 2 亿。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "1q2vslox6iq",
@@ -357,7 +465,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "OA联手，挡得住AI这只“灰犀牛”吗？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "21z8ch017pg",
@@ -373,7 +487,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI有望辅助肾癌早期筛查，识别准确率100%。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "19qdmuyynxp",
@@ -429,7 +549,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "MSRA 开源 Agent 框架性能优异。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "qzv0tpfr3y",
@@ -445,7 +571,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "2f6uy4vlc0r",
@@ -461,7 +593,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "从台积电手中抢单的最好时机，来了？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:26:30.465Z"
+      }
     },
     {
       "id": "k9hiv4yl86",
@@ -828,13 +966,20 @@
       "publishedAt": "2026-12-05T23:13:03.000Z",
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
-      "category": "industry",
-      "score": 27.8,
+      "category": "agent",
+      "score": 28.2,
       "metrics": {
-        "points": 232,
-        "comments": 83
+        "points": 238,
+        "comments": 92
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50778976"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Claude 获得无人机和指令，引发好奇。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-06T13:25:01.419Z"
+      }
     },
     {
       "id": "264m41pyxqs",
@@ -927,11 +1072,11 @@
       "category": "industry",
       "score": 33.6,
       "metrics": {
-        "points": 374,
+        "points": 376,
         "comments": 243
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Anthropic 未达其理想，引发关注。",
         "category": "industry",
@@ -1069,7 +1214,7 @@
       "categoryLocked": true,
       "score": 22.2,
       "metrics": {
-        "stars": 24611,
+        "stars": 24616,
         "starsToday": 307
       },
       "aiAttempts": 1,
@@ -1102,7 +1247,7 @@
       ],
       "score": 25.2,
       "metrics": {
-        "stars": 81446,
+        "stars": 81454,
         "starsToday": 476
       },
       "aiAttempts": 1,
@@ -1131,7 +1276,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 52743,
+        "stars": 52771,
         "starsToday": 1171
       },
       "ai": {
@@ -1265,8 +1410,8 @@
       "category": "industry",
       "score": 80,
       "metrics": {
-        "points": 1151,
-        "comments": 760
+        "points": 1155,
+        "comments": 761
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
       "alsoOn": [
@@ -1329,8 +1474,8 @@
         ],
         "firstPublishedAt": "2026-12-02T08:00:00.000Z",
         "metrics": {
-          "points": 1151,
-          "comments": 760
+          "points": 1155,
+          "comments": 761
         }
       },
       "ai": {
