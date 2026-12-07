@@ -2,6 +2,173 @@
   "day": "2026-12-06",
   "items": [
     {
+      "id": "1t9wktzvazr",
+      "key": "url:twitter.com/ns123abc/status/2128911006709457268",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 32.4,
+      "metrics": {
+        "points": 340,
+        "comments": 194
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI CFO 解释称 30 亿美元广告营收是基于单日数据的年化估算。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
+      }
+    },
+    {
+      "id": "dkq91ne7vt",
+      "key": "url:jiqizhixin.com/articles/2026-12-06-9",
+      "title": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-06-9",
+      "excerpt": "528KB 的启动程序，后面挂着一个 20.5 GiB 的大模型。近日，开发者 Alexey Fateev 在 X 展示了自己的新项目 llm.asm：尝试不启动 Linux、不使用 NVIDIA 内核模块和 CUDA 运行时，直接从 UEFI 环境启动，在 RTX 3090 上运行 Qwen...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-06T14:29:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "opensource",
+      "score": 18,
+      "ai": {
+        "summary": "开发者用纯汇编在RTX 3090上运行35B大模型，无需Linux和CUDA。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:18:20.106Z"
+      }
+    },
+    {
+      "id": "h762b07afn",
+      "key": "url:jiqizhixin.com/articles/2026-12-06-8",
+      "title": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-06-8",
+      "excerpt": "编辑｜ooc央企、自研大模型、国产算力，这几个关键词放在一起，你会想到什么？可能是重大科研项目，是国产软硬件的技术攻关，也可能是一场正式的科技成果发布会。但这一次，中国电信选择了一种 AI 开发者们更熟悉的方式：开放模型权重、公开技术报告，以及连续三天直播分享大模型训练背后的工程实践。正式发布...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-06T14:25:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "中国电信开放大模型权重与训练直播，展示央企大模型新玩法。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:18:20.106Z"
+      }
+    },
+    {
+      "id": "18jrxiv12l8",
+      "key": "url:jiqizhixin.com/articles/2026-12-06-7",
+      "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-06-7",
+      "excerpt": "一滴雨水落在摄像头上，挡住了正在跟踪的汽车；一块透明玻璃隔开两个空间，让视觉模型把玻璃后面的房间当成了玻璃本身。这些看似不起眼的干扰，却足以让传统 3D 视觉模型的预测出现严重偏差。近日，英伟达联合高校研究团队最近提出了一种新思路：让 AI 编程 Agent 根据每张图片、每段视频的具体情况，...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-06T14:21:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "multimodal",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 18,
+      "dupOf": "1o5gtvj9ex2"
+    },
+    {
+      "id": "1e5mv3kzuip",
+      "key": "url:jiqizhixin.com/articles/2026-12-06-6",
+      "title": "NeurIPS 2026｜在嘈杂中听清目标人声：Falcon的高效流式提取",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-06-6",
+      "excerpt": "咖啡馆里的交谈声、商场里的背景音乐、街道上突然响起的车鸣，都会与目标人声一起进入麦克风。视听语音处理系统要在这样的环境里，持续提取出目标人声。 图 1｜真实声学场景中的人声提取：小型房间、咖啡馆、商场和室外街道。当干扰声也是人声时，系统还得分清：混在一起的这些声音中，哪一个才属于镜头...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-06T14:16:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "paper",
+      "keywords": [
+        "语音"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "Falcon模型实现高效流式提取，在嘈杂环境中听清目标人声。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:18:20.106Z"
+      }
+    },
+    {
+      "id": "269x0nxrkxa",
+      "key": "url:the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "excerpt": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The artic…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-06T14:01:43.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "研究显示新闻覆盖越少，Claude 用户越倾向于寻求投票指导。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
+      }
+    },
+    {
+      "id": "te0jhiscc8",
+      "key": "url:gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "paper",
+      "score": 35.5,
+      "metrics": {
+        "points": 832,
+        "comments": 292
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "文章讨论了 LLM 界面设计中的常见问题及避免方法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
+      }
+    },
+    {
       "id": "1csdcjkk4lo",
       "key": "gh:debpalash/voicestudio",
       "title": "debpalash/VoiceStudio",
@@ -47,7 +214,7 @@
       "day": "2026-12-06",
       "category": "paper",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Clay 数学研究所称黎曼猜想证明意义重大，但拒付奖金。",
         "category": "paper",
@@ -69,13 +236,31 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 15,
-      "aiAttempts": 1,
+      "score": 23,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Pangram CEO 承认 AI 检测器存在误判。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T13:25:01.419Z"
+      },
+      "related": [
+        {
+          "id": "ah440n4vz7",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "publishedAt": "2026-12-06T16:32:36.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "the-decoder",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-06T11:44:43.000Z"
       }
     },
     {
@@ -93,7 +278,7 @@
       "day": "2026-12-06",
       "category": "paper",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "AI 模型可能正在构建共享的事实世界。",
         "category": "paper",
@@ -116,7 +301,7 @@
       "day": "2026-12-06",
       "category": "paper",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "OpenAI 模型可能证明庞加莱猜想。",
         "category": "paper",
@@ -142,7 +327,7 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "低成本假互联网环境训练的 AI 工具表现优异。",
         "category": "agent",
@@ -261,10 +446,18 @@
           "url": "https://36kr.com/p/4100198635734275",
           "title": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产",
           "publishedAt": "2026-12-06T04:38:14.000Z"
+        },
+        {
+          "id": "1ar9k0326u8",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4101488137012224",
+          "title": "倒反天罡，谷歌AI狂查28000篇人类论文，重验2300年人类数学史",
+          "publishedAt": "2026-12-07T02:17:45.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "jiqizhixin",
           "36kr-ai"
@@ -496,6 +689,33 @@
       }
     },
     {
+      "id": "116tcmo6shw",
+      "key": "gh:hkuds/game-anything",
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "excerpt": "Game-Anything: Play Games. Learn Anything",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-06T05:12:35.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 20.4,
+      "metrics": {
+        "stars": 968
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "HKUDS/Game-Anything 是一个可以玩游戏并学习任何东西的工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
+      }
+    },
+    {
       "id": "19qdmuyynxp",
       "key": "url:36kr.com/p/4100198635734275",
       "title": "28000篇论文，横跨20年！谷歌正用AI重新检验人类全部数学遗产",
@@ -689,6 +909,33 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:58:41.376Z"
+      }
+    },
+    {
+      "id": "284v5s12637",
+      "key": "url:hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "paper",
+      "score": 21.6,
+      "metrics": {
+        "points": 110,
+        "comments": 35
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Plato's Key 允许 LLM 在旋转和全球尺度下使用他人的表示。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
       }
     },
     {
@@ -929,6 +1176,36 @@
       }
     },
     {
+      "id": "tp7xjuet2q",
+      "key": "url:ghollbeck.github.io/claude-coke-blog",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-06T00:06:27.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 23.8,
+      "metrics": {
+        "points": 127,
+        "comments": 84
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "探讨 AI Agent 是否会从暗网购买可卡因。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
+      }
+    },
+    {
       "id": "173f6siugl5",
       "key": "url:simonwillison.net/2026/Dec/5/datasette-agent",
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -967,13 +1244,13 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "agent",
-      "score": 28.2,
+      "score": 30.8,
       "metrics": {
-        "points": 238,
-        "comments": 92
+        "points": 319,
+        "comments": 119
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Claude 获得无人机和指令，引发好奇。",
         "category": "agent",
@@ -1043,10 +1320,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 26.2,
+      "score": 27,
       "metrics": {
-        "points": 190,
-        "comments": 76
+        "points": 202,
+        "comments": 92
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
       "ai": {
@@ -1070,10 +1347,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 33.6,
+      "score": 34.6,
       "metrics": {
-        "points": 376,
-        "comments": 243
+        "points": 402,
+        "comments": 286
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
       "aiAttempts": 2,
@@ -1214,7 +1491,7 @@
       "categoryLocked": true,
       "score": 22.2,
       "metrics": {
-        "stars": 24616,
+        "stars": 24809,
         "starsToday": 307
       },
       "aiAttempts": 1,
@@ -1247,7 +1524,7 @@
       ],
       "score": 25.2,
       "metrics": {
-        "stars": 81454,
+        "stars": 81748,
         "starsToday": 476
       },
       "aiAttempts": 1,
@@ -1276,7 +1553,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 52771,
+        "stars": 54417,
         "starsToday": 1171
       },
       "ai": {
@@ -1410,8 +1687,8 @@
       "category": "industry",
       "score": 80,
       "metrics": {
-        "points": 1155,
-        "comments": 761
+        "points": 1224,
+        "comments": 817
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
       "alsoOn": [
@@ -1474,8 +1751,8 @@
         ],
         "firstPublishedAt": "2026-12-02T08:00:00.000Z",
         "metrics": {
-          "points": 1155,
-          "comments": 761
+          "points": 1224,
+          "comments": 817
         }
       },
       "ai": {
@@ -1484,6 +1761,27 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:14:56.970Z"
+      }
+    },
+    {
+      "id": "16rgybyoev2",
+      "key": "url:qbitai.com/2026/12/515577.html",
+      "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+      "url": "https://www.qbitai.com/2026/12/515577.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-05T16:56:54.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-06",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "总台举办《鸿蒙星光盛典》，祝福中国科技发展。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:19:08.051Z"
       }
     },
     {

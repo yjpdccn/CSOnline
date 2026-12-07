@@ -240,10 +240,18 @@
           "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
           "title": "Jensen Huang does not recall",
           "publishedAt": "2026-12-05T16:45:11.000Z"
+        },
+        {
+          "id": "17x5rcg2g1w",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "publishedAt": "2026-12-06T21:03:40.000Z"
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 7,
         "sources": [
           "verge-ai",
           "techcrunch-ai"
@@ -1028,6 +1036,29 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-01T00:04:23.047Z"
+      }
+    },
+    {
+      "id": "yhjsedm4q8",
+      "key": "gh:donglai-wang/scholar-board",
+      "title": "Donglai-Wang/scholar-board",
+      "url": "https://github.com/Donglai-Wang/scholar-board",
+      "excerpt": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-11-30T11:44:24.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-11-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 16.7,
+      "metrics": {
+        "stars": 463
       }
     },
     {

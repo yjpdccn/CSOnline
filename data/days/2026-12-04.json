@@ -111,9 +111,9 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 22.4,
+      "score": 23.2,
       "metrics": {
-        "stars": 1370
+        "stars": 1579
       },
       "aiAttempts": 1,
       "ai": {
@@ -211,9 +211,9 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 30,
+      "score": 30.2,
       "metrics": {
-        "points": 268,
+        "points": 272,
         "comments": 152
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
@@ -262,8 +262,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 616,
-        "comments": 350
+        "points": 620,
+        "comments": 356
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
       "ai": {
@@ -728,8 +728,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 18786,
-        "starsToday": 1055
+        "stars": 19527,
+        "starsToday": 1056
       },
       "ai": {
         "title": "OpenUI 生成式 UI 标准",
@@ -759,7 +759,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 32308,
+        "stars": 32668,
         "starsToday": 702
       },
       "ai": {
@@ -908,6 +908,36 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:59:14.248Z"
+      }
+    },
+    {
+      "id": "gq167wy014",
+      "key": "gh:datawhalechina/how-agentic",
+      "title": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "excerpt": "📚 《从零开始设计智能体》",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T11:00:47.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-04",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 16.8,
+      "metrics": {
+        "stars": 471
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "datawhalechina/how-agentic 是一本关于智能体设计的书籍。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-07T04:17:35.868Z"
       }
     },
     {
@@ -1309,9 +1339,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 24.5,
+      "score": 25.4,
       "metrics": {
-        "likes": 225
+        "likes": 268
       },
       "skipLlm": true,
       "dupOf": "25uz87w7132"
@@ -1490,9 +1520,9 @@
       "day": "2026-12-04",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 18.6,
+      "score": 19.2,
       "metrics": {
-        "stars": 683
+        "stars": 781
       },
       "aiAttempts": 1,
       "ai": {
@@ -1575,8 +1605,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 705,
-        "comments": 480
+        "points": 718,
+        "comments": 486
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
       "ai": {
@@ -1806,9 +1836,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 25.3,
+      "score": 26.2,
       "metrics": {
-        "likes": 261
+        "likes": 309
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -2154,12 +2184,30 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "agent",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "港大罗平团队机器人改代码成功率提升近40%，超越 GPT-6 Astra。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:58:59.803Z"
+      },
+      "related": [
+        {
+          "id": "18jrxiv12l8",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-06-7",
+          "title": "GPT-6 Astra挑战3D视觉最强方法！16项测试赢下15项",
+          "publishedAt": "2026-12-06T14:21:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "jiqizhixin"
+        ],
+        "firstPublishedAt": "2026-12-04T02:48:40.019Z"
       }
     },
     {
@@ -2926,7 +2974,7 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "model",
-      "score": 87.7,
+      "score": 87.9,
       "related": [
         {
           "id": "29qtu87y0rg",
@@ -2972,10 +3020,18 @@
           "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
           "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
           "publishedAt": "2026-12-05T13:10:04.000Z"
+        },
+        {
+          "id": "1o82owl0al2",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4100965048698121",
+          "title": "从M3到M4，MiniMax如何重构自身",
+          "publishedAt": "2026-12-07T01:00:00.000Z"
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 8,
         "sources": [
           "36kr-flash",
           "hackernews",
@@ -2988,7 +3044,7 @@
         "metrics": {
           "points": 567,
           "comments": 204,
-          "stars": 1074
+          "stars": 1124
         }
       },
       "ai": {
@@ -3156,7 +3212,7 @@
         ],
         "firstPublishedAt": "2026-12-03T02:45:46.000Z",
         "metrics": {
-          "likes": 5538
+          "likes": 5922
         }
       },
       "ai": {
@@ -3185,9 +3241,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 25.7,
+      "score": 26.1,
       "metrics": {
-        "upvotes": 100,
+        "upvotes": 106,
         "comments": 3
       },
       "ai": {
@@ -3215,7 +3271,7 @@
       "categoryLocked": true,
       "score": 30.2,
       "metrics": {
-        "upvotes": 234,
+        "upvotes": 238,
         "comments": 3
       },
       "ai": {
@@ -3241,9 +3297,9 @@
       "day": "2026-12-04",
       "category": "paper",
       "categoryLocked": true,
-      "score": 27.5,
+      "score": 27.7,
       "metrics": {
-        "upvotes": 129,
+        "upvotes": 133,
         "comments": 2
       },
       "aiAttempts": 2,
@@ -3274,8 +3330,8 @@
       ],
       "score": 30.5,
       "metrics": {
-        "upvotes": 283,
-        "comments": 9
+        "upvotes": 286,
+        "comments": 10
       },
       "ai": {
         "title": "GUI 定位能否匹配人类效率",
@@ -3331,9 +3387,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.9,
+      "score": 24.4,
       "metrics": {
-        "upvotes": 78,
+        "upvotes": 83,
         "comments": 3
       },
       "aiAttempts": 2,
@@ -3342,6 +3398,27 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:15:57.492Z"
+      }
+    },
+    {
+      "id": "19d1qtmf3vw",
+      "key": "arxiv:2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://huggingface.co/papers/2612.05524",
+      "excerpt": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "firstSeenAt": "2026-12-07T04:16:19.176Z",
+      "day": "2026-12-04",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 21.1,
+      "metrics": {
+        "upvotes": 51,
+        "comments": 2
       }
     },
     {
@@ -3535,13 +3612,31 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "ai": {
         "title": "硅谷，这是你的王吗？",
         "summary": "文章探讨 Jensen Huang 在 AI 行业中的核心地位和影响力。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-04T01:05:06.958Z"
+      },
+      "related": [
+        {
+          "id": "iwctmo9208",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+          "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+          "publishedAt": "2026-12-06T17:34:57.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "verge-ai",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-03T23:15:00.000Z"
       }
     },
     {
