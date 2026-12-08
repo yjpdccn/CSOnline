@@ -22,10 +22,11 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
       "aiAttempts": 1,
       "ai": {
-        "summary": "OpenAI CFO 解释称 30 亿美元广告营收是基于单日数据的年化估算。",
+        "title": "OpenAI CFO澄清30亿美元广告营收",
+        "summary": "OpenAI CFO澄清30亿美元广告营收是基于单日数据的年化估算，并非实际年度营收。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-07T04:17:35.868Z"
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -131,14 +132,15 @@
       "publishedAt": "2026-12-06T14:01:43.000Z",
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-06",
-      "category": "industry",
+      "category": "agent",
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "研究显示新闻覆盖越少，Claude 用户越倾向于寻求投票指导。",
-        "category": "industry",
+        "title": "新闻较少时Claude用户更寻求投票指导",
+        "summary": "研究发现，新闻关注度较低的选举议题，Claude用户更频繁地寻求投票指导。",
+        "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-07T04:17:35.868Z"
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -157,7 +159,7 @@
       "score": 36,
       "metrics": {
         "points": 1131,
-        "comments": 362
+        "comments": 363
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
       "aiAttempts": 1,
@@ -305,9 +307,16 @@
       "keywords": [
         "MCP"
       ],
-      "score": 19.4,
+      "score": 19.5,
       "metrics": {
-        "stars": 799
+        "stars": 824
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "QwinkleTee/fastsh 是一个独立的 Rust 可执行文件，提供快速命令运行和智能网页蒸馏功能。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -729,9 +738,9 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 3535
+        "stars": 3552
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "HKUDS/Game-Anything 是一个可以玩游戏并学习任何东西的工具。",
         "category": "opensource",
@@ -954,7 +963,7 @@
         "comments": 35
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Plato's Key 允许 LLM 在旋转和全球尺度下使用他人的表示。",
         "category": "paper",
@@ -1221,7 +1230,7 @@
         "comments": 91
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "探讨 AI Agent 是否会从暗网购买可卡因。",
         "category": "agent",
@@ -1557,7 +1566,7 @@
       ],
       "score": 25.3,
       "metrics": {
-        "stars": 82507,
+        "stars": 82525,
         "starsToday": 483
       },
       "aiAttempts": 1,

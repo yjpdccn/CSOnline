@@ -38,7 +38,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "杭州团队手握超 20 万卡智算实战，亮相迪拜。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "29ai47vk43t",
@@ -76,13 +82,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 24.5,
+      "score": 24.7,
       "metrics": {
-        "points": 138,
-        "comments": 93
+        "points": 142,
+        "comments": 95
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Anthropic 支付 11 亿英镑和解金，创历史纪录。",
         "category": "industry",
@@ -104,7 +110,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "网易 AI 输入神器上线，15 秒直出排版，被称为打工人免费嘴替。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "1jro5sm2f6",
@@ -138,8 +150,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 544,
-        "comments": 412
+        "points": 596,
+        "comments": 450
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
       "ai": {
@@ -167,10 +179,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 35.4,
+      "score": 35.6,
       "metrics": {
-        "points": 488,
-        "comments": 272
+        "points": 566,
+        "comments": 301
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50808749",
       "ai": {
@@ -339,7 +351,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "微软提出五点 AI 安全监管方案，呼吁对高风险能力设法律约束。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "2ftjxsx47by",
@@ -355,7 +373,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "做「拼多多版的张雪峰」的公司融到 2000 万。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "1isw6xtfab2",
@@ -374,7 +398,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "DeepSeek 三个月三次出手，投资一家具身智能公司。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "15ybwzdn7k3",
@@ -390,7 +420,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "如果美国的 AI 泡沫破了，中国的 AI 泡沫也会破。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "wtlgcqlb7j",
@@ -406,7 +442,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "罗曼股份签订 2.2 亿元算力服务合同，采购 1.8 亿元设备。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "2e0aj9bf8ou",
@@ -445,7 +487,31 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "ai": {
+        "summary": "微软呼吁对能够破解加密的私有 AI 加以限制。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      },
+      "related": [
+        {
+          "id": "21ogr0gtu80",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+          "title": "美国情报机构拟限制AI破解加密研究",
+          "publishedAt": "2026-12-07T09:37:20.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-07T09:37:20.000Z"
+      }
     },
     {
       "id": "euh5ijspe2",
@@ -489,10 +555,10 @@
       "keywords": [
         "本地部署"
       ],
-      "score": 27.7,
+      "score": 29.4,
       "metrics": {
-        "points": 176,
-        "comments": 204
+        "points": 212,
+        "comments": 241
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
       "ai": {
@@ -520,7 +586,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "苹果想让别家 Agent 给 Siri 当“小弟”。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "mtr7b53ldp",
@@ -536,7 +608,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "行云科技签订日常经营 Token 销售框架协议。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "n381e65aha",
@@ -596,7 +674,13 @@
       "keywords": [
         "AI 短剧"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "字节跳动组织调整，打造以产品技术驱动的职能型组织。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "225qdgi5cph",
@@ -611,11 +695,17 @@
       "publishedAt": "2026-12-08T11:23:08.377Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "曾估值 1 亿美元的 Vibe Coding 明星公司仅 15 个月就倒下。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "2d89l6rzaxp",
@@ -630,11 +720,17 @@
       "publishedAt": "2026-12-08T11:21:59.606Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "AI 短剧"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "真人短剧出海赚了3年，AI短剧出海只赚了3个月。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1k9ovcswt4b",
@@ -650,7 +746,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "大模型行业轮番领先，领跑与陪跑界限模糊。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "irjd1xp8pz",
@@ -712,7 +814,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "摩根大通正与多家AI企业洽谈，接入个人智能代理实现信用卡支付。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "s8m78k2xcz",
@@ -749,6 +857,12 @@
           "jiqizhixin"
         ],
         "firstPublishedAt": "2026-12-08T10:52:00.000Z"
+      },
+      "ai": {
+        "summary": "阿里千问创作上线HappyWan模型，支持生成最长45秒视频，首次使用限时免费。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -763,8 +877,14 @@
       "publishedAt": "2026-12-08T10:45:27.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "multimodal",
+      "score": 18,
+      "ai": {
+        "summary": "火山引擎为 PICO 注入 AI 画质增强引擎，提升超高清画质。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1h1y0honai5",
@@ -780,7 +900,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "26岁创业者靠“喂AI数据”身家16亿，引发关注。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "12dhap6qk1i",
@@ -795,8 +921,14 @@
       "publishedAt": "2026-12-08T10:34:11.868Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "Claude一口气连破8大世纪猜想，横扫数论界。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1kp8mhamr2k",
@@ -829,7 +961,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI时代不应只追求技术进步速度，更要重视教育改变速度。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1ghf22406lw",
@@ -844,8 +982,14 @@
       "publishedAt": "2026-12-08T10:27:26.489Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "model",
-      "score": 24
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "阿里新模型落地 LibTV，AI 视频竞争进入应用层。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "wt6x2oi1c4",
@@ -863,7 +1007,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "700万行引擎用AI几周重写5遍，性能暴涨900倍。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "27rrln2k4ro",
@@ -882,7 +1032,13 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "阿里 HappyWan 45秒的胜利，和视频模型算不过来的账。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "11z770zt9n1",
@@ -898,7 +1054,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Meta 重做“豆瓣同城”，开发名为 IRL 的社交应用。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1nxd4nh9l19",
@@ -917,7 +1079,13 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "阿里 HappyWan 发布，单次生成 45 秒视频，打破时长魔咒。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "1x8gia9ilzw",
@@ -933,7 +1101,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "火了半年的 RSI，技术价值在显现，商业价值待证明。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "19uqh0jjca7",
@@ -948,11 +1122,17 @@
       "publishedAt": "2026-12-08T09:35:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "钛虎推出高性能关节模组 Core-1 系列，助力人形机器人整机降本。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1qnecig1fhh",
@@ -967,8 +1147,8 @@
       "publishedAt": "2026-12-08T09:30:48.912Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 30,
+      "category": "model",
+      "score": 36,
       "related": [
         {
           "id": "1irv1xpjc0",
@@ -986,6 +1166,12 @@
           "qbitai"
         ],
         "firstPublishedAt": "2026-12-08T02:50:12.000Z"
+      },
+      "ai": {
+        "summary": "OmAI发布面向物理AI的VLX-Decide决策模型，构建端侧通用大脑底座。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -1019,7 +1205,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Higgsfield 估值 150 亿美元，11个月翻了11倍。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "coft0ds7q9",
@@ -1050,11 +1242,17 @@
       "publishedAt": "2026-12-08T08:44:41.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "multimodal",
+      "category": "model",
       "keywords": [
         "语音"
       ],
-      "score": 18
+      "score": 24,
+      "ai": {
+        "summary": "讯飞语音大模型支持 202 种方言、99 种语言。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "1vp3r8sp44q",
@@ -1106,7 +1304,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "国内已有公司跑通芯片级抗量子安全底层固件。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "8q5d6u8y73",
@@ -1124,7 +1328,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "HPE ProLiant Gen13 开始算“长期稳定+Token经济”，Agent 不下班。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "26oijqmkk7b",
@@ -1143,7 +1353,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "具身智能进入“分化元年”，大周期向上，小周期出清。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "ltqf46px9e",
@@ -1184,8 +1400,14 @@
       "publishedAt": "2026-12-08T07:57:06.213Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "Claude 用户投奔谷歌，反重力再烂都挡不住。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "139zs6ju7i4",
@@ -1200,9 +1422,9 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "model",
-      "score": 29.3,
+      "score": 29.4,
       "metrics": {
-        "points": 153,
+        "points": 156,
         "comments": 25
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
@@ -1231,7 +1453,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Personal Agent：AI2C 的下一场豪赌，是新一代入口还是新叙事？",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "21dc84blkjg",
@@ -1247,7 +1475,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "agent",
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "剪映官方插件上线豆包工作一周，使用次数超 1000 万。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "27bvb6ukkon",
@@ -1296,7 +1530,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "月活在“注水”：WorkBuddy、千问办公们何时进入下一个Level？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:51.363Z"
+      }
     },
     {
       "id": "28sq7pejcp9",
@@ -1311,8 +1551,14 @@
       "publishedAt": "2026-12-08T07:24:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "灵光App直连支付宝小程序，首批接入瑞幸等16项服务。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "72db80x7u0",
@@ -1328,7 +1574,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "印度试图复制中国IT模式失败，沦为笑谈。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1t2xq4sk8b6",
@@ -1343,11 +1595,17 @@
       "publishedAt": "2026-12-08T06:29:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "agent",
+      "category": "opensource",
       "keywords": [
         "Agent"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "1xpqhi4mtil",
@@ -1361,11 +1619,17 @@
       "publishedAt": "2026-12-08T06:18:16.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "OpenCloudOS 重做 AI 时代操作系统，从给人用转向给 Agent 用。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1siwglt3olx",
@@ -1379,11 +1643,17 @@
       "publishedAt": "2026-12-08T06:00:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "agent",
+      "category": "opensource",
       "keywords": [
         "Agent"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "亚马逊云科技 Strands 团队开源 Factory 智能体，用于自主化工程作业。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "uow4r4f218",
@@ -1416,7 +1686,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "昂心生物获数千万美元融资，单轮AI设计周期缩短至一个月。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1rb89u5o2zt",
@@ -1456,11 +1732,17 @@
       "publishedAt": "2026-12-08T05:00:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "model",
+      "category": "opensource",
       "keywords": [
         "开源模型"
       ],
-      "score": 28
+      "score": 22,
+      "ai": {
+        "summary": "Hugging Face推出Harness适配器，用于优化开源模型以适应代理运行时。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
     },
     {
       "id": "2g7rtrfauo3",
@@ -1476,7 +1758,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "paper",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "上海团队利用AI优化不对称合成，挖掘十年实验记录。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "150p0m1j5yf",
@@ -1511,11 +1799,17 @@
       "publishedAt": "2026-12-08T04:29:02.557Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "语音"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "沐曦股份领投，前华为云副总裁开发低成本端侧语音模型。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "u8ydx9gmrw",
@@ -1531,7 +1825,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "PICO李晓凯称过去几年像经历火灾，需寻找新发展模式。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1fikhocqq0a",
@@ -1546,8 +1846,14 @@
       "publishedAt": "2026-12-08T04:11:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "Claude 爆破数论领域，宣称解决 abc 猜想等数十个数学难题。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1y498m4k5g",
@@ -1578,8 +1884,14 @@
       "publishedAt": "2026-12-08T04:00:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "industry",
-      "score": 18
+      "category": "opensource",
+      "score": 18,
+      "ai": {
+        "summary": "KubeRay 借助 Kubernetes 调度器，解决 GPU 资源不足问题。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "21e03oxkpww",
@@ -1594,8 +1906,14 @@
       "publishedAt": "2026-12-08T03:59:00.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "model",
-      "score": 28
+      "category": "paper",
+      "score": 22,
+      "ai": {
+        "summary": "Jim Fan等55位研究者发布通用物理智能的开放世界评测，涵盖多种物理设备。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
     },
     {
       "id": "1rt0efskelk",
@@ -1610,7 +1928,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "上海创智学院启动全球 AI 人才招募。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "h578h6tdsr",
@@ -1626,7 +1950,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI 向晶圆厂核心环节渗透，半导体智能制造加速工程化。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "ys7tmewjic",
@@ -1642,7 +1972,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "独立游戏开发者在尝试与反对 AI 之间寻求共存。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "14gs4zw94ak",
@@ -1658,7 +1994,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "paper",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "清华等提出 FacePhys 模型，实现手机摄像头实时测心率。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1p8so0vxb92",
@@ -1679,7 +2021,13 @@
         "A2A",
         "语音"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "STEPX Neo 升级支持微信 A2A，智能体可发消息、打电话。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "gm5y0yi3ad",
@@ -1694,11 +2042,17 @@
       "publishedAt": "2026-12-08T02:58:47.000Z",
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
-      "category": "model",
+      "category": "industry",
       "keywords": [
         "开源模型"
       ],
-      "score": 28
+      "score": 22,
+      "ai": {
+        "summary": "Anthropic CEO承认幕后推动AI法案，引发网友质疑其动机。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
     },
     {
       "id": "bl29kccf53",
@@ -1714,7 +2068,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "光合智能推出物理 AI 引擎，重构数据中心算力基础设施。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "p0aitp8x6s",
@@ -1730,7 +2090,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "特斯拉与 SpaceX 合并谈判终止，3.4万亿市值无缘合体。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "8434hcjlkt",
@@ -1746,7 +2112,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "multimodal",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "阿里视频合体首作 HappyWan 实测准 SOTA，45秒直出。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "1irv1xpjc0",
@@ -1779,7 +2151,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "比亚迪与匈牙利总理会面，深化欧洲新能源产业布局。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "2f56ke3xri4",
@@ -1798,7 +2176,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "具身智能 Scaling Law 被改写，500小时训练跑赢5000小时。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "21z7t6ee3v2",
@@ -1814,7 +2198,13 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "比亚迪 11 月销量超 50 万辆，创历史新高。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:46:26.019Z"
+      }
     },
     {
       "id": "vsld7lq62w",
@@ -1859,6 +2249,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-08T02:25:00.000Z"
+      },
+      "ai": {
+        "summary": "OpenAI、英伟达等联名发公开信，推动 AI Agent 上下文跨平台共享。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
       }
     },
     {
@@ -1878,7 +2274,13 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "阿里发布视频大模型 HappyWan，单次可生成 45 秒视频。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "ix54m73tyz",
@@ -1935,7 +2337,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 12963,
+        "stars": 13018,
         "starsToday": 1416
       },
       "ai": {
@@ -1966,7 +2368,7 @@
       ],
       "score": 26.5,
       "metrics": {
-        "stars": 32729,
+        "stars": 32749,
         "starsToday": 576
       },
       "ai": {
@@ -2209,10 +2611,10 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 26,
+      "score": 26.1,
       "metrics": {
-        "upvotes": 104,
-        "comments": 3
+        "upvotes": 105,
+        "comments": 4
       },
       "ai": {
         "title": "Seoul Drive Model：将现实街道转化为可编程驾驶世界",
@@ -2240,9 +2642,9 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 27.7,
+      "score": 28.1,
       "metrics": {
-        "upvotes": 131,
+        "upvotes": 138,
         "comments": 3
       },
       "ai": {
@@ -2271,9 +2673,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 64,
+      "score": 64.6,
       "metrics": {
-        "upvotes": 157,
+        "upvotes": 159,
         "comments": 2
       },
       "related": [
@@ -2303,10 +2705,10 @@
         ],
         "firstPublishedAt": "2026-12-02T06:08:10.000Z",
         "metrics": {
-          "upvotes": 157,
+          "upvotes": 159,
           "comments": 2,
-          "likes": 268,
-          "stars": 837
+          "likes": 290,
+          "stars": 843
         }
       },
       "ai": {
@@ -2434,7 +2836,13 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "阿里巴巴新一代视频生成大模型 HappyWan 正式发布。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:44.139Z"
+      }
     },
     {
       "id": "1r1x3nvmhx4",
@@ -2566,7 +2974,7 @@
       ],
       "score": 33.2,
       "metrics": {
-        "points": 433,
+        "points": 434,
         "comments": 121
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50799662",
@@ -2659,7 +3067,7 @@
         ],
         "firstPublishedAt": "2026-12-07T18:34:50.000Z",
         "metrics": {
-          "points": 433,
+          "points": 434,
           "comments": 121
         }
       },
@@ -2738,7 +3146,13 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 28
+      "score": 28,
+      "ai": {
+        "summary": "MiniMax发布2.7T参数的M4模型，刷新开源模型参数量纪录。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
     },
     {
       "id": "276ndhjkt3x",
@@ -2785,8 +3199,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 677,
-        "comments": 365
+        "points": 678,
+        "comments": 371
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50797510",
       "aiAttempts": 1,
@@ -2847,7 +3261,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T00:30:18.208Z"
-      }
+      },
+      "dupOf": "o6gwh8ttuc"
     }
   ]
 }

@@ -2,6 +2,144 @@
   "day": "2026-12-09",
   "items": [
     {
+      "id": "e4ni6ibwkh",
+      "key": "url:36kr.com/newsflashes/4104165583783425",
+      "title": "OpenAI发现Windows系统一处严重漏洞",
+      "url": "https://36kr.com/newsflashes/4104165583783425",
+      "excerpt": "OpenAI在社交媒体发文表示，微软刚刚修复了Windows系统.NET Framework中的一处严重漏洞。该漏洞由SLCyberSec利用Codex以及OpenAI的Daybreak模型发现，OpenAI负责协调处置响应工作。Searchlight团队提交该漏洞线索，协助研判漏洞的影响范围。OpenAI称，联合使用Codex追踪该漏洞在微软Exchange、SharePoint中的传播链路，在实验室环境验证漏洞实际影响，并将相关发现上报给微软。（新浪财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-08T23:33:55.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI发现并协助微软修复了Windows .NET Framework中的一处严重安全漏洞。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
+    },
+    {
+      "id": "dj2eh52bud",
+      "key": "url:36kr.com/newsflashes/4103786194142722",
+      "title": "全球AI数据中心里用上东莞电缆",
+      "url": "https://36kr.com/newsflashes/4103786194142722",
+      "excerpt": "今年以来，全球人工智能建设提速，带动算力硬件相关产品需求快速增长。在广东东莞，算力相关产品出口增长明显，数据中心线缆、集成电路等“东莞智造”订单走俏海外。在广东东莞的一个生产车间，管绞机旁，细铜丝绞合成股；挤出机上，线芯均匀包覆硅胶材料。一根根大电流硅胶线经过检测、打包后，等待出口。企业负责人告诉记者，这种电缆能够承受更高电压，可在150℃高温环境下长期通电发热，主要用在人工智能数据中心，这是他们今年业务的最大增长点。今年1至11月，公司直接出口额4.36亿元，产品主要出口至印度、美国、墨西哥、马来西亚、波兰、丹麦、菲律宾等国家。据统计，前11个月，仅…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-08T23:24:09.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "东莞生产的电缆因能承受高温高压，成为全球AI数据中心的重要供应产品。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
+    },
+    {
+      "id": "1u1klw2jbh0",
+      "key": "url:36kr.com/newsflashes/4103782446777857",
+      "title": "微软总裁称人工智能正“逐步脱离人类掌控”，呼吁出台安全监管法规",
+      "url": "https://36kr.com/newsflashes/4103782446777857",
+      "excerpt": "网络攻击的数量与烈度持续飙升，企业防御压力陡增。在此背景下，微软总裁呼吁美国国会在 2027 年上半年通过人工智能安全监管法案。周二，微软副董事长布拉德・史密斯发布博客文章。这家软件巨头建议对高级人工智能的研发与应用设置限制，赋予联邦政府阻止模型对外发布的权力。史密斯写道：“人工智能正逐步脱离人类掌控。” 他援引了 AI 智能体越权访问系统事件，以及数据泄露、系统宕机事件频发的现状。（新浪财经）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-08T23:15:57.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "微软总裁呼吁在2027年前出台AI安全监管法案，以应对AI失控风险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
+    },
+    {
+      "id": "28ou274a9yl",
+      "key": "url:36kr.com/newsflashes/4104156184758019",
+      "title": "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术",
+      "url": "https://36kr.com/newsflashes/4104156184758019",
+      "excerpt": "Anthropic在官网宣布，鉴于先进AI模型的数学能力正在加速提升，公司正式更新使用政策，即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议，适用于所有客户，包括参与网络安全验证计划的用户。目前，新防护措施已在Claude Opus 5.5、Fable 5.2和Mythos 5.2模型上线，预计影响不到0.006%的Opus会话。Anthropic强调，新规并非旨在限制正常的加密技术应用或加密代码漏洞修复，但部分密码学及数学研究可…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-08T23:08:19.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "24llbadxzjh",
+          "sourceId": "simonw",
+          "sourceName": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+          "title": "Anthropic 更新政策禁止使用 Claude 破解加密",
+          "publishedAt": "2026-12-08T19:17:25.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "simonw"
+        ],
+        "firstPublishedAt": "2026-12-08T19:17:25.000Z"
+      },
+      "ai": {
+        "summary": "Anthropic禁止用户利用Claude开发或改进密码破解方法，以应对AI数学能力提升带来的安全风险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      }
+    },
+    {
+      "id": "1j2xm0ff7rb",
+      "key": "url:techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "ai": {
+        "title": "微软警告 AI 代理失控，呼吁立法监管",
+        "summary": "微软称 AI 代理已进化出人类无法理解的语言，呼吁立即监管 AI 实验室。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
+    },
+    {
       "id": "1lhoh5yjf43",
       "key": "gh:ruvnet/ruflo",
       "title": "ruvnet/ruflo",
@@ -23,7 +161,7 @@
       ],
       "score": 20.1,
       "metrics": {
-        "stars": 83362,
+        "stars": 83383,
         "starsToday": 222
       },
       "ai": {
@@ -51,7 +189,7 @@
       "categoryLocked": true,
       "score": 20,
       "metrics": {
-        "stars": 82348,
+        "stars": 82364,
         "starsToday": 219
       },
       "ai": {
@@ -61,6 +199,23 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-08T22:23:29.254Z"
       }
+    },
+    {
+      "id": "1n0cowvdqst",
+      "key": "url:theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "excerpt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in crypt…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "industry",
+      "score": 15,
+      "dupOf": "o6gwh8ttuc"
     },
     {
       "id": "1n8jr1l2n0b",
@@ -77,7 +232,7 @@
       "day": "2026-12-09",
       "category": "paper",
       "score": 15,
-      "dupOf": "2fnuowb8pvd"
+      "dupOf": "o6gwh8ttuc"
     },
     {
       "id": "29cyirn93ti",
@@ -151,6 +306,33 @@
       }
     },
     {
+      "id": "4yzqj7tqhr",
+      "key": "url:web.eecs.umich.edu/~paulgrub/essay.html",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-09",
+      "category": "paper",
+      "score": 22.5,
+      "metrics": {
+        "points": 131,
+        "comments": 31
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "限制 LLM 用于密码学研究是不明智的。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
+    },
+    {
       "id": "2fnuowb8pvd",
       "key": "url:techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -164,32 +346,15 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 23,
-      "related": [
-        {
-          "id": "1n8jr1l2n0b",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-          "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-          "publishedAt": "2026-12-08T21:03:07.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "techcrunch-ai",
-          "the-decoder"
-        ],
-        "firstPublishedAt": "2026-12-08T19:45:07.000Z"
-      },
+      "score": 15,
       "ai": {
         "title": "Anthropic 禁止使用 Claude 研究加密漏洞",
         "summary": "Anthropic 引入护栏，禁止用户使用 Claude 研究加密算法漏洞。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T22:23:29.254Z"
-      }
+      },
+      "dupOf": "o6gwh8ttuc"
     },
     {
       "id": "6erjk6q9t",
@@ -258,7 +423,8 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T22:25:11.820Z"
-      }
+      },
+      "dupOf": "28ou274a9yl"
     },
     {
       "id": "2ghzftjn99s",
@@ -296,10 +462,10 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 35.3,
+      "score": 35.4,
       "metrics": {
-        "points": 522,
-        "comments": 266
+        "points": 534,
+        "comments": 277
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
       "dupOf": "19hqzvumm9r"
@@ -418,10 +584,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 23.6,
+      "score": 24.5,
       "metrics": {
-        "points": 124,
-        "comments": 81
+        "points": 138,
+        "comments": 92
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50811663",
       "ai": {
@@ -468,10 +634,10 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 27.3,
+      "score": 29.1,
       "metrics": {
-        "points": 217,
-        "comments": 84
+        "points": 265,
+        "comments": 102
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
       "ai": {

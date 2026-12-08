@@ -15,7 +15,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI 试图驳回校园枪击案诉讼。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "ojqfbwtuu2",
@@ -33,8 +40,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 474,
-        "comments": 426
+        "points": 477,
+        "comments": 429
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
       "ai": {
@@ -58,11 +65,18 @@
       "publishedAt": "2026-12-07T15:37:59.000Z",
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "迪拜塔开发商看好 AI 代理并警告实验室。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1u7p9xunhoq",
@@ -112,7 +126,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "特斯拉和 SpaceX 取消合并。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "ur2o0pu1yc",
@@ -170,11 +191,18 @@
       "publishedAt": "2026-12-07T14:00:00.000Z",
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "multimodal",
+      "category": "opensource",
       "keywords": [
         "语音"
       ],
-      "score": 19
+      "score": 19,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Cohere 更新开源转录模型并推出 nano 版本。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "i6asomaq10",
@@ -328,7 +356,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "QIZ Security 获得 1900 万美元融资。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1defssi8971",
@@ -382,7 +417,7 @@
       ],
       "score": 19.6,
       "metrics": {
-        "stars": 837
+        "stars": 843
       },
       "dupOf": "266yseimiof"
     },
@@ -435,7 +470,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 恐慌时代来临，好莱坞抵制 AI 生成内容。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1kh9z6zaw97",
@@ -451,7 +493,8 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "1yld3uq1wjh"
     },
     {
       "id": "2erxe8pcj38",
@@ -467,7 +510,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "G42 CEO 警告全球 AI 规则可能太晚。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1iqursruyy8",
@@ -515,7 +565,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Marc Ganzi 批评德国数据中心可再生能源规则。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1p7qirymok5",
@@ -633,7 +690,7 @@
       "category": "opensource",
       "score": 34.6,
       "metrics": {
-        "points": 590,
+        "points": 592,
         "comments": 196
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50793627",
@@ -856,7 +913,15 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "美国情报机构拟限制AI破解加密研究",
+        "summary": "NSA考虑限制AI辅助密码学研究，因Anthropic、OpenAI和Google在破解加密技术上取得快速进展。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:36.657Z"
+      },
+      "dupOf": "1fkbhu90j0b"
     },
     {
       "id": "trxxqq92tm",
@@ -1037,7 +1102,8 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "1yld3uq1wjh"
     },
     {
       "id": "2127l5ay0u4",
@@ -1074,7 +1140,14 @@
         "points": 111,
         "comments": 39
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50792703"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Maxwell 在 B200 上让 DeepSeek-v4.1-Flash 比 GB300 更快。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "1sx3oxjzidi",
@@ -1324,13 +1397,20 @@
       "publishedAt": "2026-12-07T07:08:03.000Z",
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "industry",
+      "category": "paper",
       "score": 29,
       "metrics": {
-        "points": 258,
+        "points": 259,
         "comments": 106
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "探讨 AI 数学中的子对数乘法算法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "uvd3okoei",
@@ -1368,9 +1448,16 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.6,
+      "score": 21.8,
       "metrics": {
-        "stars": 1202
+        "stars": 1245
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "zword 是为 AI 代理构建的反汇编引擎。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
       }
     },
     {
@@ -1580,7 +1667,7 @@
         "firstPublishedAt": "2026-12-06T13:36:11.000Z",
         "metrics": {
           "points": 1131,
-          "comments": 362
+          "comments": 363
         }
       },
       "ai": {
@@ -1677,10 +1764,10 @@
       "categoryLocked": true,
       "score": 27,
       "metrics": {
-        "stars": 4554,
+        "stars": 4578,
         "starsToday": 616
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "basalt 是一个针对 NVIDIA Blackwell 优化的本地推理引擎。",
         "category": "opensource",
@@ -1756,7 +1843,8 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:18:20.106Z"
-      }
+      },
+      "dupOf": "1yld3uq1wjh"
     },
     {
       "id": "fkf9lxqpqy",
@@ -1910,7 +1998,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:17:47.920Z"
-      }
+      },
+      "dupOf": "o6gwh8ttuc"
     },
     {
       "id": "1tzjwqs4m04",
@@ -2215,7 +2304,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:17:47.920Z"
-      }
+      },
+      "dupOf": "o6gwh8ttuc"
     },
     {
       "id": "290bj6pjveq",
@@ -2378,6 +2468,36 @@
       }
     },
     {
+      "id": "sh9fs9m5pd",
+      "key": "gh:liebridunin1973/meshmuse",
+      "title": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "excerpt": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T01:16:07.000Z",
+      "firstSeenAt": "2026-12-08T23:44:38.133Z",
+      "day": "2026-12-07",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "MCP"
+      ],
+      "score": 19.2,
+      "metrics": {
+        "stars": 778
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "meshmuse 是 Blender 的 AI 助手和 MCP 桥接。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
+    },
+    {
       "id": "d8ugg4q1mq",
       "key": "url:36kr.com/newsflashes/4101417902638085",
       "title": "中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
@@ -2524,12 +2644,73 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18,
+      "score": 42,
       "ai": {
         "summary": "美叫停头部 AI 密码学研究，因现有加密体系可能被算力攻破。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:17:47.920Z"
+      },
+      "related": [
+        {
+          "id": "20gosbohfma",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-07-2",
+          "title": "刚刚，OpenAI、Anthropic被秘密叫停加密研究，将实施全面限制",
+          "publishedAt": "2026-12-07T02:17:00.000Z"
+        },
+        {
+          "id": "2dv7rmwpnnu",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4101520621901446",
+          "title": "密码学的战场，正在移出数学",
+          "publishedAt": "2026-12-07T03:36:47.443Z"
+        },
+        {
+          "id": "1r7u86bpsvv",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "title": "Anthropic CEO 称投资者用“黑帮式威胁”对抗监管",
+          "publishedAt": "2026-12-07T16:09:36.000Z"
+        },
+        {
+          "id": "2fnuowb8pvd",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "title": "Anthropic 禁止使用 Claude 研究加密漏洞",
+          "publishedAt": "2026-12-08T19:45:07.000Z"
+        },
+        {
+          "id": "1n8jr1l2n0b",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+          "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+          "publishedAt": "2026-12-08T21:03:07.000Z"
+        },
+        {
+          "id": "1n0cowvdqst",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "publishedAt": "2026-12-08T21:31:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 7,
+        "sources": [
+          "36kr-ai",
+          "jiqizhixin",
+          "the-decoder",
+          "techcrunch-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-07T00:26:12.216Z"
       }
     },
     {
@@ -2593,7 +2774,7 @@
       "day": "2026-12-07",
       "category": "opensource",
       "score": 30,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hugging Face 博客介绍如何广泛使用 Adapters。",
         "category": "opensource",
@@ -2623,6 +2804,13 @@
       "metrics": {
         "upvotes": 82,
         "comments": 4
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "ORGWorld 评估 AI 代理在真实公司环境中的协作能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
       }
     },
     {
@@ -2656,12 +2844,46 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "马斯克坐拥大集群却急租GPU，Grok寻求外援，凸显算力供需矛盾。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:18:20.106Z"
+      },
+      "related": [
+        {
+          "id": "2088eshvwya",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+          "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+          "publishedAt": "2026-12-07T04:01:07.000Z"
+        },
+        {
+          "id": "oossr1exmy",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4101679605470857",
+          "title": "密码学的量子倒计时",
+          "publishedAt": "2026-12-07T08:38:01.758Z"
+        },
+        {
+          "id": "1kh9z6zaw97",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4102040023991297",
+          "title": "用AI跑了通宵，一觉醒来欠了35.6万元，开发者被催收后怒斥：1341元预算形同虚设，Google预警邮件迟到近10小时",
+          "publishedAt": "2026-12-07T12:09:20.450Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-06T23:46:16.702Z"
       }
     },
     {
@@ -2731,10 +2953,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 应用构建平台 Anything 宣布关闭，建议用户迁移至 Replit。",
+        "title": "AI应用构建初创公司Anything关闭",
+        "summary": "初创公司Anything关闭其AI应用构建服务，建议客户迁移至竞争对手Replit。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-07T04:17:35.868Z"
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -2772,7 +2995,7 @@
         "points": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "StudyBolt 将各类 AI 学习工具整合到一个平台。",
         "category": "agent",
@@ -2797,10 +3020,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "美国司法部长 Todd Blanche 为 Nvidia 辩护，认为其未犯罪。",
+        "title": "美国司法部长为英伟达辩护",
+        "summary": "美国司法部长在多个电视节目中为英伟达辩护，认为该公司未犯下任何罪行。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-07T04:17:35.868Z"
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
@@ -2849,7 +3073,14 @@
         "points": 117,
         "comments": 21
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50787125"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "分享运行 LLM 诱捕网络的经验。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T23:45:27.958Z"
+      }
     },
     {
       "id": "ldwr6mer17",
@@ -2871,10 +3102,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "苹果可能正在开发一个面向 AI Agent 的应用商店。",
+        "title": "苹果或推出AI Agent应用商店",
+        "summary": "苹果可能为第三方AI服务在App Store中开辟专区，以整合Siri和第三方服务。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-07T04:17:35.868Z"
+        "at": "2026-12-08T23:45:36.657Z"
       }
     },
     {
