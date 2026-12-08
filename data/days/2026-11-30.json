@@ -192,7 +192,7 @@
       "firstSeenAt": "2026-12-01T00:02:36.578Z",
       "day": "2026-11-30",
       "category": "industry",
-      "score": 23,
+      "score": 56.3,
       "ai": {
         "title": "黄仁勋称 Nvidia 将加强 AI 出口管制合规",
         "summary": "Nvidia CEO 宣布将增强合规流程，阻止被禁国家获取先进芯片。",
@@ -248,15 +248,28 @@
           "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
           "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
           "publishedAt": "2026-12-06T21:03:40.000Z"
+        },
+        {
+          "id": "j3ylqi2i4u",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50812001",
+          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+          "publishedAt": "2026-12-08T18:09:27.000Z"
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 8,
         "sources": [
           "verge-ai",
-          "techcrunch-ai"
+          "techcrunch-ai",
+          "hackernews"
         ],
-        "firstPublishedAt": "2026-11-30T15:03:11.000Z"
+        "firstPublishedAt": "2026-11-30T15:03:11.000Z",
+        "metrics": {
+          "points": 522,
+          "comments": 266
+        }
       }
     },
     {

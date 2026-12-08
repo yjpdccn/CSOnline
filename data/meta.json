@@ -1,6 +1,32 @@
 {
   "history": [
     {
+      "startedAt": "2026-12-08T22:20:57.546Z",
+      "finishedAt": "2026-12-08T22:26:39.071Z",
+      "durationMs": 341525,
+      "trigger": "schedule",
+      "ok": true,
+      "totals": {
+        "fetched": 3323,
+        "relevant": 262,
+        "added": 137,
+        "merged": 19
+      },
+      "llm": {
+        "enabled": true,
+        "provider": "智谱 GLM",
+        "model": "glm-4.7-flash",
+        "requests": 10,
+        "summarized": 60,
+        "failed": 0,
+        "digest": "ai",
+        "done": 146,
+        "pending": 163,
+        "paused": "limit",
+        "error": "本次运行的 AI 摘要时间已用完"
+      }
+    },
+    {
       "startedAt": "2026-12-08T00:29:16.145Z",
       "finishedAt": "2026-12-08T00:32:38.794Z",
       "durationMs": 202649,
@@ -1527,55 +1553,29 @@
         "paused": "busy",
         "error": "模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
       }
-    },
-    {
-      "startedAt": "2026-11-11T18:39:22.009Z",
-      "finishedAt": "2026-11-11T18:42:36.481Z",
-      "durationMs": 194472,
-      "trigger": "schedule",
-      "ok": true,
-      "totals": {
-        "fetched": 3235,
-        "relevant": 277,
-        "added": 118,
-        "merged": 19
-      },
-      "llm": {
-        "enabled": true,
-        "provider": "智谱 GLM",
-        "model": "glm-4.7-flash",
-        "requests": 8,
-        "summarized": 0,
-        "failed": 0,
-        "digest": "fallback",
-        "done": 74,
-        "pending": 343,
-        "paused": "busy",
-        "error": "模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
-      }
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-08T00:29:16.145Z",
-    "finishedAt": "2026-12-08T00:32:38.794Z",
-    "durationMs": 202649,
+    "startedAt": "2026-12-08T22:20:57.546Z",
+    "finishedAt": "2026-12-08T22:26:39.071Z",
+    "durationMs": 341525,
     "trigger": "schedule",
     "ok": true,
     "totals": {
-      "fetched": 3313,
-      "relevant": 283,
-      "added": 123,
-      "merged": 14
+      "fetched": 3323,
+      "relevant": 262,
+      "added": 137,
+      "merged": 19
     },
     "sources": [
       {
         "id": "openai",
         "name": "OpenAI",
         "ok": true,
-        "fetched": 1447,
-        "relevant": 14,
-        "added": 0,
-        "ms": 483
+        "fetched": 1450,
+        "relevant": 16,
+        "added": 3,
+        "ms": 514
       },
       {
         "id": "anthropic",
@@ -1584,25 +1584,25 @@
         "fetched": 22,
         "relevant": 2,
         "added": 0,
-        "ms": 538
+        "ms": 563
       },
       {
         "id": "google-ai",
         "name": "Google AI",
         "ok": true,
         "fetched": 20,
-        "relevant": 4,
-        "added": 1,
-        "ms": 653
+        "relevant": 6,
+        "added": 2,
+        "ms": 751
       },
       {
         "id": "deepmind",
         "name": "Google DeepMind",
         "ok": true,
         "fetched": 100,
-        "relevant": 2,
-        "added": 0,
-        "ms": 674
+        "relevant": 1,
+        "added": 1,
+        "ms": 587
       },
       {
         "id": "google-dev",
@@ -1610,8 +1610,8 @@
         "ok": true,
         "fetched": 5,
         "relevant": 4,
-        "added": 1,
-        "ms": 6229
+        "added": 3,
+        "ms": 6370
       },
       {
         "id": "google-research",
@@ -1620,7 +1620,7 @@
         "fetched": 100,
         "relevant": 2,
         "added": 0,
-        "ms": 795
+        "ms": 974
       },
       {
         "id": "meta",
@@ -1628,8 +1628,8 @@
         "ok": true,
         "fetched": 10,
         "relevant": 1,
-        "added": 1,
-        "ms": 292
+        "added": 0,
+        "ms": 217
       },
       {
         "id": "meta-engineering",
@@ -1637,17 +1637,17 @@
         "ok": true,
         "fetched": 9,
         "relevant": 3,
-        "added": 1,
-        "ms": 224
+        "added": 0,
+        "ms": 118
       },
       {
         "id": "microsoft-ai",
         "name": "Microsoft AI",
         "ok": true,
         "fetched": 10,
-        "relevant": 2,
+        "relevant": 1,
         "added": 0,
-        "ms": 165
+        "ms": 138
       },
       {
         "id": "microsoft-research",
@@ -1656,25 +1656,25 @@
         "fetched": 10,
         "relevant": 0,
         "added": 0,
-        "ms": 3646
+        "ms": 2326
       },
       {
         "id": "nvidia",
         "name": "NVIDIA",
         "ok": true,
         "fetched": 18,
-        "relevant": 12,
+        "relevant": 7,
         "added": 1,
-        "ms": 285
+        "ms": 116
       },
       {
         "id": "mistral",
         "name": "Mistral AI",
         "ok": true,
         "fetched": 100,
-        "relevant": 5,
+        "relevant": 4,
         "added": 0,
-        "ms": 493
+        "ms": 334
       },
       {
         "id": "seed",
@@ -1683,7 +1683,7 @@
         "fetched": 11,
         "relevant": 0,
         "added": 0,
-        "ms": 733
+        "ms": 585
       },
       {
         "id": "qwen",
@@ -1692,7 +1692,7 @@
         "fetched": 41,
         "relevant": 0,
         "added": 0,
-        "ms": 1514
+        "ms": 1299
       },
       {
         "id": "deepseek",
@@ -1701,7 +1701,7 @@
         "fetched": 0,
         "relevant": 0,
         "added": 0,
-        "ms": 488
+        "ms": 329
       },
       {
         "id": "apple-ml",
@@ -1709,17 +1709,17 @@
         "ok": true,
         "fetched": 10,
         "relevant": 6,
-        "added": 1,
-        "ms": 220
+        "added": 0,
+        "ms": 236
       },
       {
         "id": "hf-blog",
         "name": "Hugging Face 博客",
         "ok": true,
-        "fetched": 929,
+        "fetched": 930,
         "relevant": 8,
-        "added": 1,
-        "ms": 184
+        "added": 2,
+        "ms": 151
       },
       {
         "id": "jiqizhixin",
@@ -1727,8 +1727,8 @@
         "ok": true,
         "fetched": 20,
         "relevant": 20,
-        "added": 11,
-        "ms": 1138
+        "added": 15,
+        "ms": 931
       },
       {
         "id": "qbitai",
@@ -1736,8 +1736,8 @@
         "ok": true,
         "fetched": 10,
         "relevant": 10,
-        "added": 8,
-        "ms": 1824
+        "added": 10,
+        "ms": 1419
       },
       {
         "id": "36kr-ai",
@@ -1746,43 +1746,43 @@
         "fetched": 30,
         "relevant": 30,
         "added": 30,
-        "ms": 1000
+        "ms": 931
       },
       {
         "id": "36kr-flash",
         "name": "36氪快讯",
         "ok": true,
         "fetched": 40,
-        "relevant": 11,
-        "added": 11,
-        "ms": 948
+        "relevant": 6,
+        "added": 6,
+        "ms": 1004
       },
       {
         "id": "leiphone",
         "name": "雷峰网",
         "ok": true,
         "fetched": 20,
-        "relevant": 14,
-        "added": 9,
-        "ms": 2506
+        "relevant": 9,
+        "added": 5,
+        "ms": 2055
       },
       {
         "id": "geekpark",
         "name": "极客公园",
         "ok": true,
         "fetched": 30,
-        "relevant": 15,
-        "added": 2,
-        "ms": 3063
+        "relevant": 13,
+        "added": 1,
+        "ms": 14001
       },
       {
         "id": "infoq-cn",
         "name": "InfoQ 中文",
         "ok": true,
         "fetched": 20,
-        "relevant": 12,
-        "added": 9,
-        "ms": 1632
+        "relevant": 10,
+        "added": 10,
+        "ms": 1114
       },
       {
         "id": "techcrunch-ai",
@@ -1790,8 +1790,8 @@
         "ok": true,
         "fetched": 20,
         "relevant": 20,
-        "added": 7,
-        "ms": 101
+        "added": 14,
+        "ms": 71
       },
       {
         "id": "verge-ai",
@@ -1799,8 +1799,8 @@
         "ok": true,
         "fetched": 10,
         "relevant": 10,
-        "added": 2,
-        "ms": 97
+        "added": 7,
+        "ms": 112
       },
       {
         "id": "the-decoder",
@@ -1808,8 +1808,8 @@
         "ok": true,
         "fetched": 10,
         "relevant": 10,
-        "added": 8,
-        "ms": 602
+        "added": 7,
+        "ms": 690
       },
       {
         "id": "baoyu",
@@ -1818,52 +1818,52 @@
         "fetched": 50,
         "relevant": 0,
         "added": 0,
-        "ms": 357
+        "ms": 525
       },
       {
         "id": "simonw",
         "name": "Simon Willison",
         "ok": true,
         "fetched": 30,
-        "relevant": 6,
-        "added": 1,
-        "ms": 163
+        "relevant": 7,
+        "added": 2,
+        "ms": 182
       },
       {
         "id": "hf-papers",
         "name": "HF 每日论文",
         "ok": true,
-        "fetched": 3,
-        "relevant": 3,
-        "added": 1,
-        "ms": 105
+        "fetched": 4,
+        "relevant": 4,
+        "added": 4,
+        "ms": 112
       },
       {
         "id": "hf-models",
         "name": "HF 热门模型",
         "ok": true,
         "fetched": 12,
-        "relevant": 5,
-        "added": 2,
-        "ms": 70
+        "relevant": 6,
+        "added": 1,
+        "ms": 86
       },
       {
         "id": "hackernews",
         "name": "Hacker News",
         "ok": true,
         "fetched": 100,
-        "relevant": 26,
+        "relevant": 22,
         "added": 8,
-        "ms": 554
+        "ms": 628
       },
       {
         "id": "github-trending",
         "name": "GitHub Trending",
         "ok": true,
-        "fetched": 16,
-        "relevant": 11,
-        "added": 3,
-        "ms": 1336
+        "fetched": 21,
+        "relevant": 9,
+        "added": 2,
+        "ms": 298
       },
       {
         "id": "github-new",
@@ -1871,8 +1871,8 @@
         "ok": true,
         "fetched": 50,
         "relevant": 15,
-        "added": 4,
-        "ms": 1410
+        "added": 3,
+        "ms": 1555
       },
       {
         "id": "reddit-localllama",
@@ -1881,7 +1881,7 @@
         "fetched": 0,
         "relevant": 0,
         "added": 0,
-        "ms": 135,
+        "ms": 179,
         "error": "HTTP 404 Not Found"
       }
     ],
@@ -1889,14 +1889,14 @@
       "enabled": true,
       "provider": "智谱 GLM",
       "model": "glm-4.7-flash",
-      "requests": 8,
-      "summarized": 20,
+      "requests": 10,
+      "summarized": 60,
       "failed": 0,
       "digest": "ai",
-      "done": 160,
-      "pending": 104,
-      "paused": "busy",
-      "error": "模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
+      "done": 146,
+      "pending": 163,
+      "paused": "limit",
+      "error": "本次运行的 AI 摘要时间已用完"
     }
   }
 }

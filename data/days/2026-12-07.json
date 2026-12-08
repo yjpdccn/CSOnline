@@ -30,13 +30,20 @@
       "publishedAt": "2026-12-07T15:39:06.000Z",
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "industry",
-      "score": 24.9,
+      "category": "agent",
+      "score": 36,
       "metrics": {
-        "points": 136,
-        "comments": 121
+        "points": 474,
+        "comments": 426
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50796504"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+      "ai": {
+        "title": "AI 技能是否无关紧要？",
+        "summary": "用户讨论 AI 工作流中人类技能与模型能力的边界。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T22:26:01.802Z"
+      }
     },
     {
       "id": "2al4gf6xw7v",
@@ -141,7 +148,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Meta 推出个人 AI Agent Muse，现已在欧盟上线",
+        "summary": "Muse 可帮助用户规划行程、购物等，Meta 在欧盟推出该服务。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T22:26:01.802Z"
+      }
     },
     {
       "id": "1dhdmzpy5ps",
@@ -176,7 +190,25 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1xmg8z2mud5",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/SK9DfNCf6Ph06yrSoG2D?utm_source=rss&utm_medium=article",
+          "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+          "publishedAt": "2026-12-08T08:23:48.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-07T13:56:04.063Z"
+      }
     },
     {
       "id": "1rmn42o3mid",
@@ -262,7 +294,25 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "model",
-      "score": 24
+      "score": 32,
+      "related": [
+        {
+          "id": "uow4r4f218",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515954.html",
+          "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+          "publishedAt": "2026-12-08T05:59:40.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-07T13:10:18.974Z"
+      }
     },
     {
       "id": "1ui03qtrq5s",
@@ -311,6 +361,30 @@
       "day": "2026-12-07",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "113wngfw68d",
+      "key": "gh:shengshu-ai/vidu-s3",
+      "title": "shengshu-ai/Vidu-S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "excerpt": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T12:41:56.000Z",
+      "firstSeenAt": "2026-12-08T22:20:57.546Z",
+      "day": "2026-12-07",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 19.6,
+      "metrics": {
+        "stars": 837
+      },
+      "dupOf": "266yseimiof"
     },
     {
       "id": "1vw0hbh3rm",
@@ -556,13 +630,20 @@
       "publishedAt": "2026-12-07T10:46:20.000Z",
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "industry",
-      "score": 34.2,
+      "category": "opensource",
+      "score": 34.6,
       "metrics": {
-        "points": 492,
-        "comments": 165
+        "points": 590,
+        "comments": 196
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50793627"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50793627",
+      "ai": {
+        "title": "无网环境下 Alpine 小屋的 LoRa 解决方案",
+        "summary": "探讨在无互联网环境下使用 LoRa 技术的实践。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T22:26:01.802Z"
+      }
     },
     {
       "id": "1c49pakfl9s",
@@ -690,7 +771,25 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "paper",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1g8ytyx96lp",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4103331444328201",
+          "title": "8位华人拿下NeurIPS最佳论文，上交大、浙大校友在列，14B性能反超671B DeepSeek",
+          "publishedAt": "2026-12-08T09:04:25.281Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-07T09:44:00.000Z"
+      }
     },
     {
       "id": "2eeijvpsigw",
@@ -970,10 +1069,10 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "model",
-      "score": 27.3,
+      "score": 27.8,
       "metrics": {
-        "points": 106,
-        "comments": 34
+        "points": 111,
+        "comments": 39
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50792703"
     },
@@ -1162,7 +1261,24 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "related": [
+        {
+          "id": "1kp8mhamr2k",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/515992.html",
+          "title": "倒计时1天！明天一起MEET2027！",
+          "publishedAt": "2026-12-08T10:33:26.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-07T07:26:50.000Z"
+      }
     },
     {
       "id": "1kn6l24ew58",
@@ -1209,10 +1325,10 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 28.1,
+      "score": 29,
       "metrics": {
-        "points": 234,
-        "comments": 96
+        "points": 258,
+        "comments": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50792109"
     },
@@ -1233,6 +1349,29 @@
         "Agent"
       ],
       "score": 22
+    },
+    {
+      "id": "1te65l94mbv",
+      "key": "gh:sai2fast/zword",
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "excerpt": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T06:58:03.000Z",
+      "firstSeenAt": "2026-12-08T22:20:57.546Z",
+      "day": "2026-12-07",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21.6,
+      "metrics": {
+        "stars": 1202
+      }
     },
     {
       "id": "5mp6xmset7",
@@ -1440,8 +1579,8 @@
         ],
         "firstPublishedAt": "2026-12-06T13:36:11.000Z",
         "metrics": {
-          "points": 1090,
-          "comments": 349
+          "points": 1131,
+          "comments": 362
         }
       },
       "ai": {
@@ -1536,10 +1675,10 @@
       "day": "2026-12-07",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 25.8,
+      "score": 27,
       "metrics": {
-        "stars": 4010,
-        "starsToday": 523
+        "stars": 4554,
+        "starsToday": 616
       },
       "aiAttempts": 1,
       "ai": {
@@ -2430,7 +2569,14 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "paper",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Rubrics 作为开放生成任务的特权信息",
+        "summary": "研究探讨在开放生成任务中，Rubrics 如何作为特权信息约束生成。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T22:26:01.802Z"
+      }
     },
     {
       "id": "4x2qakdppl",
@@ -2445,8 +2591,15 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
-      "category": "industry",
-      "score": 30
+      "category": "opensource",
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hugging Face 博客介绍如何广泛使用 Adapters。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-08T22:26:01.802Z"
+      }
     },
     {
       "id": "798xp9l3ye",
@@ -2548,8 +2701,8 @@
       "category": "agent",
       "score": 34.2,
       "metrics": {
-        "points": 573,
-        "comments": 162
+        "points": 600,
+        "comments": 165
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
       "aiAttempts": 1,
@@ -2614,9 +2767,9 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-07",
       "category": "agent",
-      "score": 19.7,
+      "score": 19.8,
       "metrics": {
-        "points": 103
+        "points": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
       "aiAttempts": 1,
@@ -2665,8 +2818,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 472,
-        "comments": 487
+        "points": 478,
+        "comments": 499
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
       "aiAttempts": 1,
@@ -2691,9 +2844,9 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 21.4,
+      "score": 21.5,
       "metrics": {
-        "points": 116,
+        "points": 117,
         "comments": 21
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787125"
