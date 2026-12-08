@@ -14,10 +14,10 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 32.4,
+      "score": 32.8,
       "metrics": {
-        "points": 340,
-        "comments": 194
+        "points": 358,
+        "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50784182",
       "aiAttempts": 1,
@@ -154,10 +154,10 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-06",
       "category": "paper",
-      "score": 35.5,
+      "score": 36,
       "metrics": {
-        "points": 832,
-        "comments": 292
+        "points": 1090,
+        "comments": 349
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50783703",
       "aiAttempts": 1,
@@ -166,7 +166,8 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-07T04:17:35.868Z"
-      }
+      },
+      "dupOf": "y7w7jykojk"
     },
     {
       "id": "1csdcjkk4lo",
@@ -703,9 +704,9 @@
       "day": "2026-12-06",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.4,
+      "score": 25.7,
       "metrics": {
-        "stars": 968
+        "stars": 2355
       },
       "aiAttempts": 1,
       "ai": {
@@ -924,9 +925,9 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-06",
       "category": "paper",
-      "score": 21.6,
+      "score": 21.7,
       "metrics": {
-        "points": 110,
+        "points": 112,
         "comments": 35
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
@@ -1191,10 +1192,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.8,
+      "score": 24.3,
       "metrics": {
-        "points": 127,
-        "comments": 84
+        "points": 134,
+        "comments": 91
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
       "aiAttempts": 1,
@@ -1244,10 +1245,10 @@
       "firstSeenAt": "2026-12-06T13:05:49.992Z",
       "day": "2026-12-06",
       "category": "agent",
-      "score": 30.8,
+      "score": 31.1,
       "metrics": {
-        "points": 319,
-        "comments": 119
+        "points": 329,
+        "comments": 123
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
       "aiAttempts": 2,
@@ -1320,10 +1321,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 27,
+      "score": 27.2,
       "metrics": {
-        "points": 202,
-        "comments": 92
+        "points": 206,
+        "comments": 95
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
       "ai": {
@@ -1347,10 +1348,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 34.6,
+      "score": 34.7,
       "metrics": {
-        "points": 402,
-        "comments": 286
+        "points": 408,
+        "comments": 290
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
       "aiAttempts": 2,
@@ -1447,7 +1448,7 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-06",
       "category": "model",
-      "score": 29,
+      "score": 37,
       "ai": {
         "title": "OpenAI 和 Anthropic 发现互联网加密的弱点",
         "summary": "两家公司称发现互联网安全加密系统的数学缺陷，并已披露。",
@@ -1463,13 +1464,22 @@
           "url": "https://www.jiqizhixin.com/articles/2026-12-06-2",
           "title": "刚刚，OpenAI、Anthropic罕见联手官宣：未发布的AI模型，发现互联网密码学弱点",
           "publishedAt": "2026-12-06T07:27:00.000Z"
+        },
+        {
+          "id": "ur2o0pu1yc",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4102111375214339",
+          "title": "AI一夜捅穿互联网密码，谁能堵住这个窟窿？",
+          "publishedAt": "2026-12-07T14:04:50.456Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "verge-ai",
-          "jiqizhixin"
+          "jiqizhixin",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-05T19:49:32.000Z"
       }
@@ -1491,7 +1501,7 @@
       "categoryLocked": true,
       "score": 22.2,
       "metrics": {
-        "stars": 24809,
+        "stars": 25011,
         "starsToday": 307
       },
       "aiAttempts": 1,
@@ -1522,10 +1532,10 @@
         "图像生成",
         "开源模型"
       ],
-      "score": 25.2,
+      "score": 25.3,
       "metrics": {
-        "stars": 81748,
-        "starsToday": 476
+        "stars": 82117,
+        "starsToday": 483
       },
       "aiAttempts": 1,
       "ai": {
@@ -1553,8 +1563,8 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 54417,
-        "starsToday": 1171
+        "stars": 56188,
+        "starsToday": 2852
       },
       "ai": {
         "title": "Strata：在消费硬件上运行大模型",
@@ -1687,8 +1697,8 @@
       "category": "industry",
       "score": 80,
       "metrics": {
-        "points": 1224,
-        "comments": 817
+        "points": 1248,
+        "comments": 831
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
       "alsoOn": [
@@ -1738,10 +1748,18 @@
           "url": "https://36kr.com/p/4100074339714049",
           "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
           "publishedAt": "2026-12-06T01:37:04.128Z"
+        },
+        {
+          "id": "14hqx79e1mp",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4101835091543300",
+          "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
+          "publishedAt": "2026-12-07T08:04:49.211Z"
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 8,
         "sources": [
           "anthropic",
           "hackernews",
@@ -1751,8 +1769,8 @@
         ],
         "firstPublishedAt": "2026-12-02T08:00:00.000Z",
         "metrics": {
-          "points": 1224,
-          "comments": 817
+          "points": 1248,
+          "comments": 831
         }
       },
       "ai": {

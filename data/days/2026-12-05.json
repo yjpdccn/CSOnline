@@ -20,8 +20,8 @@
       ],
       "score": 34.2,
       "metrics": {
-        "points": 482,
-        "comments": 161
+        "points": 487,
+        "comments": 166
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
       "ai": {
@@ -69,7 +69,7 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 61.9,
+      "score": 62.1,
       "related": [
         {
           "id": "dw5bth0974",
@@ -106,8 +106,8 @@
         ],
         "firstPublishedAt": "2026-12-05T01:56:13.000Z",
         "metrics": {
-          "points": 259,
-          "comments": 160
+          "points": 266,
+          "comments": 161
         }
       },
       "ai": {
@@ -366,9 +366,9 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "industry",
-      "score": 24.6,
+      "score": 24.7,
       "metrics": {
-        "points": 152,
+        "points": 154,
         "comments": 71
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
@@ -393,9 +393,9 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 21.5,
+      "score": 21.6,
       "metrics": {
-        "points": 124,
+        "points": 126,
         "comments": 14
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
@@ -442,10 +442,10 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "model",
-      "score": 31.3,
+      "score": 31.4,
       "metrics": {
-        "points": 162,
-        "comments": 82
+        "points": 164,
+        "comments": 84
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
       "aiAttempts": 1,
@@ -523,10 +523,10 @@
       "firstSeenAt": "2026-12-06T03:56:25.911Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 21.8,
+      "score": 22,
       "metrics": {
-        "points": 108,
-        "comments": 44
+        "points": 110,
+        "comments": 46
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
       "ai": {
@@ -1098,12 +1098,49 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-05",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "AI冲击印度软件学院，免学费包分配制度面临失业危机。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:17:36.854Z"
+      },
+      "related": [
+        {
+          "id": "snb6azyufx",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/LmMG95V1p5ucrUUhJ5xi?utm_source=rss&utm_medium=article",
+          "title": "印度码农神话破灭？AI逼停20年“免学费包分配”软件学院：他们找不到工作了",
+          "publishedAt": "2026-12-07T07:21:31.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-05T06:30:22.000Z"
+      }
+    },
+    {
+      "id": "1oroqut5mws",
+      "key": "gh:minimax-ai/mflashkv",
+      "title": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-05T06:13:39.000Z",
+      "firstSeenAt": "2026-12-08T00:29:16.145Z",
+      "day": "2026-12-05",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 22.8,
+      "metrics": {
+        "stars": 1481
       }
     },
     {
@@ -1273,10 +1310,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 14.7,
+      "score": 27.8,
       "metrics": {
-        "stars": 7943,
-        "starsToday": 73
+        "stars": 8517,
+        "starsToday": 684
       },
       "ai": {
         "title": "Decepticon：自主红队黑客代理",
@@ -1640,10 +1677,10 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 29.9,
+      "score": 30.1,
       "metrics": {
-        "points": 259,
-        "comments": 160
+        "points": 266,
+        "comments": 161
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
       "ai": {
@@ -1814,7 +1851,8 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:57:16.018Z"
-      }
+      },
+      "dupOf": "10or3ggb65v"
     },
     {
       "id": "12vux6ggidl",
@@ -1879,9 +1917,9 @@
       "day": "2026-12-05",
       "category": "model",
       "categoryLocked": true,
-      "score": 25,
+      "score": 26.4,
       "metrics": {
-        "likes": 247
+        "likes": 323
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -1947,7 +1985,7 @@
       "firstSeenAt": "2026-12-05T04:21:17.383Z",
       "day": "2026-12-05",
       "category": "paper",
-      "score": 45.7,
+      "score": 47.3,
       "metrics": {
         "points": 244,
         "comments": 52
@@ -1980,7 +2018,7 @@
         "metrics": {
           "points": 244,
           "comments": 52,
-          "stars": 961
+          "stars": 1270
         }
       }
     },
@@ -2230,9 +2268,9 @@
       "day": "2026-12-05",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.4,
+      "score": 21.9,
       "metrics": {
-        "stars": 961
+        "stars": 1270
       },
       "dupOf": "2dcmlwgdnwb"
     },
@@ -2337,6 +2375,30 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:57:16.018Z"
       }
+    },
+    {
+      "id": "1jrgm5gqx4w",
+      "key": "hf:coherelabs/cohere-transcribe-2.0",
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 语音识别 · 196 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "firstSeenAt": "2026-12-08T00:29:16.145Z",
+      "day": "2026-12-05",
+      "category": "multimodal",
+      "categoryLocked": true,
+      "keywords": [
+        "语音"
+      ],
+      "score": 17.8,
+      "metrics": {
+        "likes": 196
+      },
+      "skipLlm": true
     },
     {
       "id": "cccob54jzk",

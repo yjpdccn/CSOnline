@@ -39,11 +39,11 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 59.9,
+      "score": 60.2,
       "metrics": {
         "points": 567,
         "comments": 204,
-        "stars": 1124
+        "stars": 1181
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
       "alsoOn": [
@@ -754,9 +754,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19.1,
+      "score": 19.5,
       "metrics": {
-        "stars": 760
+        "stars": 819
       },
       "aiAttempts": 1,
       "ai": {
@@ -1797,7 +1797,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 5922
+        "likes": 6464
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -1978,6 +1978,26 @@
       "day": "2026-12-03",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "21i5fzeex0r",
+      "key": "gh:nvdriver/nvdriver-windows",
+      "title": "nvdriver/nvdriver-windows",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "excerpt": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-03T00:52:13.000Z",
+      "firstSeenAt": "2026-12-08T00:29:16.145Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 18.9,
+      "metrics": {
+        "stars": 726
+      }
     },
     {
       "id": "1397j6fvx2d",
@@ -2335,9 +2355,9 @@
       "day": "2026-12-03",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 23.8,
+      "score": 24.1,
       "metrics": {
-        "stars": 1739
+        "stars": 1814
       },
       "ai": {
         "title": "luka0x12/Lyra：使用 RTX 3060 Ti 训练的 326M 参…",
@@ -2661,7 +2681,52 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-03T13:20:46.302Z"
+      },
+      "related": [
+        {
+          "id": "19xmp1cdb4b",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "title": "wrong-nebula/sculta",
+          "publishedAt": "2026-12-02T18:09:07.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-02T18:09:07.000Z",
+        "metrics": {
+          "stars": 12704
+        }
       }
+    },
+    {
+      "id": "19xmp1cdb4b",
+      "key": "gh:wrong-nebula/sculta",
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "excerpt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-02T18:09:07.000Z",
+      "firstSeenAt": "2026-12-08T00:29:16.145Z",
+      "day": "2026-12-03",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "MCP"
+      ],
+      "score": 28,
+      "metrics": {
+        "stars": 12704
+      },
+      "dupOf": "11x7xx54ax2"
     },
     {
       "id": "1kpi833k6sl",
