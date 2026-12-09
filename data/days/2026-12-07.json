@@ -40,8 +40,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 477,
-        "comments": 429
+        "points": 487,
+        "comments": 438
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
       "ai": {
@@ -415,9 +415,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 19.6,
+      "score": 20.8,
       "metrics": {
-        "stars": 843
+        "stars": 1037
       },
       "dupOf": "266yseimiof"
     },
@@ -690,8 +690,8 @@
       "category": "opensource",
       "score": 34.6,
       "metrics": {
-        "points": 592,
-        "comments": 196
+        "points": 601,
+        "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50793627",
       "ai": {
@@ -828,7 +828,7 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "paper",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "1g8ytyx96lp",
@@ -837,13 +837,22 @@
           "url": "https://36kr.com/p/4103331444328201",
           "title": "8位华人拿下NeurIPS最佳论文，上交大、浙大校友在列，14B性能反超671B DeepSeek",
           "publishedAt": "2026-12-08T09:04:25.281Z"
+        },
+        {
+          "id": "4kyukx02q5",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516163.html",
+          "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+          "publishedAt": "2026-12-09T09:56:30.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "jiqizhixin",
-          "36kr-ai"
+          "36kr-ai",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-07T09:44:00.000Z"
       }
@@ -878,7 +887,8 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "gut4bz0wdh"
     },
     {
       "id": "mc9f57oyx3",
@@ -897,7 +907,25 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "25pl85r68ku",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/21oodbFCfk9S5Hm8GRxK?utm_source=rss&utm_medium=article",
+          "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+          "publishedAt": "2026-12-09T07:37:16.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-07T09:37:27.997Z"
+      }
     },
     {
       "id": "21ogr0gtu80",
@@ -1137,7 +1165,7 @@
       "category": "model",
       "score": 27.8,
       "metrics": {
-        "points": 111,
+        "points": 112,
         "comments": 39
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
@@ -1398,9 +1426,9 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "paper",
-      "score": 29,
+      "score": 29.2,
       "metrics": {
-        "points": 259,
+        "points": 263,
         "comments": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
@@ -1448,9 +1476,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.8,
+      "score": 23.4,
       "metrics": {
-        "stars": 1245
+        "stars": 1622
       },
       "aiAttempts": 1,
       "ai": {
@@ -1666,8 +1694,8 @@
         ],
         "firstPublishedAt": "2026-12-06T13:36:11.000Z",
         "metrics": {
-          "points": 1131,
-          "comments": 363
+          "points": 1141,
+          "comments": 364
         }
       },
       "ai": {
@@ -3042,8 +3070,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 478,
-        "comments": 499
+        "points": 479,
+        "comments": 500
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
       "aiAttempts": 1,
@@ -3068,9 +3096,9 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 21.5,
+      "score": 21.6,
       "metrics": {
-        "points": 117,
+        "points": 119,
         "comments": 21
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
