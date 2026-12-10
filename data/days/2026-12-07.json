@@ -58,7 +58,7 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 499,
+        "points": 500,
         "comments": 446
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
@@ -433,9 +433,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.2,
+      "score": 21.5,
       "metrics": {
-        "stars": 1116
+        "stars": 1185
       },
       "dupOf": "266yseimiof"
     },
@@ -1276,7 +1276,25 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "model",
-      "score": 24
+      "score": 32,
+      "related": [
+        {
+          "id": "5j4rlxe1qh",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article",
+          "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+          "publishedAt": "2026-12-10T04:00:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-07T08:03:39.000Z"
+      }
     },
     {
       "id": "10or3ggb65v",
@@ -1494,9 +1512,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.1,
+      "score": 24.6,
       "metrics": {
-        "stars": 1832
+        "stars": 1983
       },
       "aiAttempts": 1,
       "ai": {
@@ -2533,7 +2551,7 @@
       ],
       "score": 22.6,
       "metrics": {
-        "stars": 1416
+        "stars": 1422
       },
       "aiAttempts": 1,
       "ai": {
@@ -2690,7 +2708,7 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 60.9,
+      "score": 61.5,
       "ai": {
         "summary": "美叫停头部 AI 密码学研究，因现有加密体系可能被算力攻破。",
         "category": "industry",
@@ -2767,8 +2785,8 @@
         ],
         "firstPublishedAt": "2026-12-07T00:26:12.216Z",
         "metrics": {
-          "points": 212,
-          "comments": 194
+          "points": 228,
+          "comments": 199
         }
       }
     },

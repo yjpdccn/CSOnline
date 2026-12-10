@@ -82,10 +82,10 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 25.6,
+      "score": 25.7,
       "metrics": {
-        "points": 158,
-        "comments": 107
+        "points": 159,
+        "comments": 108
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
       "aiAttempts": 2,
@@ -150,8 +150,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 1079,
-        "comments": 666
+        "points": 1092,
+        "comments": 673
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
       "ai": {
@@ -181,8 +181,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 1108,
-        "comments": 616
+        "points": 1128,
+        "comments": 631
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50808749",
       "ai": {
@@ -243,7 +243,7 @@
         ],
         "firstPublishedAt": "2026-12-08T14:20:38.000Z",
         "metrics": {
-          "stars": 801
+          "stars": 803
         }
       },
       "ai": {
@@ -569,8 +569,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 496,
-        "comments": 418
+        "points": 500,
+        "comments": 420
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
       "ai": {
@@ -851,7 +851,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 3690
+        "stars": 4066
       }
     },
     {
@@ -1198,10 +1198,18 @@
           "url": "https://www.qbitai.com/2026/12/515914.html",
           "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
           "publishedAt": "2026-12-08T02:50:12.000Z"
+        },
+        {
+          "id": "ri9g8axmi2",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4105860616537856",
+          "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+          "publishedAt": "2026-12-10T05:07:05.174Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-ai",
           "qbitai"
@@ -1463,9 +1471,9 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "model",
-      "score": 30.2,
+      "score": 30.3,
       "metrics": {
-        "points": 174,
+        "points": 177,
         "comments": 27
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
@@ -2217,12 +2225,30 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "具身智能 Scaling Law 被改写，500小时训练跑赢5000小时。",
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T23:46:26.019Z"
+      },
+      "related": [
+        {
+          "id": "21nggey4f0g",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+          "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+          "publishedAt": "2026-12-10T07:37:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-12-08T02:36:00.000Z"
       }
     },
     {
@@ -2347,9 +2373,9 @@
       "day": "2026-12-08",
       "category": "model",
       "categoryLocked": true,
-      "score": 28.4,
+      "score": 29.4,
       "metrics": {
-        "likes": 461
+        "likes": 540
       },
       "skipLlm": true
     },
@@ -2408,7 +2434,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 14856,
+        "stars": 15659,
         "starsToday": 1598
       },
       "ai": {
@@ -2744,7 +2770,7 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 66.1,
+      "score": 66.4,
       "metrics": {
         "upvotes": 159,
         "comments": 2
@@ -2779,7 +2805,7 @@
           "upvotes": 159,
           "comments": 2,
           "likes": 290,
-          "stars": 1116
+          "stars": 1185
         }
       },
       "ai": {
@@ -3070,7 +3096,7 @@
       "score": 33.5,
       "metrics": {
         "points": 444,
-        "comments": 128
+        "comments": 129
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50799662",
       "dupOf": "19znbhjw8v0"
@@ -3163,7 +3189,7 @@
         "firstPublishedAt": "2026-12-07T18:34:50.000Z",
         "metrics": {
           "points": 444,
-          "comments": 128
+          "comments": 129
         }
       },
       "ai": {
@@ -3294,8 +3320,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 691,
-        "comments": 380
+        "points": 692,
+        "comments": 381
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50797510",
       "aiAttempts": 1,

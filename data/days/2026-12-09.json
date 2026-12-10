@@ -84,10 +84,10 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-09",
       "category": "model",
-      "score": 40.1,
+      "score": 40.4,
       "metrics": {
-        "points": 479,
-        "comments": 160
+        "points": 556,
+        "comments": 180
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50823377"
     },
@@ -123,10 +123,10 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 24.6,
+      "score": 24.7,
       "metrics": {
-        "points": 116,
-        "comments": 169
+        "points": 117,
+        "comments": 171
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
       "dupOf": "2asc6i3xys7"
@@ -200,8 +200,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 728,
-        "comments": 690
+        "points": 805,
+        "comments": 746
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50822944"
     },
@@ -271,6 +271,29 @@
       "day": "2026-12-09",
       "category": "multimodal",
       "score": 22
+    },
+    {
+      "id": "48ysz7bevk",
+      "key": "gh:misakago/langcore-live2d-studio",
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "excerpt": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-09T12:17:22.000Z",
+      "firstSeenAt": "2026-12-10T11:17:19.926Z",
+      "day": "2026-12-09",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 20.9,
+      "metrics": {
+        "stars": 1055
+      }
     },
     {
       "id": "1di5prb2zom",
@@ -465,7 +488,7 @@
       ],
       "score": 16.7,
       "metrics": {
-        "stars": 35408,
+        "stars": 35633,
         "starsToday": 117
       }
     },
@@ -491,7 +514,7 @@
       ],
       "score": 25.6,
       "metrics": {
-        "stars": 6361,
+        "stars": 6801,
         "starsToday": 504
       }
     },
@@ -515,7 +538,7 @@
       ],
       "score": 21.6,
       "metrics": {
-        "stars": 20642,
+        "stars": 21078,
         "starsToday": 282
       }
     },
@@ -557,7 +580,7 @@
       "categoryLocked": true,
       "score": 20.4,
       "metrics": {
-        "stars": 9738,
+        "stars": 10462,
         "starsToday": 232
       }
     },
@@ -895,6 +918,26 @@
       "score": 18
     },
     {
+      "id": "3npsb91kpr",
+      "key": "gh:facebookresearch/universal-brain",
+      "title": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "excerpt": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-09T09:17:43.000Z",
+      "firstSeenAt": "2026-12-10T11:17:19.926Z",
+      "day": "2026-12-09",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.5,
+      "metrics": {
+        "stars": 826
+      }
+    },
+    {
       "id": "2b56crch90g",
       "key": "url:qbitai.com/2026/12/516148.html",
       "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
@@ -953,10 +996,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 55.1,
+      "score": 58.5,
       "metrics": {
-        "points": 161,
-        "comments": 197
+        "points": 242,
+        "comments": 260
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
       "alsoOn": [
@@ -1740,7 +1783,7 @@
       "keywords": [
         "语音"
       ],
-      "score": 30,
+      "score": 38,
       "related": [
         {
           "id": "1qktlnzxgmr",
@@ -1749,13 +1792,22 @@
           "url": "https://www.qbitai.com/2026/12/516116.html",
           "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
           "publishedAt": "2026-12-09T08:26:20.000Z"
+        },
+        {
+          "id": "y5qr0khf9j",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+          "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+          "publishedAt": "2026-12-10T06:57:25.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "leiphone",
-          "qbitai"
+          "qbitai",
+          "infoq-cn"
         ],
         "firstPublishedAt": "2026-12-09T02:49:00.000Z"
       }
@@ -2099,10 +2151,10 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 23.8,
+      "score": 23.9,
       "metrics": {
-        "points": 113,
-        "comments": 125
+        "points": 114,
+        "comments": 127
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50816789"
     },
@@ -2165,10 +2217,10 @@
       "day": "2026-12-09",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.6,
+      "score": 24.1,
       "metrics": {
-        "upvotes": 72,
-        "comments": 8
+        "upvotes": 76,
+        "comments": 9
       }
     },
     {
@@ -2225,9 +2277,9 @@
       "day": "2026-12-09",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24,
+      "score": 24.5,
       "metrics": {
-        "upvotes": 79,
+        "upvotes": 86,
         "comments": 2
       }
     },
@@ -2270,9 +2322,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.2,
+      "score": 23.5,
       "metrics": {
-        "upvotes": 70,
+        "upvotes": 73,
         "comments": 3
       }
     },
@@ -2624,7 +2676,7 @@
       "categoryLocked": true,
       "score": 19.4,
       "metrics": {
-        "stars": 801
+        "stars": 803
       },
       "dupOf": "1hh3pn1m4i6"
     },
@@ -2712,10 +2764,10 @@
       "firstSeenAt": "2026-12-08T23:44:38.133Z",
       "day": "2026-12-09",
       "category": "paper",
-      "score": 34.6,
+      "score": 34.7,
       "metrics": {
-        "points": 493,
-        "comments": 198
+        "points": 499,
+        "comments": 207
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
       "aiAttempts": 1,
@@ -2836,8 +2888,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 491,
-        "comments": 1256
+        "points": 505,
+        "comments": 1299
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50812260"
     },
@@ -2877,10 +2929,10 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 35.9,
+      "score": 36,
       "metrics": {
-        "points": 587,
-        "comments": 343
+        "points": 588,
+        "comments": 347
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
       "dupOf": "19hqzvumm9r"
@@ -2999,10 +3051,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 28.3,
+      "score": 28.4,
       "metrics": {
-        "points": 221,
-        "comments": 127
+        "points": 224,
+        "comments": 128
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50811663",
       "ai": {
@@ -3051,8 +3103,8 @@
       "category": "industry",
       "score": 34.6,
       "metrics": {
-        "points": 610,
-        "comments": 196
+        "points": 621,
+        "comments": 198
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
       "ai": {
