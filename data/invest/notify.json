@@ -1,5 +1,15 @@
 {
   "sent": {
+    "alert:policy:2g3rtb1m585": {
+      "hash": "policy:2g3rtb1m585",
+      "label": "美联储主席沃什新闻发布会：美联储投票加息，是为了支持双重职责（实现充分就业+维持价格稳定）",
+      "kind": "event"
+    },
+    "alert:policy:12eqrfssprp": {
+      "hash": "policy:12eqrfssprp",
+      "label": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
+      "kind": "event"
+    },
     "alert:rate:cb:fed:2026-12-09": {
       "hash": "rate:cb:fed:2026-12-09",
       "label": "美联储今年最后一次利率决议将至：加息路径再起分歧",
@@ -48,5 +58,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-09T07:41:01.783Z"
+  "lastSentAt": "2026-12-10T01:27:58.136Z"
 }

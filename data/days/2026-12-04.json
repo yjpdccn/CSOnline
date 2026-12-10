@@ -928,9 +928,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.1,
+      "score": 22.3,
       "metrics": {
-        "stars": 1297
+        "stars": 1354
       },
       "aiAttempts": 1,
       "ai": {
@@ -1520,9 +1520,9 @@
       "day": "2026-12-04",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.2,
+      "score": 20.4,
       "metrics": {
-        "stars": 933
+        "stars": 971
       },
       "aiAttempts": 1,
       "ai": {
@@ -1836,9 +1836,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 26.2,
+      "score": 31.5,
       "metrics": {
-        "likes": 309
+        "likes": 758
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -1865,6 +1865,26 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-06T03:58:59.803Z"
+      }
+    },
+    {
+      "id": "27vjdjo1zvh",
+      "key": "gh:aporiafox/ai-xue",
+      "title": "aporiafox/AI-Xue",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "excerpt": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-04T04:57:01.000Z",
+      "firstSeenAt": "2026-12-10T01:27:58.136Z",
+      "day": "2026-12-04",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.2,
+      "metrics": {
+        "stars": 774
       }
     },
     {
@@ -2184,7 +2204,7 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "agent",
-      "score": 26,
+      "score": 34,
       "ai": {
         "summary": "港大罗平团队机器人改代码成功率提升近40%，超越 GPT-6 Astra。",
         "category": "agent",
@@ -2207,13 +2227,22 @@
           "url": "https://36kr.com/p/4102994967123586",
           "title": "我们总结了GPT-6 Astra 发布后的融资，发现本体大有可为",
           "publishedAt": "2026-12-08T04:07:47.494Z"
+        },
+        {
+          "id": "1jlaouknkou",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+          "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+          "publishedAt": "2026-12-10T00:00:00.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "36kr-ai",
-          "jiqizhixin"
+          "jiqizhixin",
+          "infoq-cn"
         ],
         "firstPublishedAt": "2026-12-04T02:48:40.019Z"
       }
@@ -2982,7 +3011,7 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "model",
-      "score": 88.5,
+      "score": 88.6,
       "related": [
         {
           "id": "29qtu87y0rg",
@@ -3061,7 +3090,7 @@
         "metrics": {
           "points": 567,
           "comments": 204,
-          "stars": 1250
+          "stars": 1259
         }
       },
       "ai": {
@@ -3229,7 +3258,7 @@
         ],
         "firstPublishedAt": "2026-12-03T02:45:46.000Z",
         "metrics": {
-          "likes": 7236
+          "likes": 7541
         }
       },
       "ai": {
@@ -3886,9 +3915,9 @@
       "keywords": [
         "MCP"
       ],
-      "score": 21,
+      "score": 21.4,
       "metrics": {
-        "stars": 1077
+        "stars": 1152
       }
     },
     {

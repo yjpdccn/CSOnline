@@ -15,13 +15,31 @@
       "firstSeenAt": "2026-12-08T00:29:16.145Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "aiAttempts": 1,
       "ai": {
         "summary": "OpenAI 试图驳回校园枪击案诉讼。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T23:45:27.958Z"
+      },
+      "related": [
+        {
+          "id": "zmp7h21klh",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "publishedAt": "2026-12-09T23:19:04.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-07T15:47:33.000Z"
       }
     },
     {
@@ -40,8 +58,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 487,
-        "comments": 438
+        "points": 499,
+        "comments": 446
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
       "ai": {
@@ -415,9 +433,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 20.8,
+      "score": 21.2,
       "metrics": {
-        "stars": 1037
+        "stars": 1116
       },
       "dupOf": "266yseimiof"
     },
@@ -690,7 +708,7 @@
       "category": "opensource",
       "score": 34.6,
       "metrics": {
-        "points": 601,
+        "points": 605,
         "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50793627",
@@ -1428,7 +1446,7 @@
       "category": "paper",
       "score": 29.2,
       "metrics": {
-        "points": 263,
+        "points": 264,
         "comments": 106
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
@@ -1476,9 +1494,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.4,
+      "score": 24.1,
       "metrics": {
-        "stars": 1622
+        "stars": 1832
       },
       "aiAttempts": 1,
       "ai": {
@@ -2513,9 +2531,9 @@
       "keywords": [
         "MCP"
       ],
-      "score": 19.2,
+      "score": 22.6,
       "metrics": {
-        "stars": 778
+        "stars": 1416
       },
       "aiAttempts": 1,
       "ai": {
@@ -2672,7 +2690,7 @@
       "firstSeenAt": "2026-12-07T04:16:19.176Z",
       "day": "2026-12-07",
       "category": "industry",
-      "score": 42,
+      "score": 60.9,
       "ai": {
         "summary": "美叫停头部 AI 密码学研究，因现有加密体系可能被算力攻破。",
         "category": "industry",
@@ -2727,18 +2745,31 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
           "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
           "publishedAt": "2026-12-08T21:31:00.000Z"
+        },
+        {
+          "id": "1i394dsd2zy",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50825328",
+          "title": "Anthropic tries to block Claude from being used to crack security systems",
+          "publishedAt": "2026-12-09T17:06:21.000Z"
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 8,
         "sources": [
           "36kr-ai",
           "jiqizhixin",
           "the-decoder",
           "techcrunch-ai",
-          "verge-ai"
+          "verge-ai",
+          "hackernews"
         ],
-        "firstPublishedAt": "2026-12-07T00:26:12.216Z"
+        "firstPublishedAt": "2026-12-07T00:26:12.216Z",
+        "metrics": {
+          "points": 212,
+          "comments": 194
+        }
       }
     },
     {
