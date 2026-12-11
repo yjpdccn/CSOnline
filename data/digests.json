@@ -1672,42 +1672,39 @@
   },
   "2026-12-11": {
     "day": "2026-12-11",
-    "generatedAt": "2026-12-11T04:24:37.491Z",
-    "itemCount": 122,
-    "mode": "ai",
-    "model": "glm-4.7-flash",
-    "overview": "Gemini Transcribe 1发布，Claude Duet全量上线，DeepSeek计划IPO估值2500亿美元。",
+    "generatedAt": "2026-12-11T12:03:39.003Z",
+    "itemCount": 118,
+    "mode": "fallback",
+    "overview": "过去 24 小时共收录 118 条 AI 资讯：产品与行业 72 条、Agent 与工具 11 条、开源项目 11 条、多模态与视频 10 条、模型发布 8 条、论文 6 条。以下为按重要性排序的前 5 条。",
     "points": [
       {
-        "text": "Google发布Gemini Transcribe 1，提供高准确度实时音频转录。",
+        "text": "【多模态】Gemini Transcribe 1",
         "refs": [
-          "16rwh98cxfb",
-          "2bat31rq08e"
+          "16rwh98cxfb"
         ]
       },
       {
-        "text": "Anthropic Claude Duet结束预览，面向全球150多个国家和地区开放。",
+        "text": "【模型】aiXcoder开源aiXdecision-4B决策模型，超越Jev1.14、GPT-6 Luna Decisions，软件工程迎来决策SOTA模型",
         "refs": [
-          "24ho8t83g1k",
+          "sbawpox48e"
+        ]
+      },
+      {
+        "text": "【论文】更新 AI 对齐与研发风险评估报告",
+        "refs": [
+          "9qvhjqs8g4"
+        ]
+      },
+      {
+        "text": "【Agent】Anthropic智能体Claude Duet结束预览，面向150多个国家和地区开放",
+        "refs": [
+          "24ho8t83g1k"
+        ]
+      },
+      {
+        "text": "【Agent】刚刚，Claude Duet全量上线，Opus 5.5原生，自带云电脑还能指挥Claude Code",
+        "refs": [
           "2avr7nk5ydi"
-        ]
-      },
-      {
-        "text": "DeepSeek计划在2月初前提交IPO文件，目标估值约2500亿美元。",
-        "refs": [
-          "17b07gx2khx"
-        ]
-      },
-      {
-        "text": "黄仁勋计划阻止Nvidia芯片外流，在国会作证提出相关计划。",
-        "refs": [
-          "1b62jgx0sck"
-        ]
-      },
-      {
-        "text": "OpenAI承诺向旧金山住房加速基金提供最高1亿美元贷款。",
-        "refs": [
-          "kof5sxo0zq"
         ]
       }
     ]

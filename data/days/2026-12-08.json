@@ -851,7 +851,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4231
+        "stars": 4284
       }
     },
     {
@@ -2381,9 +2381,9 @@
       "day": "2026-12-08",
       "category": "model",
       "categoryLocked": true,
-      "score": 30.5,
+      "score": 30.8,
       "metrics": {
-        "likes": 650
+        "likes": 678
       },
       "skipLlm": true
     },
@@ -2778,43 +2778,10 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 66.8,
+      "score": 29.1,
       "metrics": {
         "upvotes": 159,
         "comments": 2
-      },
-      "related": [
-        {
-          "id": "hwnk05u5of",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/GensPI/Vidu-S3",
-          "title": "GensPI/Vidu-S3",
-          "publishedAt": "2026-12-02T06:08:10.000Z"
-        },
-        {
-          "id": "113wngfw68d",
-          "sourceId": "github-new",
-          "sourceName": "GitHub 新星项目",
-          "url": "https://github.com/shengshu-ai/Vidu-S3",
-          "title": "shengshu-ai/Vidu-S3",
-          "publishedAt": "2026-12-07T12:41:56.000Z"
-        }
-      ],
-      "story": {
-        "reports": 3,
-        "sources": [
-          "hf-papers",
-          "hf-models",
-          "github-new"
-        ],
-        "firstPublishedAt": "2026-12-02T06:08:10.000Z",
-        "metrics": {
-          "upvotes": 159,
-          "comments": 2,
-          "likes": 290,
-          "stars": 1272
-        }
       },
       "ai": {
         "title": "Vidu S3 支持实时交互与代码驱动游戏",
@@ -2822,7 +2789,8 @@
         "category": "multimodal",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T22:25:11.820Z"
-      }
+      },
+      "dupOf": "pppvchhwp3"
     },
     {
       "id": "24yhohh5aii",
@@ -3300,6 +3268,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-08T23:45:36.657Z"
       }
+    },
+    {
+      "id": "2covk5xz6ex",
+      "key": "hf:ideogram-ai/ideogram-4.6-dev-comfy",
+      "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "excerpt": "Hugging Face 趋势榜第 10 名 · 图像编辑 · 494 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T17:02:52.000Z",
+      "firstSeenAt": "2026-12-11T12:01:26.376Z",
+      "day": "2026-12-08",
+      "category": "multimodal",
+      "categoryLocked": true,
+      "score": 22.9,
+      "metrics": {
+        "likes": 494
+      },
+      "skipLlm": true
     },
     {
       "id": "276ndhjkt3x",
