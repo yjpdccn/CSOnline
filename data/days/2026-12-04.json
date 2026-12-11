@@ -928,9 +928,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.7,
+      "score": 23,
       "metrics": {
-        "stars": 1443
+        "stars": 1510
       },
       "aiAttempts": 1,
       "ai": {
@@ -1339,9 +1339,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 28,
+      "score": 29.5,
       "metrics": {
-        "likes": 427
+        "likes": 548
       },
       "skipLlm": true,
       "dupOf": "25uz87w7132"
@@ -1522,7 +1522,7 @@
       "categoryLocked": true,
       "score": 20.5,
       "metrics": {
-        "stars": 986
+        "stars": 994
       },
       "aiAttempts": 1,
       "ai": {
@@ -1836,9 +1836,9 @@
       "day": "2026-12-04",
       "category": "model",
       "categoryLocked": true,
-      "score": 31.8,
+      "score": 32.2,
       "metrics": {
-        "likes": 789
+        "likes": 849
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -2204,7 +2204,7 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "agent",
-      "score": 34,
+      "score": 42,
       "ai": {
         "summary": "港大罗平团队机器人改代码成功率提升近40%，超越 GPT-6 Astra。",
         "category": "agent",
@@ -2235,14 +2235,23 @@
           "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
           "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
           "publishedAt": "2026-12-10T00:00:00.000Z"
+        },
+        {
+          "id": "kqsokox7zd",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516393.html",
+          "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+          "publishedAt": "2026-12-10T08:54:39.000Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "36kr-ai",
           "jiqizhixin",
-          "infoq-cn"
+          "infoq-cn",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-04T02:48:40.019Z"
       }

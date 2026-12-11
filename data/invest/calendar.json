@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:17:19.926Z",
+  "updatedAt": "2026-12-11T04:21:46.031Z",
   "events": [
-    {
-      "id": "wscn-16001",
-      "at": "2026-12-10T07:00:00.000Z",
-      "country": "中国",
-      "title": "国新办就中国加入世贸组织25周年举行新闻发布会",
-      "importance": 3,
-      "kind": "event",
-      "source": "华尔街见闻"
-    },
-    {
-      "id": "wscn-1599970",
-      "at": "2026-12-10T13:30:00.000Z",
-      "country": "美国",
-      "title": "11月CPI同比 · 12月5日当周首次申请失业救济人数(万人) · 11月核心CPI同比",
-      "importance": 4,
-      "kind": "data",
-      "source": "华尔街见闻",
-      "forecast": "3.7",
-      "unit": "%"
-    },
     {
       "id": "wscn-15957",
       "at": "2026-12-11T04:02:00.000Z",
@@ -33,31 +13,39 @@
     },
     {
       "id": "wscn-15643",
-      "at": "2026-12-14T04:02:00.000Z",
+      "at": "2026-12-14T13:00:00.000Z",
       "country": "美国",
-      "title": "关于特朗普罢免美联储理事库克的听证会将举行",
+      "title": "白宫就罢免美联储理事库克举行听证会",
       "importance": 3,
       "kind": "event",
-      "source": "华尔街见闻",
-      "dateOnly": true
+      "source": "华尔街见闻"
+    },
+    {
+      "id": "wscn-16011",
+      "at": "2026-12-15T02:00:00.000Z",
+      "country": "中国",
+      "title": "国新办就11月国民经济运行情况举行发布会",
+      "importance": 3,
+      "kind": "event",
+      "source": "华尔街见闻"
     },
     {
       "id": "wscn-1600013",
       "at": "2026-12-15T02:00:00.000Z",
       "country": "中国",
-      "title": "1至11月全国房地产开发投资 · 11月规模以上工业增加值同比 · 1至11月社会消费品零售总额同比 等 4 项",
-      "importance": 3,
+      "title": "1至11月全国房地产开发投资 · 11月规模以上工业增加值同比 · 11月社会消费品零售总额同比",
+      "importance": 4,
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "-21.6",
       "unit": "%"
     },
     {
-      "id": "wscn-15976",
+      "id": "wscn-16052",
       "at": "2026-12-15T04:02:00.000Z",
-      "country": "中国",
-      "title": "中央经济工作会议（预计12月中旬召开）",
-      "importance": 4,
+      "country": "欧元区",
+      "title": "欧洲议会全会表决德科斯出任欧央行行长提名",
+      "importance": 3,
       "kind": "event",
       "source": "华尔街见闻",
       "dateOnly": true
@@ -79,21 +67,22 @@
       "at": "2026-12-17T12:00:00.000Z",
       "country": "英国",
       "title": "央行政策利率",
-      "importance": 3,
+      "importance": 4,
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "4",
       "unit": "%"
     },
     {
-      "id": "wscn-1600109",
+      "id": "wscn-1600108",
       "at": "2026-12-17T13:15:00.000Z",
       "country": "欧元区",
-      "title": "欧洲央行主要再融资利率 · 欧洲央行存款便利利率",
-      "importance": 3,
+      "title": "欧洲央行存款便利利率 · 欧洲央行主要再融资利率",
+      "importance": 4,
       "kind": "data",
       "source": "华尔街见闻",
-      "previous": "2.65",
+      "previous": "2.5",
+      "forecast": "2.75",
       "unit": "%"
     },
     {
@@ -104,7 +93,27 @@
       "importance": 3,
       "kind": "data",
       "source": "华尔街见闻",
+      "previous": "19.3",
       "unit": "万人"
+    },
+    {
+      "id": "wscn-16016",
+      "at": "2026-12-18T04:02:00.000Z",
+      "country": "日本",
+      "title": "日本央行公布利率决议",
+      "importance": 4,
+      "kind": "event",
+      "source": "华尔街见闻",
+      "dateOnly": true
+    },
+    {
+      "id": "wscn-16046",
+      "at": "2026-12-18T06:30:00.000Z",
+      "country": "日本",
+      "title": "日本央行行长植田和男召开货币政策新闻发布会",
+      "importance": 4,
+      "kind": "event",
+      "source": "华尔街见闻"
     },
     {
       "id": "wscn-1600163",

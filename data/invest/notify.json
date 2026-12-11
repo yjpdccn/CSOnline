@@ -1,5 +1,15 @@
 {
   "sent": {
+    "alert:move:ndx:2026-12-10": {
+      "hash": "move:ndx:2026-12-10",
+      "label": "纳斯达克100 12月10日下跌 3.2%",
+      "kind": "event"
+    },
+    "alert:valuation:spx:low:2026-12-10": {
+      "hash": "valuation:spx:low:2026-12-10",
+      "label": "标普500估值进入低估区（低于 20%）",
+      "kind": "event"
+    },
     "alert:policy:2g3rtb1m585": {
       "hash": "policy:2g3rtb1m585",
       "label": "美联储主席沃什新闻发布会：美联储投票加息，是为了支持双重职责（实现充分就业+维持价格稳定）",
@@ -58,5 +68,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-10T01:27:58.136Z"
+  "lastSentAt": "2026-12-11T04:21:46.031Z"
 }

@@ -1,13 +1,27 @@
 {
-  "updatedAt": "2026-12-10T11:17:19.926Z",
+  "updatedAt": "2026-12-11T04:21:46.031Z",
   "bands": {
     "ndx": "low",
-    "spx": "mid",
+    "spx": "low",
     "csi300": "mid",
     "cicc300": "mid",
     "divlowvol": "high"
   },
   "events": [
+    {
+      "id": "move:ndx:2026-12-10",
+      "kind": "move",
+      "at": "2026-12-10T15:59:00.000Z",
+      "title": "纳斯达克100 12月10日下跌 3.2%",
+      "detail": "单日变动超过 3%，收于 25,980.12。"
+    },
+    {
+      "id": "valuation:spx:low:2026-12-10",
+      "kind": "valuation",
+      "at": "2026-12-10T15:59:00.000Z",
+      "title": "标普500估值进入低估区（低于 20%）",
+      "detail": "市盈率 21.7，2016 年以来的分位 18%（蛋卷基金，12月10日）。"
+    },
     {
       "id": "policy:2g3rtb1m585",
       "kind": "policy",

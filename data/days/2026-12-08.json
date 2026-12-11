@@ -82,10 +82,10 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "industry",
-      "score": 25.7,
+      "score": 25.8,
       "metrics": {
         "points": 159,
-        "comments": 108
+        "comments": 111
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
       "aiAttempts": 2,
@@ -851,7 +851,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4066
+        "stars": 4231
       }
     },
     {
@@ -1206,10 +1206,18 @@
           "url": "https://36kr.com/p/4105860616537856",
           "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
           "publishedAt": "2026-12-10T05:07:05.174Z"
+        },
+        {
+          "id": "b069ivpwbf",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516326.html",
+          "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+          "publishedAt": "2026-12-10T07:10:13.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "36kr-ai",
           "qbitai"
@@ -2373,9 +2381,9 @@
       "day": "2026-12-08",
       "category": "model",
       "categoryLocked": true,
-      "score": 29.4,
+      "score": 30.5,
       "metrics": {
-        "likes": 540
+        "likes": 650
       },
       "skipLlm": true
     },
@@ -2434,8 +2442,8 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 15659,
-        "starsToday": 1598
+        "stars": 16706,
+        "starsToday": 1741
       },
       "ai": {
         "title": "magnitude：跨设备推理引擎",
@@ -2770,7 +2778,7 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 66.4,
+      "score": 66.8,
       "metrics": {
         "upvotes": 159,
         "comments": 2
@@ -2805,7 +2813,7 @@
           "upvotes": 159,
           "comments": 2,
           "likes": 290,
-          "stars": 1185
+          "stars": 1272
         }
       },
       "ai": {
@@ -2957,12 +2965,30 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 22,
+      "score": 30,
       "ai": {
         "summary": "阿里巴巴新一代视频生成大模型 HappyWan 正式发布。",
         "category": "multimodal",
         "model": "glm-4.7-flash",
         "at": "2026-12-08T23:45:44.139Z"
+      },
+      "related": [
+        {
+          "id": "17cutaj1zh1",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+          "title": "阿里最新视频生成大模型 HappyWan 已上架百度词元所",
+          "publishedAt": "2026-12-10T09:26:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-12-07T23:08:31.005Z"
       }
     },
     {
