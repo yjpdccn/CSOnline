@@ -16,9 +16,16 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 24.9,
+      "score": 25.6,
       "metrics": {
-        "stars": 2080
+        "stars": 2326
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "GitHub 新星项目，提供免费 AI API 和模型。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
       }
     },
     {
@@ -38,7 +45,14 @@
       "keywords": [
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Sunflower AI 邮件应用获 420 万美元融资",
+        "summary": "Sunflower 利用 AI 清理收件箱，帮助用户个性化回复。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "20lzmlb76cy",
@@ -52,8 +66,15 @@
       "publishedAt": "2026-12-10T15:05:52.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 30
+      "category": "opensource",
+      "score": 30,
+      "ai": {
+        "title": "使用 Google Cloud TPUs 训练 Olmo",
+        "summary": "Hugging Face 博客分享了使用 Google Cloud TPUs 训练 Olmo 的经验。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "kof5sxo0zq",
@@ -69,7 +90,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 投资 1000 万美元",
+        "summary": "OpenAI 承诺向旧金山的住房加速基金提供高达 1000 万美元的贷款。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "26kzs7c10pe",
@@ -85,7 +113,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 公司结构设计者专访",
+        "summary": "哈佛教授分享了 Anthropic 独特公司结构的幕后故事。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "1lw6cyai3sb",
@@ -101,7 +136,15 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Nscale Anthropic 数据中心建设暂停",
+        "summary": "受 Nvidia 紧缩政策影响，Nscale 暂停 Anthropic 数据中心建设。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      },
+      "dupOf": "us8bnixejk"
     },
     {
       "id": "2ax6u18cwvz",
@@ -138,7 +181,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 致敬人权捍卫者",
+        "summary": "OpenAI 分享了人权捍卫者使用 AI 的资源和安全指南。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "1qgc8izouju",
@@ -154,7 +204,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Google 新款 AI 眼镜使用体验",
+        "summary": "作者佩戴 Google 新款 AI 眼镜一周，体验 Gemini 助手。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "1c1y7gi8o05",
@@ -169,8 +226,15 @@
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 30
+      "category": "model",
+      "score": 36,
+      "ai": {
+        "title": "AlphaFold Kinome 绘制细胞内部线路",
+        "summary": "AlphaFold Kinome 使用 3D 蛋白质结构来绘制细胞信号传递的内部线路。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "kyptudqesc",
@@ -344,7 +408,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Conduct 获 1.35 亿美元估值",
+        "summary": "Palantir 前员工创立的 AI 编码工具公司 Conduct 获高估值。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "gtyj3u2hm5",
@@ -359,11 +430,11 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "model",
-      "score": 63.8,
+      "score": 64.1,
       "metrics": {
-        "points": 750,
-        "comments": 107,
-        "stars": 2664
+        "points": 753,
+        "comments": 108,
+        "stars": 2788
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
       "alsoOn": [
@@ -388,8 +459,16 @@
       "publishedAt": "2026-12-10T12:46:43.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 15
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "Theta 模型训练数据来自 5 万个神经网络",
+        "summary": "Theta 模型利用 5 万个神经网络的权重进行训练。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      },
+      "dupOf": "yyf2itnc4n"
     },
     {
       "id": "17ycuebgnpu",
@@ -459,7 +538,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "澳大利亚用户隐私信息更新",
+        "summary": "OpenAI 更新了澳大利亚用户的隐私信息，说明其程序如何管理账户。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "29y5y1nt7du",
@@ -474,11 +560,19 @@
       "publishedAt": "2026-12-10T11:58:48.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "具身智能"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Black Forest Labs 收购机器人公司",
+        "summary": "Black Forest Labs 收购 mimic robotics，进军机器人制造。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      },
+      "dupOf": "25uz87w7132"
     },
     {
       "id": "223omiqmp6s",
@@ -537,6 +631,13 @@
       "metrics": {
         "stars": 1536,
         "starsToday": 213
+      },
+      "ai": {
+        "title": "Salesforce 发布 Agent 技能库",
+        "summary": "Salesforce 推出 Agentforce 专用的 Agent 技能库。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
       }
     },
     {
@@ -559,7 +660,7 @@
       ],
       "score": 27.7,
       "metrics": {
-        "stars": 93030,
+        "stars": 93214,
         "starsToday": 675
       },
       "ai": {
@@ -845,7 +946,7 @@
         ],
         "firstPublishedAt": "2026-12-10T09:43:39.413Z",
         "metrics": {
-          "points": 463,
+          "points": 468,
           "comments": 441
         }
       }
@@ -1140,13 +1241,20 @@
       "publishedAt": "2026-12-10T08:34:00.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 27.3,
+      "category": "agent",
+      "score": 27.4,
       "metrics": {
-        "points": 210,
+        "points": 212,
         "comments": 94
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50835309"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
+      "ai": {
+        "title": "Claude 帮助修复 Google WiFi 设备",
+        "summary": "用户通过 Claude 成功修复了六台 Google WiFi 设备。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "1nsiabv2fna",
@@ -1232,8 +1340,15 @@
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 30
+      "category": "model",
+      "score": 36,
+      "ai": {
+        "title": "AI 重建分子结构",
+        "summary": "OpenAI 和 Ligo Biosciences 构建了 CryoAnalysisBench，用于测试 AI 在冷冻电镜任务上的表现。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "1p2ot2o9orl",
@@ -1593,13 +1708,20 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 35.8,
+      "score": 35.9,
       "metrics": {
-        "points": 445,
-        "comments": 348
+        "points": 446,
+        "comments": 353
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "联邦监管前沿 AI 的法案",
+        "summary": "一项为联邦监管前沿 AI 提供资金的法案已提出。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:22:40.994Z"
+      }
     },
     {
       "id": "knyruj57h2",
@@ -1817,7 +1939,25 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "pusbcadz1j",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+          "title": "Theta 模型训练数据来自 5 万个神经网络",
+          "publishedAt": "2026-12-10T12:46:43.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-10T03:13:00.000Z"
+      }
     },
     {
       "id": "1715ln2jlvs",
@@ -1966,7 +2106,14 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Nothing 计划在 AI 可穿戴设备领域发力",
+        "summary": "Nothing 公司表示将加快 AI 可穿戴设备的开发。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "18cgkugi5gj",
@@ -2064,7 +2211,25 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1lw6cyai3sb",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "title": "Nscale Anthropic 数据中心建设暂停",
+          "publishedAt": "2026-12-10T14:58:02.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-10T00:43:02.000Z"
+      }
     },
     {
       "id": "ogengsbdcf",
@@ -2345,7 +2510,8 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "paper",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "2fqy896pb4r",
@@ -2362,7 +2528,8 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "paper",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "ziznkqdi08",
@@ -2382,7 +2549,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1
     },
     {
       "id": "1dwdzrvhc4t",
@@ -2397,11 +2565,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
-      "category": "multimodal",
+      "category": "opensource",
       "keywords": [
         "语音"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Phonon TTS 现支持 15 种语言",
+        "summary": "Hugging Face 推出支持 15 种语言的 Phonon TTS。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "16q6bkf0gab",
@@ -2417,7 +2592,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Color 加速开发使用开源模型",
+        "summary": "Color 利用开源模型加速其 AI 产品的 beta 开发。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "19z3r4d0ww1",
@@ -2433,7 +2615,14 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "欧盟 AI 办公室有害操纵评估报告标准化",
+        "summary": "Hugging Face 推出有害操纵评估的标准化报告。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "22093207xc8",
@@ -2454,6 +2643,13 @@
       "metrics": {
         "upvotes": 59,
         "comments": 2
+      },
+      "ai": {
+        "title": "WeMM-Embedding-Omni 推出",
+        "summary": "推出跨模态、任务和规模的通用嵌入模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
       }
     },
     {
@@ -2641,6 +2837,33 @@
       }
     },
     {
+      "id": "3aqkgz29iy",
+      "key": "gh:warpdotdev/open-factory-spec",
+      "title": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "excerpt": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-09T22:12:08.000Z",
+      "firstSeenAt": "2026-12-12T12:19:36.484Z",
+      "day": "2026-12-10",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 20,
+      "metrics": {
+        "stars": 892
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "GitHub 新星项目，提供构建软件工厂的规范。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
+    },
+    {
       "id": "lq94ww5r6h",
       "key": "url:claude.com/resources/articles/explore-artifacts",
       "title": "Anthropic announces Explore, a Claude artifacts app store",
@@ -2821,7 +3044,14 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "CIA 向美国 AI 公司分享情报",
+        "summary": "CIA 首次向 OpenAI、Anthropic 等公司分享涉华 AI 研究情报。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-12T12:23:27.649Z"
+      }
     },
     {
       "id": "aw54vrccxu",
@@ -3223,9 +3453,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.1,
+      "score": 20.4,
       "metrics": {
-        "stars": 918
+        "stars": 974
       },
       "dupOf": "1hh3pn1m4i6"
     },
@@ -3285,7 +3515,7 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "multimodal",
-      "score": 93.8,
+      "score": 105.3,
       "related": [
         {
           "id": "gtyj3u2hm5",
@@ -3301,6 +3531,14 @@
           "url": "https://github.com/QwenLM/Qwen-SVG"
         },
         {
+          "id": "le7i2vjiws",
+          "sourceId": "hf-papers",
+          "sourceName": "HF 每日论文",
+          "url": "https://huggingface.co/papers/2612.15631",
+          "title": "Qwen-SVG：统一视觉-语言-音频生成",
+          "publishedAt": "2026-12-11T00:00:00.000Z"
+        },
+        {
           "id": "1lwphksizfv",
           "sourceId": "the-decoder",
           "sourceName": "The Decoder",
@@ -3310,18 +3548,20 @@
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "qwen",
           "hackernews",
           "github-new",
+          "hf-papers",
           "the-decoder"
         ],
         "firstPublishedAt": "2026-12-09T16:00:00.000Z",
         "metrics": {
-          "points": 750,
-          "comments": 107,
-          "stars": 2664
+          "points": 753,
+          "comments": 108,
+          "stars": 2788,
+          "upvotes": 53
         }
       }
     }

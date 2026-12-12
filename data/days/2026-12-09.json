@@ -290,9 +290,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 26.6,
+      "score": 26.8,
       "metrics": {
-        "stars": 2677
+        "stars": 2799
       }
     },
     {
@@ -486,10 +486,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 25.1,
+      "score": 30,
       "metrics": {
-        "stars": 36960,
-        "starsToday": 469
+        "stars": 37392,
+        "starsToday": 1273
       }
     },
     {
@@ -538,7 +538,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 23179,
+        "stars": 23522,
         "starsToday": 1556
       }
     },
@@ -932,9 +932,9 @@
       "day": "2026-12-09",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.5,
+      "score": 22.6,
       "metrics": {
-        "stars": 1388
+        "stars": 1423
       }
     },
     {
@@ -996,9 +996,9 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 59.3,
+      "score": 59.4,
       "metrics": {
-        "points": 263,
+        "points": 264,
         "comments": 283
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
@@ -1451,7 +1451,7 @@
       "firstSeenAt": "2026-12-09T11:15:33.844Z",
       "day": "2026-12-09",
       "category": "industry",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "1o4lizins98",
@@ -1460,13 +1460,22 @@
           "url": "https://36kr.com/p/4104471914857992",
           "title": "不到5小时，Claude找到一颗新候选矮行星",
           "publishedAt": "2026-12-09T08:39:01.643Z"
+        },
+        {
+          "id": "9gikrsx6ls",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+          "title": "Claude 帮助发现矮行星候选体",
+          "publishedAt": "2026-12-10T16:40:59.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "jiqizhixin",
-          "36kr-ai"
+          "36kr-ai",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-09T05:31:00.000Z"
       }
