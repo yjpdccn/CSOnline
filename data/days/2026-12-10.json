@@ -16,9 +16,9 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 19.8,
+      "score": 24.9,
       "metrics": {
-        "stars": 865
+        "stars": 2080
       }
     },
     {
@@ -359,11 +359,11 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "model",
-      "score": 62.6,
+      "score": 63.8,
       "metrics": {
-        "points": 732,
-        "comments": 104,
-        "stars": 2234
+        "points": 750,
+        "comments": 107,
+        "stars": 2664
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
       "alsoOn": [
@@ -535,7 +535,7 @@
       ],
       "score": 19.9,
       "metrics": {
-        "stars": 1439,
+        "stars": 1536,
         "starsToday": 213
       }
     },
@@ -559,8 +559,8 @@
       ],
       "score": 27.7,
       "metrics": {
-        "stars": 92636,
-        "starsToday": 673
+        "stars": 93030,
+        "starsToday": 675
       },
       "ai": {
         "title": "worldmonitor：开源实时全球情报仪表盘",
@@ -587,7 +587,7 @@
       "categoryLocked": true,
       "score": 24.2,
       "metrics": {
-        "stars": 3198,
+        "stars": 3376,
         "starsToday": 413
       },
       "ai": {
@@ -808,7 +808,7 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 65.6,
+      "score": 68,
       "related": [
         {
           "id": "alk8e9gkyv",
@@ -845,8 +845,8 @@
         ],
         "firstPublishedAt": "2026-12-10T09:43:39.413Z",
         "metrics": {
-          "points": 348,
-          "comments": 298
+          "points": 463,
+          "comments": 441
         }
       }
     },
@@ -1141,10 +1141,10 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 27,
+      "score": 27.3,
       "metrics": {
-        "points": 202,
-        "comments": 90
+        "points": 210,
+        "comments": 94
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50835309"
     },
@@ -1321,7 +1321,25 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "26h8vdvkyym",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516523.html",
+          "title": "刚刚，OpenAI被曝解散了数学团队",
+          "publishedAt": "2026-12-11T05:29:48.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-10T07:26:26.702Z"
+      }
     },
     {
       "id": "12km6hvvwaa",
@@ -1575,10 +1593,10 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 35.7,
+      "score": 35.8,
       "metrics": {
-        "points": 438,
-        "comments": 343
+        "points": 445,
+        "comments": 348
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
       "aiAttempts": 1
@@ -2635,10 +2653,10 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "industry",
-      "score": 29.9,
+      "score": 30.1,
       "metrics": {
-        "points": 160,
-        "comments": 119
+        "points": 161,
+        "comments": 124
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50829443",
       "dupOf": "1b0csx4fsj9"
@@ -2841,7 +2859,7 @@
       "firstSeenAt": "2026-12-10T01:27:58.136Z",
       "day": "2026-12-10",
       "category": "agent",
-      "score": 38.9,
+      "score": 39.1,
       "ai": {
         "title": "Claude 推出探索页面展示同事创建的 artifacts",
         "summary": "Anthropic 推出 Claude 探索页面，展示用户和同事创建的 artifacts。",
@@ -2867,8 +2885,8 @@
         ],
         "firstPublishedAt": "2026-12-09T19:00:00.000Z",
         "metrics": {
-          "points": 160,
-          "comments": 119
+          "points": 161,
+          "comments": 124
         }
       }
     },
@@ -2929,8 +2947,8 @@
       "category": "model",
       "score": 40.1,
       "metrics": {
-        "points": 455,
-        "comments": 156
+        "points": 461,
+        "comments": 157
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
       "ai": {
@@ -3188,6 +3206,30 @@
       "score": 15
     },
     {
+      "id": "wyrl23uqx7",
+      "key": "gh:maobao-ai/banana3-25d-parallax",
+      "title": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "excerpt": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-09T16:31:18.000Z",
+      "firstSeenAt": "2026-12-12T04:08:36.808Z",
+      "day": "2026-12-10",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 20.1,
+      "metrics": {
+        "stars": 918
+      },
+      "dupOf": "1hh3pn1m4i6"
+    },
+    {
       "id": "15n3vv4f8zo",
       "key": "url:techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
       "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
@@ -3243,7 +3285,7 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "multimodal",
-      "score": 84.6,
+      "score": 93.8,
       "related": [
         {
           "id": "gtyj3u2hm5",
@@ -3257,20 +3299,29 @@
           "sourceId": "github-new",
           "sourceName": "GitHub 新星项目",
           "url": "https://github.com/QwenLM/Qwen-SVG"
+        },
+        {
+          "id": "1lwphksizfv",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+          "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+          "publishedAt": "2026-12-11T17:47:29.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "qwen",
           "hackernews",
-          "github-new"
+          "github-new",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-09T16:00:00.000Z",
         "metrics": {
-          "points": 732,
-          "comments": 104,
-          "stars": 2234
+          "points": 750,
+          "comments": 107,
+          "stars": 2664
         }
       }
     }

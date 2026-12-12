@@ -206,7 +206,7 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "multimodal",
-      "score": 63.4,
+      "score": 64.1,
       "related": [
         {
           "id": "1mgnfhsj1gm",
@@ -231,10 +231,18 @@
           "url": "https://github.com/bunnymarcus/nano-banana-3-api",
           "title": "bunnymarcus/nano-banana-3-api",
           "publishedAt": "2026-12-08T20:33:54.000Z"
+        },
+        {
+          "id": "wyrl23uqx7",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+          "title": "maobao-ai/banana3-25d-parallax",
+          "publishedAt": "2026-12-09T16:31:18.000Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "deepmind",
           "techcrunch-ai",
@@ -243,7 +251,7 @@
         ],
         "firstPublishedAt": "2026-12-08T14:20:38.000Z",
         "metrics": {
-          "stars": 803
+          "stars": 918
         }
       },
       "ai": {
@@ -767,6 +775,26 @@
       }
     },
     {
+      "id": "1nb7o344jwp",
+      "key": "gh:erkamyaman/sleepytoken",
+      "title": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "excerpt": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-08T11:07:44.000Z",
+      "firstSeenAt": "2026-12-12T04:08:36.808Z",
+      "day": "2026-12-08",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 20.3,
+      "metrics": {
+        "stars": 956
+      }
+    },
+    {
       "id": "irjd1xp8pz",
       "key": "url:jiqizhixin.com/articles/2026-12-08-15",
       "title": "千问创作上线HappyWan，首次生成限时免费",
@@ -851,7 +879,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4284
+        "stars": 4360
       }
     },
     {
@@ -2381,9 +2409,9 @@
       "day": "2026-12-08",
       "category": "model",
       "categoryLocked": true,
-      "score": 30.8,
+      "score": 34,
       "metrics": {
-        "likes": 678
+        "likes": 1131
       },
       "skipLlm": true
     },
@@ -3284,9 +3312,9 @@
       "day": "2026-12-08",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 22.9,
+      "score": 24.3,
       "metrics": {
-        "likes": 494
+        "likes": 624
       },
       "skipLlm": true
     },
