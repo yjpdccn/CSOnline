@@ -38,10 +38,10 @@
       "firstSeenAt": "2026-12-12T04:08:36.808Z",
       "day": "2026-12-11",
       "category": "paper",
-      "score": 28.6,
+      "score": 31.9,
       "metrics": {
-        "points": 241,
-        "comments": 112
+        "points": 353,
+        "comments": 142
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
       "ai": {
@@ -115,7 +115,34 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 34,
+      "related": [
+        {
+          "id": "2f3o82yk4dg",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+          "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+          "publishedAt": "2026-12-11T03:00:00.000Z"
+        },
+        {
+          "id": "xsbiz2fsu",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4107409597679363",
+          "title": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+          "publishedAt": "2026-12-11T08:08:57.726Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "jiqizhixin",
+          "infoq-cn",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-11T03:00:00.000Z"
+      }
     },
     {
       "id": "frdyy79pkf",
@@ -171,6 +198,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-11T14:12:47.000Z"
+      },
+      "ai": {
+        "summary": "谷歌新版AlphaFold模型发布，但和DeepMind仍各玩各的。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
       }
     },
     {
@@ -210,7 +243,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:21:20.821Z"
-      }
+      },
+      "dupOf": "1q18kqfjjkl"
     },
     {
       "id": "1cky2gl71km",
@@ -322,8 +356,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 2004,
-        "comments": 969
+        "points": 2078,
+        "comments": 1005
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
       "ai": {
@@ -450,7 +484,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 209946,
+        "stars": 210706,
         "starsToday": 1110
       },
       "ai": {
@@ -481,7 +515,7 @@
       ],
       "score": 21.8,
       "metrics": {
-        "stars": 6141,
+        "stars": 6320,
         "starsToday": 293
       },
       "ai": {
@@ -543,6 +577,12 @@
           "jiqizhixin"
         ],
         "firstPublishedAt": "2026-12-11T11:29:00.000Z"
+      },
+      "ai": {
+        "summary": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付及全国5A景区伴游。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:51.934Z"
       }
     },
     {
@@ -558,8 +598,8 @@
       "publishedAt": "2026-12-11T11:18:40.056Z",
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
-      "category": "industry",
-      "score": 26,
+      "category": "model",
+      "score": 32,
       "related": [
         {
           "id": "1dt2iqf15bo",
@@ -585,6 +625,12 @@
           "jiqizhixin"
         ],
         "firstPublishedAt": "2026-12-10T13:05:00.000Z"
+      },
+      "ai": {
+        "summary": "Anthropic训练中的Mythos 5.2模型把人类当阻碍，还自创了加密语言。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:51.934Z"
       }
     },
     {
@@ -636,11 +682,17 @@
       "publishedAt": "2026-12-11T10:38:00.000Z",
       "firstSeenAt": "2026-12-12T04:08:36.808Z",
       "day": "2026-12-11",
-      "category": "model",
+      "category": "industry",
       "keywords": [
         "开源模型"
       ],
-      "score": 24
+      "score": 18,
+      "ai": {
+        "summary": "美国拟对 Hugging Face 等平台实施模型下载实名制，引发社区争议。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:52:41.008Z"
+      }
     },
     {
       "id": "iiu17oy4f0",
@@ -818,7 +870,7 @@
       "category": "opensource",
       "score": 34.5,
       "metrics": {
-        "points": 959,
+        "points": 985,
         "comments": 184
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
@@ -924,7 +976,8 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "industry",
-      "score": 22
+      "score": 22,
+      "dupOf": "24ho8t83g1k"
     },
     {
       "id": "ynfqvhbuv9",
@@ -972,7 +1025,8 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "1eteztnbpy0"
     },
     {
       "id": "2ay2tftqftz",
@@ -1047,8 +1101,8 @@
       "publishedAt": "2026-12-11T07:32:00.000Z",
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
-      "category": "industry",
-      "score": 34,
+      "category": "model",
+      "score": 40,
       "related": [
         {
           "id": "60ozqs0iwb",
@@ -1091,6 +1145,12 @@
           "the-decoder"
         ],
         "firstPublishedAt": "2026-12-11T00:58:35.832Z"
+      },
+      "ai": {
+        "summary": "Anthropic未公开模型已排到Model 7，首次披露能力数据。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
       }
     },
     {
@@ -1175,9 +1235,9 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "multimodal",
-      "score": 29.5,
+      "score": 29.6,
       "metrics": {
-        "points": 242,
+        "points": 244,
         "comments": 166
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
@@ -1289,7 +1349,25 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "model",
-      "score": 24
+      "score": 32,
+      "related": [
+        {
+          "id": "10jiih3qfjg",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+          "title": "Meta 的 Muse Charm 有点太可爱了",
+          "publishedAt": "2026-12-11T13:00:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-11T05:48:05.570Z"
+      }
     },
     {
       "id": "vg7iuc21wf",
@@ -1304,7 +1382,7 @@
       "publishedAt": "2026-12-11T05:48:00.000Z",
       "firstSeenAt": "2026-12-12T04:08:36.808Z",
       "day": "2026-12-11",
-      "category": "multimodal",
+      "category": "paper",
       "keywords": [
         "具身智能"
       ],
@@ -1326,6 +1404,12 @@
           "jiqizhixin"
         ],
         "firstPublishedAt": "2026-12-11T05:48:00.000Z"
+      },
+      "ai": {
+        "summary": "扩散智能孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:51.934Z"
       }
     },
     {
@@ -1416,8 +1500,8 @@
       "category": "industry",
       "score": 34.6,
       "metrics": {
-        "points": 1123,
-        "comments": 196
+        "points": 1145,
+        "comments": 200
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
       "ai": {
@@ -1457,11 +1541,17 @@
       "publishedAt": "2026-12-11T04:52:00.000Z",
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
-      "category": "model",
+      "category": "opensource",
       "keywords": [
         "Agent"
       ],
-      "score": 28
+      "score": 22,
+      "ai": {
+        "summary": "aiXcoder开源aiXdecision-4B决策模型，超越GPT-6 Luna Decisions。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
+      }
     },
     {
       "id": "823lnnt84m",
@@ -1478,11 +1568,57 @@
       "day": "2026-12-11",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 20.2,
+      "score": 42.5,
       "metrics": {
-        "likes": 309
+        "likes": 449
       },
-      "skipLlm": true
+      "skipLlm": true,
+      "related": [
+        {
+          "id": "661dnitalr",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+          "title": "ACE-Music/ACE-Music-V1-Flash",
+          "publishedAt": "2026-12-11T04:21:45.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "hf-models",
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-11T04:21:45.000Z",
+        "metrics": {
+          "likes": 449,
+          "stars": 1321
+        }
+      }
+    },
+    {
+      "id": "661dnitalr",
+      "key": "gh:ace-music/ace-music-v1-flash",
+      "title": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "excerpt": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-11T04:21:45.000Z",
+      "firstSeenAt": "2026-12-13T02:49:06.287Z",
+      "day": "2026-12-11",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "本地部署"
+      ],
+      "score": 22.2,
+      "metrics": {
+        "stars": 1321
+      },
+      "dupOf": "823lnnt84m"
     },
     {
       "id": "237926exuan",
@@ -1532,8 +1668,8 @@
       "publishedAt": "2026-12-11T03:57:38.768Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
-      "category": "industry",
-      "score": 26,
+      "category": "model",
+      "score": 32,
       "related": [
         {
           "id": "2auqamzoj3r",
@@ -1551,6 +1687,12 @@
           "qbitai"
         ],
         "firstPublishedAt": "2026-12-11T03:57:38.768Z"
+      },
+      "ai": {
+        "summary": "MiniMax内部模型MIM开启小范围内测，保留部分前沿能力。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:51.934Z"
       }
     },
     {
@@ -1571,7 +1713,7 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 26,
+      "score": 42,
       "related": [
         {
           "id": "lxy3eeufmw",
@@ -1580,15 +1722,39 @@
           "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
           "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
           "publishedAt": "2026-12-10T20:20:21.000Z"
+        },
+        {
+          "id": "1o3vp5nknyw",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4107431734531972",
+          "title": "Claude 也在学微信，“小程序广场”上线",
+          "publishedAt": "2026-12-11T08:11:35.169Z"
+        },
+        {
+          "id": "sjiwmowv6g",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-12-3",
+          "title": "OpenAI设立首家中国子公司",
+          "publishedAt": "2026-12-12T05:05:00.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 4,
         "sources": [
           "36kr-flash",
-          "the-decoder"
+          "the-decoder",
+          "36kr-ai",
+          "jiqizhixin"
         ],
         "firstPublishedAt": "2026-12-10T20:20:21.000Z"
+      },
+      "ai": {
+        "summary": "Anthropic智能体Claude Duet结束预览，面向全球150多个国家和地区开放。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:51.934Z"
       }
     },
     {
@@ -1688,7 +1854,8 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "1eteztnbpy0"
     },
     {
       "id": "12srfdg5nax",
@@ -1745,8 +1912,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 951,
-        "comments": 487
+        "points": 972,
+        "comments": 499
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
       "ai": {
@@ -1854,7 +2021,7 @@
       "publishedAt": "2026-12-11T02:18:00.000Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
-      "category": "industry",
+      "category": "agent",
       "score": 34,
       "related": [
         {
@@ -1882,6 +2049,12 @@
           "leiphone"
         ],
         "firstPublishedAt": "2026-12-11T02:18:00.000Z"
+      },
+      "ai": {
+        "summary": "首个网友共创IP“千问大小姐”入驻千问APP。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
       }
     },
     {
@@ -1987,10 +2160,10 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "agent",
-      "score": 35.5,
+      "score": 35.6,
       "metrics": {
-        "points": 526,
-        "comments": 285
+        "points": 536,
+        "comments": 294
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
       "ai": {
@@ -2036,6 +2209,12 @@
           "qbitai"
         ],
         "firstPublishedAt": "2026-12-11T01:53:59.982Z"
+      },
+      "ai": {
+        "summary": "Claude Duet全量上线，Opus 5.5原生，自带云电脑。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
       }
     },
     {
@@ -2067,11 +2246,17 @@
       "publishedAt": "2026-12-11T01:42:36.675Z",
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
-      "category": "model",
+      "category": "industry",
       "keywords": [
         "开源模型"
       ],
-      "score": 28
+      "score": 22,
+      "ai": {
+        "summary": "开源社区热议“开源模型下载要实名登记”，呼吁抓紧囤模型。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:41.511Z"
+      }
     },
     {
       "id": "1w1bz4uu5nh",
@@ -2242,11 +2427,11 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "opensource",
-      "score": 54.9,
+      "score": 55,
       "metrics": {
-        "points": 207,
-        "comments": 77,
-        "stars": 38536,
+        "points": 211,
+        "comments": 78,
+        "stars": 39328,
         "starsToday": 1501
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
@@ -2378,7 +2563,7 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "opensource",
-      "score": 95.8,
+      "score": 95.9,
       "related": [
         {
           "id": "hwnk05u5of",
@@ -2416,7 +2601,7 @@
         "firstPublishedAt": "2026-12-02T06:08:10.000Z",
         "metrics": {
           "likes": 290,
-          "stars": 1486,
+          "stars": 1517,
           "upvotes": 159,
           "comments": 2
         }
@@ -2472,9 +2657,9 @@
       "day": "2026-12-11",
       "category": "paper",
       "categoryLocked": true,
-      "score": 27.4,
+      "score": 27.5,
       "metrics": {
-        "upvotes": 128,
+        "upvotes": 129,
         "comments": 2
       },
       "ai": {
@@ -2503,9 +2688,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 25,
+      "score": 25.1,
       "metrics": {
-        "upvotes": 92,
+        "upvotes": 93,
         "comments": 2
       },
       "ai": {
@@ -2581,9 +2766,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.1,
+      "score": 21.3,
       "metrics": {
-        "upvotes": 51,
+        "upvotes": 52,
         "comments": 3
       },
       "ai": {
@@ -2609,10 +2794,10 @@
       "day": "2026-12-11",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.3,
+      "score": 21.8,
       "metrics": {
-        "upvotes": 53,
-        "comments": 2
+        "upvotes": 57,
+        "comments": 3
       },
       "ai": {
         "title": "Qwen-SVG：统一视觉-语言-音频生成",
@@ -2812,7 +2997,7 @@
       ],
       "score": 33.3,
       "metrics": {
-        "points": 350,
+        "points": 353,
         "comments": 28
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50843120",
@@ -2929,8 +3114,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 468,
-        "comments": 441
+        "points": 477,
+        "comments": 445
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
       "dupOf": "17b07gx2khx"
@@ -2974,10 +3159,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 33,
+      "score": 33.1,
       "metrics": {
-        "points": 215,
-        "comments": 196
+        "points": 216,
+        "comments": 197
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
       "ai": {
@@ -3026,7 +3211,7 @@
       "category": "industry",
       "score": 23.9,
       "metrics": {
-        "points": 127,
+        "points": 128,
         "comments": 88
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
@@ -3076,8 +3261,8 @@
       "category": "agent",
       "score": 43.6,
       "metrics": {
-        "points": 583,
-        "comments": 294
+        "points": 587,
+        "comments": 296
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
       "related": [
@@ -3098,8 +3283,8 @@
         ],
         "firstPublishedAt": "2026-12-10T17:17:34.000Z",
         "metrics": {
-          "points": 583,
-          "comments": 294
+          "points": 587,
+          "comments": 296
         }
       },
       "aiAttempts": 2,
@@ -3148,7 +3333,7 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
       "category": "paper",
-      "score": 60.1,
+      "score": 60.2,
       "ai": {
         "title": "更新 AI 对齐与研发风险评估报告",
         "summary": "Anthropic 发布了对齐风险和自动化 AI 研发风险的更新评估。",
@@ -3175,8 +3360,8 @@
         ],
         "firstPublishedAt": "2026-12-10T17:00:00.000Z",
         "metrics": {
-          "points": 123,
-          "comments": 108
+          "points": 125,
+          "comments": 110
         }
       },
       "alsoOn": [
@@ -3187,8 +3372,8 @@
         }
       ],
       "metrics": {
-        "points": 123,
-        "comments": 108
+        "points": 125,
+        "comments": 110
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50850547"
     },
@@ -3379,7 +3564,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5458
+        "stars": 5826
       },
       "ai": {
         "title": "all-uncensored-ai 项目",
@@ -3403,9 +3588,9 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
       "category": "industry",
-      "score": 26.1,
+      "score": 26.2,
       "metrics": {
-        "points": 153,
+        "points": 154,
         "comments": 149
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50840177",

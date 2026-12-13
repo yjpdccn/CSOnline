@@ -206,7 +206,7 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "multimodal",
-      "score": 64.4,
+      "score": 64.7,
       "related": [
         {
           "id": "1mgnfhsj1gm",
@@ -251,7 +251,7 @@
         ],
         "firstPublishedAt": "2026-12-08T14:20:38.000Z",
         "metrics": {
-          "stars": 974
+          "stars": 1017
         }
       },
       "ai": {
@@ -789,9 +789,9 @@
       "day": "2026-12-08",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.6,
+      "score": 21,
       "metrics": {
-        "stars": 1009
+        "stars": 1081
       }
     },
     {
@@ -879,7 +879,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4395
+        "stars": 4447
       }
     },
     {
@@ -2411,7 +2411,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 1173
+        "likes": 1197
       },
       "skipLlm": true
     },
@@ -3124,6 +3124,28 @@
       "dupOf": "19znbhjw8v0"
     },
     {
+      "id": "g0ermmks15",
+      "key": "hf:ukisai/swift-qwen4-35b-a3b",
+      "title": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 图文理解 · 314 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T18:55:29.000Z",
+      "firstSeenAt": "2026-12-13T02:49:06.287Z",
+      "day": "2026-12-08",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 26.2,
+      "metrics": {
+        "likes": 314
+      },
+      "skipLlm": true,
+      "dupOf": "z6ljgu7814"
+    },
+    {
       "id": "mh1h35g7we",
       "key": "url:thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
       "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
@@ -3312,9 +3334,9 @@
       "day": "2026-12-08",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 24.6,
+      "score": 25.2,
       "metrics": {
-        "likes": 660
+        "likes": 726
       },
       "skipLlm": true
     },

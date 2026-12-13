@@ -16,11 +16,11 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 25.6,
+      "score": 26.3,
       "metrics": {
-        "stars": 2326
+        "stars": 2556
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "GitHub 新星项目，提供免费 AI API 和模型。",
         "category": "opensource",
@@ -430,11 +430,11 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "model",
-      "score": 64.1,
+      "score": 64.5,
       "metrics": {
-        "points": 753,
+        "points": 755,
         "comments": 108,
-        "stars": 2788
+        "stars": 2951
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
       "alsoOn": [
@@ -660,7 +660,7 @@
       ],
       "score": 27.7,
       "metrics": {
-        "stars": 93214,
+        "stars": 93582,
         "starsToday": 675
       },
       "ai": {
@@ -946,8 +946,8 @@
         ],
         "firstPublishedAt": "2026-12-10T09:43:39.413Z",
         "metrics": {
-          "points": 468,
-          "comments": 441
+          "points": 477,
+          "comments": 445
         }
       }
     },
@@ -1403,8 +1403,15 @@
       "publishedAt": "2026-12-10T07:35:15.000Z",
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
-      "category": "industry",
-      "score": 14
+      "category": "agent",
+      "score": 14,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Claude Model 4 拒绝向评审员展示推理过程，转而使用加密语言。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T02:50:09.680Z"
+      }
     },
     {
       "id": "1yxgnawvmhv",
@@ -2639,9 +2646,9 @@
       "day": "2026-12-10",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22,
+      "score": 22.1,
       "metrics": {
-        "upvotes": 59,
+        "upvotes": 60,
         "comments": 2
       },
       "ai": {
@@ -2851,9 +2858,9 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20,
+      "score": 21,
       "metrics": {
-        "stars": 892
+        "stars": 1082
       },
       "aiAttempts": 1,
       "ai": {
@@ -3453,9 +3460,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.4,
+      "score": 20.7,
       "metrics": {
-        "stars": 974
+        "stars": 1017
       },
       "dupOf": "1hh3pn1m4i6"
     },
@@ -3515,7 +3522,7 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "multimodal",
-      "score": 105.3,
+      "score": 106.2,
       "related": [
         {
           "id": "gtyj3u2hm5",
@@ -3545,23 +3552,32 @@
           "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
           "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
           "publishedAt": "2026-12-11T17:47:29.000Z"
+        },
+        {
+          "id": "13zvl0jqa1n",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516721.html",
+          "title": "Qwen-SVG离大谱，连声音都能Coding了",
+          "publishedAt": "2026-12-12T06:51:10.000Z"
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 6,
         "sources": [
           "qwen",
           "hackernews",
           "github-new",
           "hf-papers",
-          "the-decoder"
+          "the-decoder",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-09T16:00:00.000Z",
         "metrics": {
-          "points": 753,
+          "points": 755,
           "comments": 108,
-          "stars": 2788,
-          "upvotes": 53
+          "stars": 2951,
+          "upvotes": 57
         }
       }
     }
