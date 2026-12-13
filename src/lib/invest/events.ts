@@ -75,9 +75,10 @@ function settleMove(market: MarketFile, event: MarketEvent): MarketEvent | undef
   return close && { ...event, title: close.title, detail: close.detail };
 }
 
-/** A recorded event under the current rules: moves take the settled close, appointment-only policy news drops out. */
+/** A recorded event under the current rules: moves take the settled close; previews, stance statements and appointment-only news drop out. */
 function recheck(market: MarketFile, event: MarketEvent): MarketEvent | undefined {
   if (event.kind === "move") return settleMove(market, event);
+  if (event.kind === "rate" && !rateDecided(event.id.split(":").slice(1, 3).join(":"), event.title)) return undefined;
   if (event.kind === "policy" && appointmentOnly(event.title)) return undefined;
   return event;
 }
@@ -115,8 +116,24 @@ function valuations(market: MarketFile, bands: EventsFile["bands"]): { events: M
 }
 
 const PREVIEW = COMMENTARY;
-const DECISION = /利率决议|利率决定|按兵不动|维持.{0,8}利率|宣布(?:加息|降息)|(?:上调|下调)(?:基准|政策)?利率|主要再融资利率|政策利率.{0,8}(?:维持|上调|下调)/;
+/** A decision still to come: "美联储今年最后一次利率决议将至". */
+const UPCOMING = /将至|即将|在即|来袭|前夕|倒计时|将于|将公布|将宣布|会否|能否/;
+/**
+ * A decision reported with its outcome: "美联储如期加息", "宣布维持利率不变", "利率决议：维持利率不变".
+ * Projections such as "点阵图显示明年将加息50个基点" carry no decision wording.
+ */
+const DECISION =
+  /(?:宣布|决定|如期|全票通过|一致通过)(?:加息|降息|维持|按兵不动)|(?:利率决议|利率决定|利率决策)[：:]?[^，。；：:]{0,10}?(?:加息|降息|维持|按兵不动|上调|下调)|按兵不动|维持.{0,8}利率|(?:上调|下调)(?:基准|政策)?利率|主要再融资利率|政策利率.{0,8}(?:维持|上调|下调)/;
 const PBOC_MOVE = /降准|降息|(?:下调|上调).{0,12}(?:LPR|贷款市场报价利率|存款准备金率|政策利率|逆回购利率)/;
+/** Toolkit and stance wording names cuts without making one: "综合运用降准降息等多种货币政策工具". */
+const RATE_STANCE = /综合运用|灵活运用|适时|择机|等多种|等工具|政策工具|工具箱|空间|可期|适度宽松|保持流动性/;
+/** A move announced or sized: "宣布降准", "下调存款准备金率0.5个百分点". */
+const MOVE_MADE = /(?:宣布|决定)[^，。；]{0,6}(?:降准|降息|下调|上调)|(?:降准|降息|下调|上调)[^，。；]{0,16}?\d+(?:\.\d+)?\s*(?:个)?(?:百分点|基点|bp)/i;
+
+function rateDecided(bank: string, title: string): boolean {
+  if (bank === "cb:pboc") return PBOC_MOVE.test(title) && (MOVE_MADE.test(title) || !RATE_STANCE.test(title));
+  return DECISION.test(title) && !UPCOMING.test(title);
+}
 const MAJOR_BANKS = new Set(["cb:fed", "cb:ecb", "cb:boj", "cb:boe", "cb:pboc"]);
 const POLICY_TOPICS = new Set(["policy-cn", "policy-us", "pboc", "fed", "cb"]);
 /** A policy headline announces something ("宣布", "发布") or names a measure. */
@@ -149,9 +166,8 @@ function newsEvents(ranked: RankedCard[], now: Date): MarketEvent[] {
     const sources = new Set([item.sourceId, ...(item.related ?? []).map((r) => r.sourceId)]).size;
     if (published >= decisionsSince && banks.length === 1 && !PREVIEW.test(item.title)) {
       const bank = banks[0];
-      const decided = bank === "cb:pboc" ? PBOC_MOVE.test(item.title) : DECISION.test(item.title);
       const key = `${bank}:${dayKey(item.publishedAt)}`;
-      if (decided && !seenBanks.has(key)) {
+      if (rateDecided(bank, item.title) && !seenBanks.has(key)) {
         seenBanks.add(key);
         out.push({ id: `rate:${key}`, kind: "rate", at: item.publishedAt, title, detail: `${item.sourceName}${sources > 1 ? ` 等 ${sources} 家来源` : ""}`, url: item.url });
         continue;

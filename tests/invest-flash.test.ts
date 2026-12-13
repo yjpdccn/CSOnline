@@ -134,6 +134,26 @@ describe("major events", () => {
     expect(flashSignature("美联储宣布维持利率不变，符合市场预期").events.has("decision")).toBe(true);
     expect(flashSignature("日本央行维持利率不变，不作调整").events.has("decision")).toBe(true);
   });
+
+  it("counts announced rate moves, not previews or toolkit statements", () => {
+    const rateEvents = (sourceId: string, title: string) => {
+      const ranked = rankNews(mergeNews([], [flash(sourceId, title, 30)], NOW).items, NOW);
+      return detectEvents({ market: market({}), ranked, previous: null, now: NOW }).events.filter((e) => e.kind === "rate").map((e) => e.title);
+    };
+    expect(rateEvents("em-focus", "美联储今年最后一次利率决议将至：加息路径再起分歧")).toEqual([]);
+    expect(rateEvents("wscn-global", "美联储如期加息，决议声明称：加息将有助于支持通胀及时回归2%")).toEqual(["美联储如期加息，决议声明称：加息将有助于支持通胀及时回归2%"]);
+    expect(rateEvents("em-pboc", "央行：综合运用降准降息等多种货币政策工具 保持流动性充裕")).toEqual([]);
+    expect(rateEvents("em-pboc", "央行宣布下调存款准备金率0.5个百分点")).toEqual(["央行宣布下调存款准备金率0.5个百分点"]);
+    const recorded: EventsFile = {
+      updatedAt: "",
+      bands: {},
+      events: [
+        { id: "rate:cb:pboc:2026-11-02", kind: "rate", at: "2026-11-02T01:00:00Z", title: "央行：综合运用降准降息等多种货币政策工具 保持流动性充裕", detail: "东方财富·中国央行 等 2 家来源" },
+        { id: "rate:cb:fed:2026-11-02", kind: "rate", at: "2026-11-02T00:30:00Z", title: "美联储如期加息，决议声明称：加息将有助于支持通胀及时回归2%", detail: "华尔街见闻" },
+      ],
+    };
+    expect(detectEvents({ market: market({}), ranked: [], previous: recorded, now: NOW }).events.map((e) => e.id)).toEqual(["rate:cb:fed:2026-11-02"]);
+  });
 });
 
 describe("pushes and the alert strip", () => {
