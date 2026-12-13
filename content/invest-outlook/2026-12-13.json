@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "title": "大方向 · 12月第3周",
+  "summary": "美联储 12 月如期加息 25 个基点，点阵图显示明年还要再加息 50 个基点，比市场预期更鹰；美国 11 月 CPI 符合预期，但核心通胀升到 5 月以来最高。AI 板块担忧重燃，美股本周下跌，标普500 的估值分位降到 20% 以下的低估区。国内政治局会议和中央经济工作会议定调扩大内需、实施适度宽松的货币政策，A 股基本持平，10 年期国债收益率再创新低；美元走强，黄金回落。长期定投按计划继续即可。",
+  "asOf": "数据截至 12月11日收盘",
+  "assets": [
+    {
+      "id": "us",
+      "name": "美股（纳斯达克100、标普500）",
+      "status": "回落，估值进入低估区",
+      "valuation": "纳斯达克100 市盈率 24.4 倍，近十年分位 9%（上周 18%），在低于 20% 的低估区；标普500 市盈率 21.7 倍，分位 18%，12月10日进入低估区，但市净率分位 79%，按账面价值看仍不便宜。",
+      "trend": "纳斯达克100 本周跌 2.2%，12月10日单日跌 3.2%，比 60 日均线低约 8%；标普500 本周跌 3.2%，比 60 日均线低约 6%，等权重跌 3.6%。",
+      "drivers": [
+        {
+          "text": "美联储加息：12月10日凌晨（北京时间）把联邦基金利率上调 25 个基点到 4.00%–4.25%；点阵图显示明年还要再加息 50 个基点，2027 年核心 PCE 预测从 2.5% 上调到 2.7%，比市场预期更偏鹰派。",
+          "sources": [
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2557904" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3212952" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3212955" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3212958" }
+          ]
+        },
+        {
+          "text": "通胀仍有黏性：美国 11 月 CPI 同比 3.7%，环比下降 0.1%（汽油价格下跌），都符合预期；核心 CPI 同比 2.9%，为 5 月以来最高。有分析认为，单月数据不足以改变美联储继续加息的路径。",
+          "sources": [
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213472" },
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2559003" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213476" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213553" }
+          ]
+        },
+        {
+          "text": "AI 担忧重燃：12月10日道指跌近 1600 点，纳指和道指均跌超 3%，费城半导体指数跌逾 4%；银行股指数较 8 月高点回撤约 20%。长期美债收益率反而回落到 4.9% 附近，市场开始担心加息过度。",
+          "sources": [
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213646" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612113952771810.html" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213540" },
+            { "name": "MarketWatch", "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories" }
+          ]
+        }
+      ],
+      "longTerm": "估值分位已回到近十年的低估区，但美联储明年还要加息、AI 板块波动大，短期可能继续震荡。长期定投按计划继续，不追涨，也不因下跌停投或临时加码；场内 QDII ETF 的溢价仍远高于 2%–3%（部分纳指100 ETF 约 18%），买场外更合适。"
+    },
+    {
+      "id": "cn",
+      "name": "A 股和港股宽基",
+      "status": "政策定调，指数横盘",
+      "valuation": "沪深300 市盈率 13.4 倍，近十年分位约 64%，市净率分位约 19%，按账面价值看偏低；中证A500 市盈率 14.3 倍（指数历史较短，不算分位）；中证红利低波动 市盈率 9.1 倍，分位 79%，相对自身历史偏贵。",
+      "trend": "中证A500 本周基本持平，沪深300 跌 0.4%，分别比 60 日均线低约 5% 和 4%。恒生指数本周基本持平，恒生科技涨 2.6%。",
+      "drivers": [
+        {
+          "text": "政治局会议（12月7日）分析研究 2027 年经济工作：完善资本市场稳市机制，把扩大内需和就业优先摆在突出位置，实施积极有为的宏观政策，努力稳住房地产市场。",
+          "sources": [
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612073948829749.html" },
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2554635" },
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2554638" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612073948833040.html" }
+          ]
+        },
+        {
+          "text": "中央经济工作会议（12月10日公布）：整体优化扩大内需政策，推动消费扩容提质、投资止跌回稳；上交所召开市场专家座谈会，表示抓紧研究出台更多增量政策。",
+          "sources": [
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612103952417348.html" },
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2558788" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612093951280112.html" }
+          ]
+        },
+        {
+          "text": "11 月数据：CPI 同比 0.6%，PPI 同比 5.3%、环比下降 0.3%；以美元计出口同比增长 30.2%（前值 35.2%），进口增长 41.8%，为 2021 年 5 月以来最高。",
+          "sources": [
+            { "name": "国家统计局", "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html" },
+            { "name": "国家统计局", "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3211858" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3211878" }
+          ]
+        }
+      ],
+      "longTerm": "政策定调偏积极，宽基市净率分位偏低，但科技股波动仍大。长期定投按计划继续；红利低波估值分位偏高，不宜追高；各类资产比例留到年度再平衡时再调整。"
+    },
+    {
+      "id": "gold",
+      "name": "黄金",
+      "status": "美元走强，再度回落",
+      "valuation": "黄金没有市盈率。现货黄金约 3,732 美元/盎司，本周跌 1.7%，比 1 月接近 5,600 美元的高点仍低约 33%；上海金约 788 元/克。",
+      "trend": "现货黄金在 20 日均线（约 3,690 美元）上方，但仍在 60 日均线（约 3,970 美元）下方。",
+      "drivers": [
+        {
+          "text": "美国 CPI 公布当天（12月10日）美元指数涨约 1%，升到 2025 年 3 月以来最高，现货黄金跌 3.9%，白银跌 8.1%。",
+          "sources": [
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213670" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213624" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612113953296794.html" }
+          ]
+        },
+        {
+          "text": "资金面分化：世界黄金协会数据显示 11 月全球黄金 ETF 流出约 16 亿美元，结束连续流入；同时预计 2027 年全球央行购金量将高于约 700 吨的十年平均水平。",
+          "sources": [
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3212226" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612103952322770.html" }
+          ]
+        }
+      ],
+      "longTerm": "黄金在组合里主要起分散作用，短期跟着加息预期、美元和风险情绪大幅波动。定投按计划继续，不追涨，也不因下跌暂停；年度再平衡时如果黄金占比明显低于目标，可以在规则内补足。"
+    },
+    {
+      "id": "bonds",
+      "name": "短期债券（中短债）",
+      "status": "收益率再创新低",
+      "valuation": "10 年期国债收益率约 1.53%，本周下降约 3 个基点，12月11日再创历史新低；中短债基金本周收益约 0.03%–0.18%。",
+      "trend": "利率债继续走强，收益率比 20 日均线（约 1.58%）低约 5 个基点。",
+      "drivers": [
+        {
+          "text": "货币政策定调宽松：中央经济工作会议提出实施适度宽松的货币政策，综合运用降准降息等多种货币政策工具，保持流动性充裕；央行 12月11日再次重申。",
+          "sources": [
+            { "name": "财联社", "url": "https://www.cls.cn/detail/2558790" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3214098" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612093951101960.html" }
+          ]
+        }
+      ],
+      "longTerm": "中短债以票息为主、波动小，仍是组合里的压舱石；收益率不断创新低，意味着以后的回报更薄，不必期待超过票息的收益。按计划持有即可。"
+    },
+    {
+      "id": "fx",
+      "name": "美元 / 人民币",
+      "status": "美元走强，人民币小幅走弱",
+      "valuation": "离岸人民币约 6.686，本周走弱约 0.3%；人民币兑美元中间价 12月11日报 6.7088；美元指数约 105.5，12月10日升到 2025 年 3 月以来最高。",
+      "trend": "美元指数本周涨 0.5%，人民币对美元在 6.67–6.69 之间小幅走弱。",
+      "drivers": [
+        {
+          "text": "美联储加息、点阵图偏鹰，12月10日美元指数涨约 1%，彭博美元指数创年内最大单日涨幅。",
+          "sources": [
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213624" },
+            { "name": "华尔街见闻", "url": "https://wallstreetcn.com/livenews/3213528" },
+            { "name": "东方财富", "url": "https://finance.eastmoney.com/a/202612113953222397.html" }
+          ]
+        }
+      ],
+      "longTerm": "人民币双向波动，对以人民币计的海外资产收益影响有限；汇率难以预测，不据此择时。"
+    }
+  ],
+  "watch": [
+    "12月15日 中国 11 月工业、消费和投资数据",
+    "12月16日 美国 11 月零售销售",
+    "12月17日 欧洲央行和英国央行议息",
+    "12月18日 日本央行议息",
+    "1月28日凌晨 美联储下次议息"
+  ],
+  "dataSources": [
+    { "name": "蛋卷基金（指数估值）", "url": "https://danjuanfunds.com/djmodule/value-center" },
+    { "name": "中证指数", "url": "https://www.csindex.com.cn" },
+    { "name": "腾讯行情（恒生指数、恒生科技指数、纳斯达克100）", "url": "https://gu.qq.com/hkHSI/zs" }
+  ]
+}
