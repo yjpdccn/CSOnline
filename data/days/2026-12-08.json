@@ -206,7 +206,7 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "multimodal",
-      "score": 64.7,
+      "score": 64.9,
       "related": [
         {
           "id": "1mgnfhsj1gm",
@@ -251,7 +251,7 @@
         ],
         "firstPublishedAt": "2026-12-08T14:20:38.000Z",
         "metrics": {
-          "stars": 1017
+          "stars": 1053
         }
       },
       "ai": {
@@ -789,9 +789,9 @@
       "day": "2026-12-08",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21,
+      "score": 21.3,
       "metrics": {
-        "stars": 1081
+        "stars": 1137
       }
     },
     {
@@ -879,7 +879,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4447
+        "stars": 4494
       }
     },
     {
@@ -2411,7 +2411,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 1197
+        "likes": 1226
       },
       "skipLlm": true
     },
@@ -3138,9 +3138,9 @@
       "day": "2026-12-08",
       "category": "model",
       "categoryLocked": true,
-      "score": 26.2,
+      "score": 26.9,
       "metrics": {
-        "likes": 314
+        "likes": 352
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -3334,9 +3334,9 @@
       "day": "2026-12-08",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 25.2,
+      "score": 25.5,
       "metrics": {
-        "likes": 726
+        "likes": 757
       },
       "skipLlm": true
     },
@@ -3425,6 +3425,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-08T22:25:11.820Z"
       }
+    },
+    {
+      "id": "t9tne4xpqr",
+      "key": "hf:google/magenta-realtime-3",
+      "title": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · audio-to-audio · 411 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T16:20:48.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-08",
+      "category": "multimodal",
+      "categoryLocked": true,
+      "score": 21.8,
+      "metrics": {
+        "likes": 411
+      },
+      "skipLlm": true
     },
     {
       "id": "1r7u86bpsvv",

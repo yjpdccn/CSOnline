@@ -110,7 +110,7 @@
       "day": "2026-12-12",
       "category": "opensource",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Allen Institute 发布 Molmo 3 开源模型，具备 3D 空间理解能力。",
         "category": "opensource",
@@ -133,7 +133,7 @@
       "day": "2026-12-12",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "研究发现 OpenAI、Google 和 Anthropic 依赖少数共享数据供应商。",
         "category": "industry",
@@ -156,7 +156,7 @@
       "day": "2026-12-12",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "AI 制作的粉丝电影缺乏低成本前作的“人类魅力”。",
         "category": "industry",
@@ -394,10 +394,10 @@
       "firstSeenAt": "2026-12-12T12:19:36.484Z",
       "day": "2026-12-12",
       "category": "paper",
-      "score": 34.6,
+      "score": 34.7,
       "metrics": {
-        "points": 708,
-        "comments": 200
+        "points": 734,
+        "comments": 205
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
       "aiAttempts": 2,
@@ -758,8 +758,8 @@
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 502,
-          "comments": 232
+          "points": 513,
+          "comments": 236
         }
       },
       "ai": {
@@ -1262,6 +1262,64 @@
       "dupOf": "2f9jgz3177"
     },
     {
+      "id": "1bzupofxbl",
+      "key": "hn:50859956",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "excerpt": "A lot of enterprises, startups and individuals are building their own version of a software factory. Everyone is re-inventing their own ticket to code system with more or less success.Why doesn’t Anthropic release a software factory subscription? For example a cloud or maybe eve…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-11T22:04:24.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-12",
+      "category": "industry",
+      "score": 23.4,
+      "metrics": {
+        "points": 101,
+        "comments": 136
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50859956",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "用户提问为何 Anthropic 不推出软件工厂订阅服务。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "yxosq2xkxw",
+      "key": "gh:51bodila/awesome-chatgpt-trading",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "excerpt": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Code…",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-11T21:31:11.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 20.3,
+      "metrics": {
+        "stars": 955
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 交易项目 51bodila/awesome-chatgpt-trading 提供量化交易学习与实盘交易功能。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
       "id": "1yxbvc560q4",
       "key": "url:artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -1276,8 +1334,8 @@
       "category": "model",
       "score": 41,
       "metrics": {
-        "points": 502,
-        "comments": 232
+        "points": 513,
+        "comments": 236
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
       "dupOf": "1ajicovyoaa"
@@ -1387,8 +1445,8 @@
       "category": "model",
       "score": 90,
       "metrics": {
-        "points": 1717,
-        "comments": 968
+        "points": 1731,
+        "comments": 981
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
       "alsoOn": [
@@ -1434,8 +1492,8 @@
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 1717,
-          "comments": 968
+          "points": 1731,
+          "comments": 981
         }
       },
       "ai": {
@@ -1574,8 +1632,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 512,
-        "comments": 355
+        "points": 519,
+        "comments": 356
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
       "ai": {

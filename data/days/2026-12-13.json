@@ -2,6 +2,484 @@
   "day": "2026-12-13",
   "items": [
     {
+      "id": "tzu6ub7c6z",
+      "key": "gh:keygraphhq/shannon",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "excerpt": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "lang": "en",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-13T13:05:45.329Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 15,
+      "metrics": {
+        "stars": 53132,
+        "starsToday": 78
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "开源项目 KeygraphHQ/shannon 是一款用于 Web 应用和 API 的 AI 渗透测试工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "21v0yn0h61i",
+      "key": "url:the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "excerpt": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable hum…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-13T11:22:52.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 39.4,
+      "related": [
+        {
+          "id": "7c482my0so",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50870672",
+          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+          "publishedAt": "2026-12-12T22:48:46.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "the-decoder",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-12T22:48:46.000Z",
+        "metrics": {
+          "points": 180,
+          "comments": 103
+        }
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI 发布约150页的扩展黎曼假设证明，数学教授称其如“超人类AI的迷幻梦”。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "1tymtp6a5x4",
+      "key": "url:the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "excerpt": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-13T10:41:16.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "斯坦福研究将管理学理论应用于 AI 代理团队设计，提升问题解决能力。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "ylor4uf4po",
+      "key": "url:36kr.com/p/4110512196355591",
+      "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+      "url": "https://36kr.com/p/4110512196355591",
+      "excerpt": "资源只是手段，而非目标",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T10:30:13.658Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "探讨 AI 费水现象，分析资源消耗背后的原因。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "ubsjnr5heq",
+      "key": "url:36kr.com/p/4110376862140167",
+      "title": "收入造假？融了三轮的AI明星公司黄了",
+      "url": "https://36kr.com/p/4110376862140167",
+      "excerpt": "ARR差10倍，融资告吹。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T08:12:26.915Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AI 明星公司因收入造假被曝，融资失败。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "1n20bggrk",
+      "key": "url:jiqizhixin.com/articles/2026-12-13-6",
+      "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13-6",
+      "excerpt": "两台机器人都把杯子放回了架子。如果只看任务成败，它们各得一分。一台照着人给的步骤做，另一台只收到一句「把杯子收好」。它得自己找杯子、选抓法，发现原定的位置被占，还得换个地方放。同样的一分里，有多少决定是机器人自己作出的？下次架子再被占用，它能用上这次的经验吗？这篇综述从执行任务的机器人出发，看...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T08:09:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "keywords": [
+        "Agent",
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "综述拆解 Agentic Robotics 的自主行动四大能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "1hj1tt8sq03",
+      "key": "url:jiqizhixin.com/articles/2026-12-13-5",
+      "title": "显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13-5",
+      "excerpt": "一台只有 48GB 统一内存的 Mac mini M5 Pro，跑起了总参数量 180B 的 Qwen 3.8 Flash Next！生成速度达到了 56 tokens/s。换成一张 24GB RTX 3090 显卡，搭配 64GB 系统内存和 PCIe 4.0 SSD（Solid-State...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T08:02:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "opensource",
+      "score": 18,
+      "ai": {
+        "summary": "在显存不足时，利用 SSD 和 RTX 3090 成功运行 DeepSeek V4.1 Flash。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "vyexdu6rmd",
+      "key": "url:jiqizhixin.com/articles/2026-12-13-4",
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13-4",
+      "excerpt": "编辑｜山辉OpenAI 怎么跟在 Anthropic 屁股后面发论文？Anthropic 刚公布 abc 猜想、扩展黎曼假设等研究进展，OpenAI 立马一口气发了 12 篇论文，其中不少研究问题都和 Anthropic 的重合。但如果仔细看看 OpenAI 这批论文的内容，会惊奇地发现这和 ...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:57:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 26,
+      "related": [
+        {
+          "id": "268qy79iejj",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4110135068083969",
+          "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+          "publishedAt": "2026-12-13T04:38:32.286Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-13T04:38:32.286Z"
+      },
+      "ai": {
+        "summary": "OpenAI 发布 12 篇论文，部分内容与 Anthropic 重合。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "qu9j3frqt",
+      "key": "url:jiqizhixin.com/articles/2026-12-13-3",
+      "title": "AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13-3",
+      "excerpt": "AI 已经在数学和理论计算机科学里做出了超越人类的进展：证明可以被机器检查，新结果的对错一目了然。可到了实证机器学习（ML）研究，类似的突破迟迟没有出现。缺的不是兴趣，前沿实验室都在追踪自家模型能否自动化 AI 研究，只是大多用的是内部评测；也不全是能力问题。真正的瓶颈在于：ML 研究缺少可信...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:50:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "AI 在机器学习前沿做出专家认可的新发现，全面超越人类最佳方法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "1275b09ihae",
+      "key": "url:36kr.com/p/4110345211397635",
+      "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
+      "url": "https://36kr.com/p/4110345211397635",
+      "excerpt": "禁AI破解密码，反倒帮了黑客？AES之父在内227名顶尖专家联名要求松绑！",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:39:33.474Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "227 名密码学者联名要求 OpenAI 与 Anthropic 放开密码研究。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "1sgj9jjypuv",
+      "key": "url:jiqizhixin.com/articles/2026-12-13-2",
+      "title": "迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13-2",
+      "excerpt": "机器意识，正在从一个哲学问题变成一个可以通过实验研究的科学问题。近日，伦敦大学学院（University College London）汪军院士的研究团队提出 Multimodal Concept Lens（MC-Lens）。借助它，研究者可以追踪模型看图回答问题时，哪些概念更容易从内部读出，...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:36:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "汪军团队提出 MC-Lens，探索多模态 AI 中的类意识机制。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "1qhphxgdbqk",
+      "key": "url:36kr.com/newsflashes/4110235093435911",
+      "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+      "url": "https://36kr.com/newsflashes/4110235093435911",
+      "excerpt": "英国伦敦大学学院日前发布公报说，该校研究人员领衔的一项研究显示，在判读脑肿瘤磁共振影像时，人工智能（AI）与放射科医生协作，可以结合双方优势，提升判断准确性等方面表现。研究还发现，AI独立预测时，即使判断有误，也会给自己的判断打出很高的分数，表示很有把握。参考医生的判断后，AI对错误预测给出的分数明显降低。医生在获得AI辅助后，判断正确时显得更有把握，在判断错误时则更谨慎。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:30:13.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "kl6xshpq8x"
+    },
+    {
+      "id": "213gziwbpay",
+      "key": "url:jiqizhixin.com/articles/2026-12-13",
+      "title": "刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼猜想再迎新证明",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-13",
+      "excerpt": "编辑｜ooc今天，OpenAI 在 GitHub 上一口气公开了 12 篇新的数学研究论文，声称解决了多个长期困扰数学界的重大难题。其中包括现代数论中的 abc 猜想、超越数理论中的 Schanuel 猜想，以及适用于所有数域的扩展黎曼假设。与论文一同公开的，还有具体证明过程，以及部分用于计算...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T07:28:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI 在 GitHub 公开 12 篇数学论文，挑战 abc 猜想等难题。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "kl6xshpq8x",
+      "key": "url:36kr.com/newsflashes/4110169671173894",
+      "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+      "url": "https://36kr.com/newsflashes/4110169671173894",
+      "excerpt": "英国伦敦大学学院日前发布公报说，该校研究人员领衔的一项研究显示，在判读脑肿瘤磁共振影像时，人工智能（AI）与放射科医生协作，可以结合双方优势，提升判断准确性等方面表现。研究还发现，AI独立预测时，即使判断有误，也会给自己的判断打出很高的分数，表示很有把握。参考医生的判断后，AI对错误预测给出的分数明显降低。医生在获得AI辅助后，判断正确时显得更有把握，在判断错误时则更谨慎。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T06:00:39.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "related": [
+        {
+          "id": "1qhphxgdbqk",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4110235093435911",
+          "title": "研究显示人机协作有助提高脑肿瘤影像判读准确性",
+          "publishedAt": "2026-12-13T07:30:13.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash"
+        ],
+        "firstPublishedAt": "2026-12-13T06:00:39.000Z"
+      },
+      "ai": {
+        "summary": "人机协作判读脑肿瘤影像，可提升判断准确性。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "1wnx56hwgs2",
+      "key": "url:36kr.com/newsflashes/4110168638293761",
+      "title": "中国—印尼人工智能应用合作中心启动",
+      "url": "https://36kr.com/newsflashes/4110168638293761",
+      "excerpt": "12月9日，中国—印尼人工智能应用合作中心启动仪式暨生态伙伴会在印度尼西亚雅加达举行。该中心将重点发挥项目合作、产品展示、需求对接、人才培养等功能，推动中国人工智能技术、产品和解决方案与印度尼西亚本地应用场景深度结合。现场还举行了合作签约仪式。中国—东盟信息港股份有限公司、智元创新（上海）科技股份有限公司、印度尼西亚登卡·普拉塔玛有限公司、深圳感音科技有限公司等围绕展示中心重点合作进行签约；中国东信与印度尼西亚维瑞哈布斯·努桑塔拉智能有限公司、印度尼西亚艾孚、中国自变量机器人科技（深圳）有限公司等企业围绕业务合作进行签约。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T05:45:33.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "中国—印尼人工智能应用合作中心启动，推动技术落地。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "268qy79iejj",
+      "key": "url:36kr.com/p/4110135068083969",
+      "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+      "url": "https://36kr.com/p/4110135068083969",
+      "excerpt": "同样攻克数学难题，OpenAI和 Anthropic有什么不同？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T04:38:32.286Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "paper",
+      "score": 18,
+      "dupOf": "vyexdu6rmd"
+    },
+    {
+      "id": "1ubnxrl67fs",
+      "key": "url:36kr.com/p/4110163670681093",
+      "title": "AI开始自己造科研工具了！GPT-6.2啃下诺奖技术几周苦活",
+      "url": "https://36kr.com/p/4110163670681093",
+      "excerpt": "用上人类的科研软件反倒拖慢了AI",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T04:35:31.295Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "GPT-6.2 自动生成科研工具，比人类使用软件效率更高。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:20.147Z"
+      }
+    },
+    {
+      "id": "1wl6f3rlztp",
+      "key": "url:infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T04:00:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "探讨如何通过组织重构实现 AI Native。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
+      "id": "onrtalzbb9",
+      "key": "url:infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-13T03:00:00.000Z",
+      "firstSeenAt": "2026-12-13T13:05:40.481Z",
+      "day": "2026-12-13",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "CircleCI 扩展智能测试能力，加速 AI 驱动开发。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-13T13:06:40.998Z"
+      }
+    },
+    {
       "id": "9phllyl1af",
       "key": "url:36kr.com/newsflashes/4110000491185667",
       "title": "200名专家联名反对AI限制密码学研究",
@@ -149,7 +627,7 @@
       "day": "2026-12-13",
       "category": "opensource",
       "score": 14,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "datasette-auth-atproto 0.1 发布，支持使用 Bluesky 账号登录 Datasette。",
         "category": "opensource",
@@ -182,7 +660,8 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:09.680Z"
-      }
+      },
+      "dupOf": "21v0yn0h61i"
     },
     {
       "id": "fzl3c0fqfb",
@@ -197,10 +676,10 @@
       "firstSeenAt": "2026-12-13T02:49:06.287Z",
       "day": "2026-12-13",
       "category": "industry",
-      "score": 25,
+      "score": 27.4,
       "metrics": {
-        "points": 140,
-        "comments": 117
+        "points": 183,
+        "comments": 154
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
       "dupOf": "1c3u5kth4nu"
@@ -220,7 +699,7 @@
       "day": "2026-12-13",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "谷歌疑似暂停与数据标注初创公司 Mercor 的合作。",
         "category": "industry",
@@ -246,7 +725,7 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "研究人员利用视频游戏成功干扰 AI 执行网络攻击。",
         "category": "agent",
@@ -296,7 +775,7 @@
       "day": "2026-12-13",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "前 OpenAI 和 Anthropic 安全员工呼吁立法限制前沿 AI 开发。",
         "category": "industry",
@@ -318,7 +797,7 @@
       "firstSeenAt": "2026-12-13T02:49:06.287Z",
       "day": "2026-12-13",
       "category": "industry",
-      "score": 38,
+      "score": 40.4,
       "related": [
         {
           "id": "fzl3c0fqfb",
@@ -337,11 +816,11 @@
         ],
         "firstPublishedAt": "2026-12-12T17:27:55.000Z",
         "metrics": {
-          "points": 140,
-          "comments": 117
+          "points": 183,
+          "comments": 154
         }
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "OpenAI 11月营收目标未达标，引发对其增长放缓的担忧。",
         "category": "industry",
@@ -364,7 +843,7 @@
       "day": "2026-12-13",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "OpenAI 环境影响报告引发争议，被指未反映数据中心真实能耗。",
         "category": "industry",
@@ -387,7 +866,7 @@
       "day": "2026-12-13",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "英国 AI 安全监管机构发布首份前沿模型技术指南。",
         "category": "industry",
