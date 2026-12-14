@@ -16,9 +16,9 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 26.7,
+      "score": 26.8,
       "metrics": {
-        "stars": 2736
+        "stars": 2792
       },
       "aiAttempts": 2,
       "ai": {
@@ -430,11 +430,11 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-10",
       "category": "model",
-      "score": 64.9,
+      "score": 65,
       "metrics": {
         "points": 755,
         "comments": 108,
-        "stars": 3116
+        "stars": 3177
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
       "alsoOn": [
@@ -638,6 +638,27 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:23:27.649Z"
+      },
+      "related": [
+        {
+          "id": "blgvsw5l2e",
+          "sourceId": "github-trending",
+          "sourceName": "GitHub Trending",
+          "url": "https://github.com/openai/skills",
+          "title": "openai/skills",
+          "publishedAt": "2026-12-14T11:02:59.396Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "github-trending"
+        ],
+        "firstPublishedAt": "2026-12-10T11:17:25.824Z",
+        "metrics": {
+          "stars": 29623,
+          "starsToday": 213
+        }
       }
     },
     {
@@ -2858,9 +2879,9 @@
       "day": "2026-12-10",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.8,
+      "score": 22,
       "metrics": {
-        "stars": 1247
+        "stars": 1277
       },
       "aiAttempts": 1,
       "ai": {
@@ -2869,6 +2890,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:23:27.649Z"
       }
+    },
+    {
+      "id": "1wc1r1qrvxa",
+      "key": "hf:thinkingmachines/inkling-2-mini-base",
+      "title": "thinkingmachines/Inkling-2-Mini-Base",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 图文理解 · 317 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-09T21:59:57.000Z",
+      "firstSeenAt": "2026-12-14T11:02:52.801Z",
+      "day": "2026-12-10",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 26.3,
+      "metrics": {
+        "likes": 317
+      },
+      "skipLlm": true
     },
     {
       "id": "lq94ww5r6h",
@@ -3460,9 +3502,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.1,
+      "score": 21.2,
       "metrics": {
-        "stars": 1090
+        "stars": 1124
       },
       "dupOf": "1hh3pn1m4i6"
     },
@@ -3522,7 +3564,7 @@
       "firstSeenAt": "2026-12-10T11:17:19.926Z",
       "day": "2026-12-10",
       "category": "multimodal",
-      "score": 108,
+      "score": 108.5,
       "related": [
         {
           "id": "gtyj3u2hm5",
@@ -3576,8 +3618,8 @@
         "metrics": {
           "points": 755,
           "comments": 108,
-          "stars": 3116,
-          "upvotes": 71
+          "stars": 3177,
+          "upvotes": 75
         }
       }
     }
