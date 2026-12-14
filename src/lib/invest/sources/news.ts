@@ -49,14 +49,26 @@ interface WscnResponse {
   };
 }
 
-/** 华尔街见闻 7x24: a channel's live feed, paged by cursor; `minScore` 2 keeps the items it marks important. */
+/** 华尔街见闻's API can take 15 s or more before it answers a page. */
+const WSCN_TIMEOUT_MS = 30_000;
+
+/**
+ * 华尔街见闻 7x24: a channel's live feed, paged by cursor; `minScore` 2 keeps the items it marks important.
+ * Pages run newest first, so when a later page fails the ones already read are kept.
+ */
 export async function fetchWscn(source: InvestSource): Promise<RawFinanceItem[]> {
   const pages = Number(source.options?.pages ?? 1);
   const minScore = Number(source.options?.minScore ?? 1);
   const out: RawFinanceItem[] = [];
   let cursor: string | undefined;
   for (let page = 0; page < pages; page++) {
-    const body = await fetchJson<WscnResponse>(cursor ? `${source.url}&cursor=${cursor}` : source.url);
+    let body: WscnResponse;
+    try {
+      body = await fetchJson<WscnResponse>(cursor ? `${source.url}&cursor=${cursor}` : source.url, { timeoutMs: WSCN_TIMEOUT_MS });
+    } catch (err) {
+      if (page === 0) throw err;
+      break;
+    }
     const items = body.data?.items ?? [];
     if (!items.length) break;
     for (const item of items) {

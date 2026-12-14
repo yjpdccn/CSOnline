@@ -1,4 +1,5 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { INVEST_SOURCES } from "@/config/invest-news";
 import { parseFomcCalendar, selectCalendarEvents, type WscnCalendarItem } from "@/lib/invest/sources/calendar";
 import { parseFeePage, parseLimit, parseMobileNav, parseNavHistory, parseProfilePage } from "@/lib/invest/sources/funds";
 import {
@@ -10,7 +11,7 @@ import {
   parseTencentKlines,
   parseTreasuryRealYields,
 } from "@/lib/invest/sources/market";
-import { clsSign, parseNbsList, splitFlash } from "@/lib/invest/sources/news";
+import { clsSign, fetchWscn, parseNbsList, splitFlash } from "@/lib/invest/sources/news";
 
 describe("market sources", () => {
   it("reads 东方财富 daily closes", () => {
@@ -154,6 +155,28 @@ describe("news sources", () => {
     );
     expect(long.title).toBe("央行今日开展1150亿元7天期逆回购操作，操作利率1.40%，与此前持平");
     expect(long.excerpt).toContain("净投放");
+  });
+
+  describe("华尔街见闻 pages", () => {
+    afterEach(() => vi.unstubAllGlobals());
+    const source = INVEST_SOURCES.find((s) => s.id === "wscn-global")!;
+    const page = (ids: number[], next?: string) =>
+      new Response(JSON.stringify({ data: { items: ids.map((id) => ({ id, title: `快讯 ${id}`, display_time: 1_797_000_000 + id, score: 2 })), next_cursor: next } }), { status: 200 });
+
+    it("keeps the pages read before a later page times out", async () => {
+      const fetchMock = vi.fn(async (url: string | URL | Request) => {
+        if (!String(url).includes("cursor=")) return page([1, 2], "c2");
+        throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+      });
+      vi.stubGlobal("fetch", fetchMock);
+      expect((await fetchWscn(source)).map((i) => i.key)).toEqual(["wscn:1", "wscn:2"]);
+      expect(fetchMock).toHaveBeenCalledTimes(3);
+    });
+
+    it("still fails when the first page does", async () => {
+      vi.stubGlobal("fetch", vi.fn(async () => new Response("forbidden", { status: 403 })));
+      await expect(fetchWscn(source)).rejects.toThrow("HTTP 403");
+    });
   });
 
   it("signs 财联社 requests as its web app does", () => {
