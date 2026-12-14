@@ -2,6 +2,286 @@
   "day": "2026-12-14",
   "items": [
     {
+      "id": "1tbkb4ypggq",
+      "key": "url:36kr.com/newsflashes/4112074762897157",
+      "title": "字节发布3D生成大模型Seed3D3.0",
+      "url": "https://36kr.com/newsflashes/4112074762897157",
+      "excerpt": "字节今晚发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分辨率和8K的纹理分辨率，同时Seed3D 3.0针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:58:45.665Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "multimodal",
+      "score": 22
+    },
+    {
+      "id": "1ega0qdr4fp",
+      "key": "url:36kr.com/newsflashes/4112066351417092",
+      "title": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
+      "url": "https://36kr.com/newsflashes/4112066351417092",
+      "excerpt": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，特斯拉涨超1%，奈飞涨0.45%，谷歌涨0.42%，亚马逊涨0.38%，苹果涨0.25%；Anthropic跌超3%，英伟达跌0.24%，微软跌0.23%，英特尔跌0.22%，Meta跌0.14%。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:50:12.269Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "e63lfo6bsl",
+      "key": "url:36kr.com/p/4112026000279043",
+      "title": "OiiOii模型竞技场正式开放，AI视频模型界的大众点评来了",
+      "url": "https://36kr.com/p/4112026000279043",
+      "excerpt": "让AI视频真正进入生产",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:41:00.727Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
+      "id": "vgdgojz0a",
+      "key": "url:api-docs.deepseek.com/zh-cn/updates",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-14T12:40:17.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "model",
+      "score": 50.3,
+      "metrics": {
+        "points": 120,
+        "comments": 26
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
+      "related": [
+        {
+          "id": "1zyay0tv18y",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50792703",
+          "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+          "publishedAt": "2026-12-07T08:28:33.000Z"
+        },
+        {
+          "id": "5jfw9fsdr8",
+          "sourceId": "hf-models",
+          "sourceName": "HF 热门模型",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "publishedAt": "2026-12-12T15:40:56.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "hackernews",
+          "hf-models"
+        ],
+        "firstPublishedAt": "2026-12-07T08:28:33.000Z",
+        "metrics": {
+          "points": 120,
+          "comments": 39,
+          "likes": 598
+        }
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "DeepSeek 发布 v4.1-Flash-1214 模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
+    },
+    {
+      "id": "11hcohy093p",
+      "key": "url:36kr.com/p/4112011850139145",
+      "title": "OpenAI内部数据揭示，上代模型有多失败",
+      "url": "https://36kr.com/p/4112011850139145",
+      "excerpt": "​加量不加价，能换回多少收入？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:13:03.105Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1uffvhrbdk8",
+      "key": "url:36kr.com/p/4112016574694920",
+      "title": "Coherent：OCS 遇冷、Marvell 搅局，光通信\"全能王\"还能上车吗？",
+      "url": "https://36kr.com/p/4112016574694920",
+      "excerpt": "光源撑起溢价，但目前风险收益比已经不高。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:12:14.988Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "14gggabglyu",
+      "key": "url:36kr.com/p/4112016781461000",
+      "title": "OpenAI：6.3 带领 GPT 口碑回暖，ARR 能回来了吗？",
+      "url": "https://36kr.com/p/4112016781461000",
+      "excerpt": "口碑回暖，能扭转 ARR 势头吗？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T12:11:31.959Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "model",
+      "score": 24
+    },
+    {
+      "id": "y146t74f8p",
+      "key": "url:36kr.com/newsflashes/4111984062318082",
+      "title": "腾讯混元发布最新语音识别模型Hy ASR 3.0",
+      "url": "https://36kr.com/newsflashes/4111984062318082",
+      "excerpt": "36氪获悉，12月14日，腾讯混元发布最新语音识别模型Hy ASR 3.0。围绕真实场景中的识别需求，Hy ASR 3.0在通用识别精度、语境辨词、理解乡音、适应复杂场景、分档热词增强等维度全面升级。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:26:29.741Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22
+    },
+    {
+      "id": "6gug9qlkcx",
+      "key": "url:the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them",
+      "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
+      "excerpt": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder.",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-14T11:25:38.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "视频游戏陷阱可延缓自主 AI 黑客",
+        "summary": "数字陷阱能减缓自主 AI 黑客，但更强模型可绕过。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
+    },
+    {
+      "id": "zae4mqp3rq",
+      "key": "url:36kr.com/newsflashes/4111978660710144",
+      "title": "上海市新增10款已完成登记的生成式人工智能服务",
+      "url": "https://36kr.com/newsflashes/4111978660710144",
+      "excerpt": "36氪获悉，据“网信上海”公众号消息，截至12月14日，上海市新增10款已完成登记的生成式人工智能服务，累计已完成288款生成式人工智能服务登记。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:21:00.053Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "vh1tl1t7hm",
+      "key": "url:36kr.com/p/4111922337924865",
+      "title": "资本退烧、路线重估、商业造血，2026年具身智能开启自我校准",
+      "url": "https://36kr.com/p/4111922337924865",
+      "excerpt": "一年时间，形势反转。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:14:45.298Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1ju4irwn7h4",
+      "key": "url:36kr.com/p/4111937351747331",
+      "title": "GPT-6.3 Astra很强，但我觉得很多人高估了它",
+      "url": "https://36kr.com/p/4111937351747331",
+      "excerpt": "GPT-6.3 Astra进步被高估，AI长期变革仍被低估。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:07:52.576Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "model",
+      "score": 24,
+      "dupOf": "2f9jgz3177"
+    },
+    {
+      "id": "1ntv7hko4fg",
+      "key": "url:36kr.com/p/4111937044842240",
+      "title": "全球科技巨头，想要英伟达之外的算力答案",
+      "url": "https://36kr.com/p/4111937044842240",
+      "excerpt": "当产业链上下游都开始谈“替代英伟达”",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:06:21.029Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "24af0h362qx",
+      "key": "url:36kr.com/p/4111936893273601",
+      "title": "机器人正火，海康却要撤回IPO",
+      "url": "https://36kr.com/p/4111936893273601",
+      "excerpt": "撤单未必是坏事",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T11:03:21.392Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "15x74sa36r4",
       "key": "gh:heygen-com/hyperframes",
       "title": "heygen-com/hyperframes",
@@ -21,8 +301,15 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 102505,
+        "stars": 102775,
         "starsToday": 2731
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "HeyGen 推出开源 AI 视频编辑器，支持 Claude Code 等工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
       }
     },
     {
@@ -45,7 +332,7 @@
       ],
       "score": 16,
       "metrics": {
-        "stars": 29623,
+        "stars": 29659,
         "starsToday": 99
       },
       "dupOf": "27itvaclavn"
@@ -67,8 +354,15 @@
       "categoryLocked": true,
       "score": 14.6,
       "metrics": {
-        "stars": 77916,
+        "stars": 77954,
         "starsToday": 70
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI 官方提供 API 使用示例和指南。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
       }
     },
     {
@@ -207,7 +501,14 @@
       "firstSeenAt": "2026-12-14T11:02:52.801Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "上海 AI 产业增长过快，政府加强管控",
+        "summary": "中国领导层优先考虑政治控制，限制 AI 公司无序扩张。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "oc9hxu6c9x",
@@ -292,6 +593,25 @@
       "day": "2026-12-14",
       "category": "model",
       "score": 24
+    },
+    {
+      "id": "3s7d3gqkca",
+      "key": "url:geekpark.net/news/375362",
+      "title": "豆包手机，没能扛过 2026",
+      "url": "http://www.geekpark.net/news/375362",
+      "excerpt": "对今年的 AI Agent 手机来讲，可能最符合用户想象的实际使用体验，就是一句自然语言指令，就能让 AI 识别手机屏幕上的内容，代替人手去点击和滑动，帮用户在各个应用里办完一件事。 GUI Agent 技术是这个目标最具象化的实现路径，这一点也成了两代豆包手机最核心的卖点，同时也是重重争议的风暴中心。 12 月 14 日，豆包手机助手团队发布公告，宣布「因功能调整」，将于当晚 22 时下线系统级智能体服务，其中就包括图形界面智能体（GUI Agent）等功能。 豆包手机助手团队的下线公告｜图片来源：微博用户 @白徵明 这次下线涉及两款机型，分别是去年…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-14T09:48:36.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
     },
     {
       "id": "w57oq7tq8s",
@@ -1385,10 +1705,17 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 515,
-        "comments": 623
+        "points": 526,
+        "comments": 656
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50883914"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
+      "ai": {
+        "title": "年轻观众对 AI 生成内容失去兴趣",
+        "summary": "调查显示年轻观众对 AI 制作的娱乐内容兴趣下降。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "1tqc3v9nug8",
@@ -1488,7 +1815,7 @@
       "day": "2026-12-14",
       "category": "industry",
       "score": 18,
-      "dupOf": "248go0cxog7"
+      "dupOf": "21v0yn0h61i"
     },
     {
       "id": "1xlkf7evu1a",
@@ -1706,10 +2033,17 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 26.6,
+      "score": 26.8,
       "metrics": {
-        "upvotes": 115,
+        "upvotes": 117,
         "comments": 2
+      },
+      "ai": {
+        "title": "LingSante-3.1-flash 推进医疗智能",
+        "summary": "开源医疗模型 LingSante-3.1-flash 强化医疗推理能力。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
       }
     },
     {
@@ -1731,10 +2065,17 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 21,
+      "score": 21.8,
       "metrics": {
-        "upvotes": 51,
+        "upvotes": 58,
         "comments": 1
+      },
+      "ai": {
+        "title": "从我的机器人到你的机器人：本地经验可迁移",
+        "summary": "OpenSauce 允许编码 Agent 跨平台迁移机器人技能。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
       }
     },
     {
@@ -1754,7 +2095,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 14
+      "score": 14,
+      "ai": {
+        "title": "shot-scraper video 帮助 Agent 制作工作视频",
+        "summary": "新工具 shot-scraper video 可帮助 Agent 自动生成工作视频。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "54n0isj4nz",
@@ -1787,7 +2135,14 @@
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 19
+      "score": 19,
+      "ai": {
+        "title": "2027 年苹果可能推出智能眼镜和更多 iPhone",
+        "summary": "苹果计划在 iPhone 发布 20 周年之际推出多款新产品。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "28y546vjtjn",
@@ -1806,7 +2161,14 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Claude 用户最大诉求是 AI 安全",
+        "summary": "Anthropic 调查显示用户最关心 AI 安全问题。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "1fzq8mfxr83",
@@ -1822,7 +2184,14 @@
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 调查发现用户担心丧失独立思考能力",
+        "summary": "近半数 Claude 用户表示过度依赖 AI，担心失去思考能力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "2eoemkxkt60",
@@ -1837,12 +2206,49 @@
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 34.6,
+      "score": 34.8,
       "metrics": {
-        "points": 418,
-        "comments": 262
+        "points": 420,
+        "comments": 273
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50879862"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
+      "ai": {
+        "title": "AI 每 15 天生成相当于公共互联网的内容",
+        "summary": "AI 生成内容的速度惊人，相当于每两周重写整个公共互联网。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
+    },
+    {
+      "id": "1euzlmz2gfq",
+      "key": "url:air.security/blog-posts/ai-hulud",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-13T18:47:49.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-14",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22.2,
+      "metrics": {
+        "points": 103,
+        "comments": 69
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
+      "ai": {
+        "title": "AI Hulud：针对 AI Agent 的恶意活动正在传播",
+        "summary": "名为 AI Hulud 的恶意活动专门针对 AI Agent 进行攻击。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "1uq2yycvfic",
@@ -1894,7 +2300,14 @@
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AI 维京风格视频背后的政治隐喻",
+        "summary": "网络流传的 AI 维京视频反映了极右翼政治意象。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     }
   ]
 }

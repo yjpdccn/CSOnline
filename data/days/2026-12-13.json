@@ -14,11 +14,18 @@
       "publishedAt": "2026-12-13T15:08:42.000Z",
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-13",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Nvidia Nanolize 使用 AI Agent 重构代码库",
+        "summary": "Nvidia 研究利用 AI Agent 重构代码库，减少 45-59% 代码量。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "b6mpmdk8vj",
@@ -101,16 +108,23 @@
       "publishedAt": "2026-12-13T14:26:20.000Z",
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-13",
-      "category": "model",
+      "category": "opensource",
       "keywords": [
         "开源模型"
       ],
-      "score": 34.7,
+      "score": 29,
       "metrics": {
-        "points": 303,
-        "comments": 42
+        "points": 313,
+        "comments": 43
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50876782"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50876782",
+      "ai": {
+        "title": "开源模型确定性 BitTorrent Infohash",
+        "summary": "为开源模型提供确定性 BitTorrent Infohash。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "5n21gnpudu",
@@ -143,12 +157,12 @@
       "day": "2026-12-13",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 15.2,
+      "score": 27.7,
       "metrics": {
-        "stars": 53752,
-        "starsToday": 83
+        "stars": 53797,
+        "starsToday": 672
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "开源项目 KeygraphHQ/shannon 是一款用于 Web 应用和 API 的 AI 渗透测试工具。",
         "category": "opensource",
@@ -170,7 +184,7 @@
       "firstSeenAt": "2026-12-13T13:05:40.481Z",
       "day": "2026-12-13",
       "category": "paper",
-      "score": 39.4,
+      "score": 47.4,
       "related": [
         {
           "id": "7c482my0so",
@@ -179,13 +193,22 @@
           "url": "https://news.ycombinator.com/item?id=50870672",
           "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
           "publishedAt": "2026-12-12T22:48:46.000Z"
+        },
+        {
+          "id": "je2o9h2yli",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4111321727190793",
+          "title": "震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完",
+          "publishedAt": "2026-12-14T00:47:08.420Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "the-decoder",
-          "hackernews"
+          "hackernews",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-12T22:48:46.000Z",
         "metrics": {
@@ -195,10 +218,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "OpenAI 发布约150页的扩展黎曼假设证明，数学教授称其如“超人类AI的迷幻梦”。",
+        "title": "数学教授称 OpenAI 证明黎曼猜想是 AI 幻觉",
+        "summary": "OpenAI 发布的黎曼猜想证明被教授称为 AI 幻觉。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-13T13:06:20.147Z"
+        "at": "2026-12-14T13:04:52.746Z"
       }
     },
     {
@@ -816,18 +840,10 @@
           "url": "https://www.jiqizhixin.com/articles/2026-12-13",
           "title": "刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼猜想再迎新证明",
           "publishedAt": "2026-12-13T07:28:00.000Z"
-        },
-        {
-          "id": "je2o9h2yli",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4111321727190793",
-          "title": "震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完",
-          "publishedAt": "2026-12-14T00:47:08.420Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 3,
         "sources": [
           "36kr-ai",
           "qbitai",
@@ -947,12 +963,19 @@
       "keywords": [
         "Agent"
       ],
-      "score": 34.6,
+      "score": 34.8,
       "metrics": {
-        "points": 623,
-        "comments": 199
+        "points": 643,
+        "comments": 211
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50869724"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
+      "ai": {
+        "title": "AI Agent 破解 HDMI HDCP 2.x 加密",
+        "summary": "AI Agent 利用 303 台显示器密钥破解 HDMI 加密。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-14T13:04:52.746Z"
+      }
     },
     {
       "id": "fzl3c0fqfb",
@@ -967,10 +990,10 @@
       "firstSeenAt": "2026-12-13T02:49:06.287Z",
       "day": "2026-12-13",
       "category": "industry",
-      "score": 28.6,
+      "score": 28.7,
       "metrics": {
-        "points": 210,
-        "comments": 173
+        "points": 212,
+        "comments": 174
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50869544",
       "dupOf": "1c3u5kth4nu"
@@ -1088,7 +1111,7 @@
       "firstSeenAt": "2026-12-13T02:49:06.287Z",
       "day": "2026-12-13",
       "category": "industry",
-      "score": 41.6,
+      "score": 41.7,
       "related": [
         {
           "id": "fzl3c0fqfb",
@@ -1107,8 +1130,8 @@
         ],
         "firstPublishedAt": "2026-12-12T17:27:55.000Z",
         "metrics": {
-          "points": 210,
-          "comments": 173
+          "points": 212,
+          "comments": 174
         }
       },
       "aiAttempts": 2,

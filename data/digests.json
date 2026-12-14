@@ -1788,37 +1788,39 @@
   },
   "2026-12-14": {
     "day": "2026-12-14",
-    "generatedAt": "2026-12-14T11:05:01.314Z",
-    "itemCount": 106,
-    "mode": "fallback",
-    "overview": "过去 24 小时共收录 106 条 AI 资讯：产品与行业 68 条、Agent 与工具 11 条、模型发布 9 条、多模态与视频 9 条、论文 5 条、开源项目 4 条。以下为按重要性排序的前 5 条。",
+    "generatedAt": "2026-12-14T13:06:08.116Z",
+    "itemCount": 120,
+    "mode": "ai",
+    "model": "glm-4.7-flash",
+    "overview": "微软、字节等发布轻量化VLA与3D生成模型，DHH力挺开源。",
     "points": [
       {
-        "text": "【多模态】仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材",
+        "text": "微软亚研推出仅2.4B参数的CogACT2，用静态图像训练机器人。",
         "refs": [
           "1eu20qru33f"
         ]
       },
       {
-        "text": "【行业】细节更清晰，生成更可控｜Seed3D 3.0 正式发布",
+        "text": "字节Seed3D 3.0发布，支持4K几何与8K纹理，生成更可控。",
         "refs": [
-          "1o4ftkjg9ch"
+          "1o4ftkjg9ch",
+          "1tbkb4ypggq"
         ]
       },
       {
-        "text": "【模型】DHH 开扒微信、支付宝为什么“太糟糕”，力挺开源模型并质问Dario、Altman：你们在怕什么？",
+        "text": "腾讯混元发布Hy ASR 3.0，提升通用识别精度与乡音适应能力。",
+        "refs": [
+          "y146t74f8p"
+        ]
+      },
+      {
+        "text": "DHH力挺开源模型，质问OpenAI等巨头是否在害怕什么。",
         "refs": [
           "cocpwhrqwh"
         ]
       },
       {
-        "text": "【行业】Young viewers are losing interest in AI-made content",
-        "refs": [
-          "24gjelv15ak"
-        ]
-      },
-      {
-        "text": "【行业】从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+        "text": "光鉴科技发布Nova第一人称具身数据系统，解决机器人本体数据需求。",
         "refs": [
           "2b6g0xdmq3u"
         ]

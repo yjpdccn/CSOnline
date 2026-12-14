@@ -2,6 +2,28 @@
   "day": "2026-12-12",
   "items": [
     {
+      "id": "5jfw9fsdr8",
+      "key": "hf:deepseek-ai/deepseek-v4.1-flash-1214",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "excerpt": "Hugging Face 趋势榜第 5 名 · 图文理解 · 598 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-12T15:40:56.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-12",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 30,
+      "metrics": {
+        "likes": 598
+      },
+      "skipLlm": true,
+      "dupOf": "vgdgojz0a"
+    },
+    {
       "id": "oketha4i49",
       "key": "url:jiqizhixin.com/articles/2026-12-12-12",
       "title": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
@@ -396,7 +418,7 @@
       "category": "paper",
       "score": 34.8,
       "metrics": {
-        "points": 776,
+        "points": 777,
         "comments": 217
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
@@ -1323,7 +1345,7 @@
       "categoryLocked": true,
       "score": 19.8,
       "metrics": {
-        "stars": 865
+        "stars": 869
       }
     },
     {
@@ -1391,7 +1413,7 @@
       ],
       "score": 20.7,
       "metrics": {
-        "stars": 1022
+        "stars": 1027
       },
       "aiAttempts": 1,
       "ai": {
@@ -1527,8 +1549,8 @@
       "category": "model",
       "score": 90,
       "metrics": {
-        "points": 1759,
-        "comments": 998
+        "points": 1760,
+        "comments": 999
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
       "alsoOn": [
@@ -1618,10 +1640,18 @@
           "url": "https://www.jiqizhixin.com/articles/2026-12-14-19",
           "title": "周末刷屏的GPT-6.3 Astra ，原来这么离谱",
           "publishedAt": "2026-12-14T10:27:00.000Z"
+        },
+        {
+          "id": "1ju4irwn7h4",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4111937351747331",
+          "title": "GPT-6.3 Astra很强，但我觉得很多人高估了它",
+          "publishedAt": "2026-12-14T11:07:52.576Z"
         }
       ],
       "story": {
-        "reports": 12,
+        "reports": 13,
         "sources": [
           "openai",
           "hackernews",
@@ -1633,8 +1663,8 @@
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 1759,
-          "comments": 998
+          "points": 1760,
+          "comments": 999
         }
       },
       "ai": {
@@ -1701,7 +1731,7 @@
       "category": "paper",
       "score": 26.6,
       "metrics": {
-        "points": 227,
+        "points": 228,
         "comments": 43
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
@@ -1774,7 +1804,7 @@
       "score": 36,
       "metrics": {
         "points": 525,
-        "comments": 361
+        "comments": 362
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
       "ai": {

@@ -206,7 +206,7 @@
       "firstSeenAt": "2026-12-08T22:20:57.546Z",
       "day": "2026-12-08",
       "category": "multimodal",
-      "score": 65.2,
+      "score": 65.3,
       "related": [
         {
           "id": "1mgnfhsj1gm",
@@ -251,7 +251,7 @@
         ],
         "firstPublishedAt": "2026-12-08T14:20:38.000Z",
         "metrics": {
-          "stars": 1124
+          "stars": 1129
         }
       },
       "ai": {
@@ -789,9 +789,9 @@
       "day": "2026-12-08",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.3,
+      "score": 22.5,
       "metrics": {
-        "stars": 1342
+        "stars": 1393
       }
     },
     {
@@ -879,7 +879,7 @@
       "categoryLocked": true,
       "score": 28,
       "metrics": {
-        "stars": 4545
+        "stars": 4548
       }
     },
     {
@@ -1394,9 +1394,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 20.4,
+      "score": 20.7,
       "metrics": {
-        "stars": 976
+        "stars": 1015
       }
     },
     {
@@ -3164,7 +3164,7 @@
       "categoryLocked": true,
       "score": 28.3,
       "metrics": {
-        "likes": 447
+        "likes": 451
       },
       "skipLlm": true,
       "dupOf": "z6ljgu7814"
@@ -3451,6 +3451,29 @@
       }
     },
     {
+      "id": "22ycrs0db19",
+      "key": "gh:papapitufo/atlas",
+      "title": "papapitufo/atlas",
+      "url": "https://github.com/papapitufo/atlas",
+      "excerpt": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-07T16:42:54.000Z",
+      "firstSeenAt": "2026-12-14T13:04:10.260Z",
+      "day": "2026-12-08",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 19.4,
+      "metrics": {
+        "stars": 797
+      }
+    },
+    {
       "id": "t9tne4xpqr",
       "key": "hf:google/magenta-realtime-3",
       "title": "google/magenta-realtime-3",
@@ -3465,9 +3488,9 @@
       "day": "2026-12-08",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 22.6,
+      "score": 22.7,
       "metrics": {
-        "likes": 471
+        "likes": 479
       },
       "skipLlm": true
     },
