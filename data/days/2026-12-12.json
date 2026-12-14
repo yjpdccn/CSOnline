@@ -394,10 +394,10 @@
       "firstSeenAt": "2026-12-12T12:19:36.484Z",
       "day": "2026-12-12",
       "category": "paper",
-      "score": 34.7,
+      "score": 34.8,
       "metrics": {
-        "points": 734,
-        "comments": 205
+        "points": 766,
+        "comments": 213
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
       "aiAttempts": 2,
@@ -704,7 +704,7 @@
       "firstSeenAt": "2026-12-12T12:19:36.484Z",
       "day": "2026-12-12",
       "category": "model",
-      "score": 77,
+      "score": 77.1,
       "related": [
         {
           "id": "16a5606hg9k",
@@ -745,21 +745,30 @@
           "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
           "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
           "publishedAt": "2026-12-12T18:41:18.000Z"
+        },
+        {
+          "id": "54n0isj4nz",
+          "sourceId": "simonw",
+          "sourceName": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "publishedAt": "2026-12-13T22:16:51.000Z"
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 7,
         "sources": [
           "jiqizhixin",
           "verge-ai",
           "the-decoder",
           "hackernews",
-          "36kr-flash"
+          "36kr-flash",
+          "simonw"
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 513,
-          "comments": 236
+          "points": 521,
+          "comments": 242
         }
       },
       "ai": {
@@ -811,6 +820,39 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:41.511Z"
+      },
+      "related": [
+        {
+          "id": "1lejkhskkm5",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516815.html",
+          "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+          "publishedAt": "2026-12-13T04:00:17.000Z"
+        },
+        {
+          "id": "e2qdj9gfyj",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516849.html",
+          "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+          "publishedAt": "2026-12-13T06:52:53.000Z"
+        },
+        {
+          "id": "264w0u2633s",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516805.html",
+          "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+          "publishedAt": "2026-12-13T14:35:32.000Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-12T04:21:43.000Z"
       }
     },
     {
@@ -1058,6 +1100,26 @@
       }
     },
     {
+      "id": "1iigddc0j35",
+      "key": "url:eraofai.org/",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "firstSeenAt": "2026-12-14T02:27:46.577Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "score": 21.3,
+      "metrics": {
+        "points": 100,
+        "comments": 42
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50861666"
+    },
+    {
       "id": "10zki5og1mu",
       "key": "url:36kr.com/p/4108462954857988",
       "title": "谷歌AlphaFold新模型发布！诺奖得主研究50年的酵母，成了AI考场",
@@ -1245,6 +1307,26 @@
       "dupOf": "1q5r6kz3kz2"
     },
     {
+      "id": "a0qtbdrkp",
+      "key": "gh:shintokosei/opusetta",
+      "title": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "excerpt": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-11T22:53:47.000Z",
+      "firstSeenAt": "2026-12-14T02:27:46.577Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.5,
+      "metrics": {
+        "stars": 815
+      }
+    },
+    {
       "id": "fco52z6gcs",
       "key": "url:simonwillison.net/2026/Dec/11/gpt-63-astra",
       "title": "GPT-6.3 Astra",
@@ -1275,10 +1357,10 @@
       "firstSeenAt": "2026-12-13T13:05:40.481Z",
       "day": "2026-12-12",
       "category": "industry",
-      "score": 23.4,
+      "score": 23.6,
       "metrics": {
-        "points": 101,
-        "comments": 136
+        "points": 104,
+        "comments": 141
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50859956",
       "aiAttempts": 1,
@@ -1307,9 +1389,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.3,
+      "score": 20.5,
       "metrics": {
-        "stars": 956
+        "stars": 995
       },
       "aiAttempts": 1,
       "ai": {
@@ -1332,10 +1414,10 @@
       "firstSeenAt": "2026-12-12T04:08:36.808Z",
       "day": "2026-12-12",
       "category": "model",
-      "score": 41,
+      "score": 41.1,
       "metrics": {
-        "points": 513,
-        "comments": 236
+        "points": 521,
+        "comments": 242
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
       "dupOf": "1ajicovyoaa"
@@ -1445,8 +1527,8 @@
       "category": "model",
       "score": 90,
       "metrics": {
-        "points": 1731,
-        "comments": 984
+        "points": 1745,
+        "comments": 995
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
       "alsoOn": [
@@ -1480,20 +1562,46 @@
           "url": "https://36kr.com/p/4108553687549700",
           "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
           "publishedAt": "2026-12-12T01:28:56.131Z"
+        },
+        {
+          "id": "1emymck4fex",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516739.html",
+          "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+          "publishedAt": "2026-12-13T03:52:06.000Z"
+        },
+        {
+          "id": "1586m994f26",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "publishedAt": "2026-12-13T14:35:39.000Z"
+        },
+        {
+          "id": "1cda2pwkk0u",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4110418052798080",
+          "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+          "publishedAt": "2026-12-14T02:03:35.029Z"
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 8,
         "sources": [
           "openai",
           "hackernews",
           "simonw",
-          "36kr-ai"
+          "36kr-ai",
+          "qbitai",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 1731,
-          "comments": 984
+          "points": 1745,
+          "comments": 995
         }
       },
       "ai": {
@@ -1560,8 +1668,8 @@
       "category": "paper",
       "score": 26.5,
       "metrics": {
-        "points": 223,
-        "comments": 42
+        "points": 224,
+        "comments": 43
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
       "ai": {
@@ -1632,8 +1740,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 519,
-        "comments": 356
+        "points": 524,
+        "comments": 361
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
       "ai": {

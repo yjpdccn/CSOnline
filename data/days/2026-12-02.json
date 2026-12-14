@@ -1472,16 +1472,8 @@
       "firstSeenAt": "2026-12-03T13:18:39.157Z",
       "day": "2026-12-02",
       "category": "model",
-      "score": 52,
+      "score": 44,
       "related": [
-        {
-          "id": "28yxy033mz3",
-          "sourceId": "geekpark",
-          "sourceName": "极客公园",
-          "url": "http://www.geekpark.net/news/374703",
-          "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
-          "publishedAt": "2026-11-30T14:10:44.000Z"
-        },
         {
           "id": "1afad73dldd",
           "sourceId": "leiphone",
@@ -1500,13 +1492,12 @@
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 3,
         "sources": [
           "mistral",
-          "geekpark",
           "leiphone"
         ],
-        "firstPublishedAt": "2026-11-30T14:10:44.000Z"
+        "firstPublishedAt": "2026-12-01T02:43:00.000Z"
       },
       "ai": {
         "title": "GLM-5.4 上线 Mistral Cloud",

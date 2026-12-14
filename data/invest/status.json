@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T13:15:20.440Z",
+  "generatedAt": "2026-12-14T02:27:46.577Z",
   "since": "2026-10-31T06:03:03.162Z",
   "page": "https://yjpdccn.github.io/CSOnline/invest/",
   "ok": true,
@@ -8,7 +8,7 @@
     "indices": {
       "label": "指数行情",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "ndx",
@@ -37,7 +37,7 @@
         {
           "key": "a500",
           "name": "中证A500",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -45,7 +45,7 @@
         {
           "key": "csi300",
           "name": "沪深300",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -61,7 +61,7 @@
         {
           "key": "divlowvol",
           "name": "中证红利低波动",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -71,7 +71,7 @@
     "gold": {
       "label": "黄金",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "gold",
@@ -84,7 +84,7 @@
         {
           "key": "xau",
           "name": "现货黄金",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -92,7 +92,7 @@
         {
           "key": "shau",
           "name": "上海金",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -102,12 +102,12 @@
     "macro": {
       "label": "利率与汇率",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "cnbond",
           "name": "中国10年期国债收益率",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -115,7 +115,7 @@
         {
           "key": "dxy",
           "name": "美元指数",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -123,7 +123,7 @@
         {
           "key": "us10y",
           "name": "美债10年期收益率",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -139,7 +139,7 @@
         {
           "key": "usdcnh",
           "name": "美元/离岸人民币",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -149,12 +149,12 @@
     "etf": {
       "label": "场内价格",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "price:510300",
           "name": "510300 场内价",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -162,7 +162,7 @@
         {
           "key": "price:512890",
           "name": "512890 场内价",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -170,7 +170,7 @@
         {
           "key": "price:518850",
           "name": "518850 场内价",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -178,7 +178,7 @@
         {
           "key": "price:518880",
           "name": "518880 场内价",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -202,7 +202,7 @@
         {
           "key": "price:501060",
           "name": "501060 场内价",
-          "latest": "2026-12-11",
+          "latest": "2026-12-14",
           "expected": "2026-12-11",
           "refreshed": true,
           "stale": false
@@ -212,7 +212,7 @@
     "nav": {
       "label": "基金净值",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "nav:019172",
@@ -403,166 +403,166 @@
     "fundInfo": {
       "label": "申购状态与费率",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "info:019172",
           "name": "019172 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:016452",
           "name": "016452 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:096001",
           "name": "096001 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:008701",
           "name": "008701 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:008702",
           "name": "008702 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022459",
           "name": "022459 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022434",
           "name": "022434 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:110020",
           "name": "110020 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:007466",
           "name": "007466 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:110051",
           "name": "110051 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:050025",
           "name": "050025 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:510300",
           "name": "510300 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:512890",
           "name": "512890 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:518850",
           "name": "518850 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:518880",
           "name": "518880 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:513500",
           "name": "513500 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:513100",
           "name": "513100 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:006672",
           "name": "006672 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:501060",
           "name": "501060 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022502",
           "name": "022502 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:015530",
           "name": "015530 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:021277",
           "name": "021277 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:000218",
           "name": "000218 申购状态与费率",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         }
@@ -571,7 +571,7 @@
     "valuation": {
       "label": "估值",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "valuation:ndx",
@@ -626,7 +626,7 @@
     "news": {
       "label": "新闻",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "source:wscn-global",
@@ -673,8 +673,8 @@
         {
           "key": "source:em-commodity",
           "name": "东方财富·商品",
-          "refreshed": false,
-          "stale": true
+          "refreshed": true,
+          "stale": false
         },
         {
           "key": "source:sina",
@@ -729,7 +729,7 @@
     "calendar": {
       "label": "财经日历",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "source:wscn-calendar",
@@ -748,7 +748,7 @@
     "strategy": {
       "label": "同类基金比较与公告",
       "ok": true,
-      "lastSuccess": "2026-12-13T13:15:20.440Z",
+      "lastSuccess": "2026-12-14T02:27:46.577Z",
       "items": [
         {
           "key": "peers",
@@ -760,52 +760,22 @@
         {
           "key": "notices",
           "name": "基金公告",
-          "latest": "2026-12-13T13:15:20.440Z",
+          "latest": "2026-12-14T02:27:46.577Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "peer-status",
           "name": "同类 QDII 基金申购状态",
-          "latest": "2026-12-13T13:16:59.188Z",
+          "latest": "2026-12-14T02:29:38.669Z",
           "refreshed": true,
           "stale": false
         }
       ]
     }
   },
-  "dataIssues": [
-    {
-      "key": "failed:source:em-commodity",
-      "group": "news",
-      "kind": "failed",
-      "severity": "minor",
-      "message": "新闻来源 东方财富·商品 本次没有抓到：网络错误（ECONNRESET）",
-      "items": [
-        "东方财富·商品"
-      ],
-      "firstSeen": "2026-12-13T13:15:20.440Z"
-    }
-  ],
+  "dataIssues": [],
   "alerts": [
-    {
-      "key": "move:ndx:2026-12-10",
-      "kind": "event",
-      "severity": "warn",
-      "title": "纳斯达克100 12月10日下跌 3.2%",
-      "detail": "单日变动超过 3%，收于 25,980.12。",
-      "at": "2026-12-10T15:59:00.000Z",
-      "firstSeen": "2026-12-10T15:59:00.000Z"
-    },
-    {
-      "key": "valuation:spx:low:2026-12-10",
-      "kind": "event",
-      "severity": "warn",
-      "title": "标普500估值进入低估区（低于 20%）",
-      "detail": "市盈率 21.7，2016 年以来的分位 18%（蛋卷基金，12月10日）。",
-      "at": "2026-12-10T15:59:00.000Z",
-      "firstSeen": "2026-12-10T15:59:00.000Z"
-    },
     {
       "key": "limit-up:007466:2026-12-08T22:20:57.546Z",
       "kind": "change",
@@ -1060,8 +1030,10 @@
     "compared": 368
   },
   "run": {
-    "trigger": "push",
-    "startedAt": "2026-12-13T13:15:20.441Z"
+    "trigger": "schedule",
+    "startedAt": "2026-12-14T02:27:46.577Z",
+    "scheduledFor": "2026-12-13T11:13:00.000Z",
+    "delayMinutes": 915
   },
   "notifications": {
     "channel": "serverchan",
