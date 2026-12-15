@@ -1742,14 +1742,6 @@
       ],
       "related": [
         {
-          "id": "2nag6scklj",
-          "sourceId": "openai",
-          "sourceName": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "publishedAt": "2026-12-02T08:00:00.000Z"
-        },
-        {
           "id": "1cdw0j4llbe",
           "sourceId": "anthropic",
           "sourceName": "Anthropic",
@@ -1791,15 +1783,15 @@
         }
       ],
       "story": {
-        "reports": 8,
+        "reports": 7,
         "sources": [
           "anthropic",
           "hackernews",
-          "openai",
           "the-decoder",
+          "openai",
           "36kr-ai"
         ],
-        "firstPublishedAt": "2026-12-02T08:00:00.000Z",
+        "firstPublishedAt": "2026-12-02T17:00:00.000Z",
         "metrics": {
           "points": 1248,
           "comments": 831

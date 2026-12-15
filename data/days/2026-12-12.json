@@ -18,7 +18,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 2402
+        "likes": 2678
       },
       "skipLlm": true,
       "dupOf": "vgdgojz0a"
@@ -290,9 +290,9 @@
       "day": "2026-12-12",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 19.7,
+      "score": 20.1,
       "metrics": {
-        "stars": 846
+        "stars": 913
       }
     },
     {
@@ -746,7 +746,7 @@
       "firstSeenAt": "2026-12-12T12:19:36.484Z",
       "day": "2026-12-12",
       "category": "model",
-      "score": 77.1,
+      "score": 78,
       "related": [
         {
           "id": "16a5606hg9k",
@@ -816,10 +816,26 @@
           "url": "https://36kr.com/p/4112906624321026",
           "title": "GPT-6.3「看笔杆猜字」全网玩疯，实测后我不敢随便录视频了",
           "publishedAt": "2026-12-15T03:16:08.368Z"
+        },
+        {
+          "id": "e7t3ejb6ii",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4113315275396997",
+          "title": "别再震惊瘫坐了，GPT6.3已经能替我每月省下3000块了",
+          "publishedAt": "2026-12-15T12:02:41.349Z"
+        },
+        {
+          "id": "gvj5lyayhl",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4113385738770049",
+          "title": "GPT-6.3 Astra面世，“会用AI”正在失去价值？",
+          "publishedAt": "2026-12-15T12:07:52.173Z"
         }
       ],
       "story": {
-        "reports": 10,
+        "reports": 12,
         "sources": [
           "jiqizhixin",
           "verge-ai",
@@ -831,8 +847,8 @@
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 553,
-          "comments": 243
+          "points": 817,
+          "comments": 382
         }
       },
       "ai": {
@@ -980,6 +996,30 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:41.511Z"
+      }
+    },
+    {
+      "id": "25j1gzks21y",
+      "key": "gh:hejingzhouai/geminidock",
+      "title": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "excerpt": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-12T03:51:51.000Z",
+      "firstSeenAt": "2026-12-15T16:47:59.007Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "MCP",
+        "AI 编程"
+      ],
+      "score": 19.4,
+      "metrics": {
+        "stars": 798
       }
     },
     {
@@ -1401,9 +1441,9 @@
       "day": "2026-12-12",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.3,
+      "score": 20.4,
       "metrics": {
-        "stars": 944
+        "stars": 976
       }
     },
     {
@@ -1469,9 +1509,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21,
+      "score": 21.1,
       "metrics": {
-        "stars": 1086
+        "stars": 1106
       },
       "aiAttempts": 1,
       "ai": {

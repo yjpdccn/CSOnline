@@ -494,8 +494,8 @@
         ],
         "firstPublishedAt": "2026-12-09T23:07:50.000Z",
         "metrics": {
-          "stars": 105315,
-          "starsToday": 2731
+          "stars": 106213,
+          "starsToday": 3188
         }
       }
     },
@@ -1652,9 +1652,9 @@
       "day": "2026-12-11",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 49.7,
+      "score": 50.4,
       "metrics": {
-        "likes": 763
+        "likes": 816
       },
       "skipLlm": true,
       "related": [
@@ -1675,8 +1675,8 @@
         ],
         "firstPublishedAt": "2026-12-11T04:21:45.000Z",
         "metrics": {
-          "likes": 763,
-          "stars": 2516
+          "likes": 816,
+          "stars": 2622
         }
       }
     },
@@ -1698,9 +1698,9 @@
       "keywords": [
         "本地部署"
       ],
-      "score": 26.2,
+      "score": 26.4,
       "metrics": {
-        "stars": 2516
+        "stars": 2622
       },
       "dupOf": "823lnnt84m"
     },
@@ -2659,16 +2659,8 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "opensource",
-      "score": 96.5,
+      "score": 78.7,
       "related": [
-        {
-          "id": "hwnk05u5of",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/GensPI/Vidu-S3",
-          "title": "GensPI/Vidu-S3",
-          "publishedAt": "2026-12-02T06:08:10.000Z"
-        },
         {
           "id": "113wngfw68d",
           "sourceId": "github-new",
@@ -2687,16 +2679,14 @@
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 3,
         "sources": [
           "hf-blog",
-          "hf-models",
           "github-new",
           "hf-papers"
         ],
-        "firstPublishedAt": "2026-12-02T06:08:10.000Z",
+        "firstPublishedAt": "2026-12-07T12:41:56.000Z",
         "metrics": {
-          "likes": 290,
           "stars": 1677,
           "upvotes": 159,
           "comments": 2
@@ -2925,6 +2915,30 @@
         "category": "multimodal",
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:22:40.994Z"
+      }
+    },
+    {
+      "id": "gld8y4i4x3",
+      "key": "gh:o2eg/prompt-and-agent-engineering",
+      "title": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "excerpt": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-10T21:52:25.000Z",
+      "firstSeenAt": "2026-12-15T16:47:59.007Z",
+      "day": "2026-12-11",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 19,
+      "metrics": {
+        "stars": 751
       }
     },
     {
@@ -3660,7 +3674,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 6780
+        "stars": 6936
       },
       "ai": {
         "title": "all-uncensored-ai 项目",
