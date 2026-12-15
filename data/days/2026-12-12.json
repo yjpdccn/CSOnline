@@ -16,9 +16,9 @@
       "day": "2026-12-12",
       "category": "model",
       "categoryLocked": true,
-      "score": 30,
+      "score": 34,
       "metrics": {
-        "likes": 598
+        "likes": 2402
       },
       "skipLlm": true,
       "dupOf": "vgdgojz0a"
@@ -273,6 +273,26 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:25.269Z"
+      }
+    },
+    {
+      "id": "2asjshgl0w7",
+      "key": "gh:zhenbai123/gpt-code-video-skills",
+      "title": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "excerpt": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-12T08:03:30.000Z",
+      "firstSeenAt": "2026-12-15T08:35:02.648Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.7,
+      "metrics": {
+        "stars": 846
       }
     },
     {
@@ -775,21 +795,43 @@
           "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
           "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
           "publishedAt": "2026-12-13T22:16:51.000Z"
+        },
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899404"
+        },
+        {
+          "id": "1cq7ddzfyty",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4112814259312518",
+          "title": "当 GPT-6.3 开始做视频，Seedance怎么办？",
+          "publishedAt": "2026-12-15T02:31:59.010Z"
+        },
+        {
+          "id": "259f095mj8c",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4112906624321026",
+          "title": "GPT-6.3「看笔杆猜字」全网玩疯，实测后我不敢随便录视频了",
+          "publishedAt": "2026-12-15T03:16:08.368Z"
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 10,
         "sources": [
           "jiqizhixin",
           "verge-ai",
           "the-decoder",
           "hackernews",
           "36kr-flash",
-          "simonw"
+          "simonw",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
-          "points": 525,
+          "points": 553,
           "comments": 243
         }
       },
@@ -867,10 +909,26 @@
           "url": "https://www.qbitai.com/2026/12/516805.html",
           "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
           "publishedAt": "2026-12-13T14:35:32.000Z"
+        },
+        {
+          "id": "3z1jxkb9f5",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517036.html",
+          "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+          "publishedAt": "2026-12-14T04:51:49.000Z"
+        },
+        {
+          "id": "3eqiff0ezq",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517194.html",
+          "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+          "publishedAt": "2026-12-14T07:28:29.000Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 6,
         "sources": [
           "qbitai"
         ],
@@ -1343,9 +1401,9 @@
       "day": "2026-12-12",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 19.8,
+      "score": 20.3,
       "metrics": {
-        "stars": 869
+        "stars": 944
       }
     },
     {
@@ -1411,9 +1469,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.7,
+      "score": 21,
       "metrics": {
-        "stars": 1027
+        "stars": 1086
       },
       "aiAttempts": 1,
       "ai": {

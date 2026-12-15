@@ -456,7 +456,7 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 18.9,
+      "score": 38,
       "metrics": {
         "stars": 23510,
         "starsToday": 178
@@ -467,6 +467,36 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:21:20.821Z"
+      },
+      "related": [
+        {
+          "id": "zbximn1tc9",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/Jaksenc/icon-design",
+          "title": "Jaksenc/icon-design",
+          "publishedAt": "2026-12-09T23:07:50.000Z"
+        },
+        {
+          "id": "15x74sa36r4",
+          "sourceId": "github-trending",
+          "sourceName": "GitHub Trending",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "title": "heygen-com/hyperframes",
+          "publishedAt": "2026-12-14T11:02:59.396Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "github-trending",
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-09T23:07:50.000Z",
+        "metrics": {
+          "stars": 105315,
+          "starsToday": 2731
+        }
       }
     },
     {
@@ -1622,9 +1652,9 @@
       "day": "2026-12-11",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 48.1,
+      "score": 49.7,
       "metrics": {
-        "likes": 662
+        "likes": 763
       },
       "skipLlm": true,
       "related": [
@@ -1645,8 +1675,8 @@
         ],
         "firstPublishedAt": "2026-12-11T04:21:45.000Z",
         "metrics": {
-          "likes": 662,
-          "stars": 2254
+          "likes": 763,
+          "stars": 2516
         }
       }
     },
@@ -1668,9 +1698,9 @@
       "keywords": [
         "本地部署"
       ],
-      "score": 25.4,
+      "score": 26.2,
       "metrics": {
-        "stars": 2254
+        "stars": 2516
       },
       "dupOf": "823lnnt84m"
     },
@@ -2697,7 +2727,7 @@
       "categoryLocked": true,
       "score": 24.9,
       "metrics": {
-        "upvotes": 90,
+        "upvotes": 91,
         "comments": 2
       },
       "ai": {
@@ -3630,7 +3660,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 6525
+        "stars": 6780
       },
       "ai": {
         "title": "all-uncensored-ai 项目",
