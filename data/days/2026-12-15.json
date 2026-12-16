@@ -36,10 +36,10 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-15",
       "category": "opensource",
-      "score": 22.5,
+      "score": 25.1,
       "metrics": {
-        "points": 131,
-        "comments": 31
+        "points": 176,
+        "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50906026",
       "ai": {
@@ -121,10 +121,11 @@
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "谷歌、DeepMind 和 MIT 研究揭示科学家使用 AI 的新方式。",
+        "title": "科学家如何真正使用 AI",
+        "summary": "谷歌、DeepMind 和 MIT 的研究揭示了科学家利用 AI 节省时间并回答新问题的方式。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-16T05:04:03.913Z"
+        "at": "2026-12-16T11:45:02.551Z"
       }
     },
     {
@@ -140,10 +141,10 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-15",
       "category": "paper",
-      "score": 32.1,
+      "score": 34.1,
       "metrics": {
-        "points": 370,
-        "comments": 128
+        "points": 452,
+        "comments": 163
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
       "ai": {
@@ -171,10 +172,11 @@
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "谷歌 ATLAS 数据显示，AI 触及近八成职业，但九成对话发生在工作之外。",
+        "title": "从 6000 万次 AI 交互中得出的 3 个结论",
+        "summary": "最新 ATLAS 数据显示，AI 已触及近 80% 的职业，且 90% 的对话发生在工作之外。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-16T05:04:03.913Z"
+        "at": "2026-12-16T11:45:02.551Z"
       }
     },
     {
@@ -2084,10 +2086,11 @@
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "企业 AI 使用量在 2026 年翻倍，Agent 正在跨行业扩散。",
+        "title": "AI 使用加速，企业差距扩大",
+        "summary": "2026 年企业 AI 使用量翻倍，代理技术正跨行业扩散。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-16T05:04:03.913Z"
+        "at": "2026-12-16T11:45:02.551Z"
       }
     },
     {
@@ -2732,10 +2735,10 @@
         "Agent",
         "MCP"
       ],
-      "score": 23.2,
+      "score": 23.4,
       "metrics": {
-        "points": 126,
-        "comments": 61
+        "points": 128,
+        "comments": 64
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
       "ai": {
@@ -2859,10 +2862,10 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "paper",
-      "score": 25.7,
+      "score": 25.8,
       "metrics": {
-        "points": 147,
-        "comments": 138
+        "points": 149,
+        "comments": 140
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
       "ai": {
@@ -2894,7 +2897,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 9180
+        "stars": 13008
       },
       "ai": {
         "title": "freefall：OpenAI Skydive 的开源替代方案",
@@ -2957,9 +2960,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 28.4,
+      "score": 28.7,
       "metrics": {
-        "upvotes": 145,
+        "upvotes": 151,
         "comments": 2
       },
       "ai": {
@@ -3011,9 +3014,9 @@
       "day": "2026-12-15",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.2,
+      "score": 23.3,
       "metrics": {
-        "upvotes": 71,
+        "upvotes": 72,
         "comments": 2
       },
       "ai": {
@@ -3062,9 +3065,9 @@
       "day": "2026-12-15",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.3,
+      "score": 25.3,
       "metrics": {
-        "upvotes": 83,
+        "upvotes": 96,
         "comments": 2
       },
       "ai": {
@@ -3073,6 +3076,68 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:04:03.913Z"
+      }
+    },
+    {
+      "id": "7y2mo55c00",
+      "key": "arxiv:2612.22396",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "excerpt": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:44:04.007Z",
+      "day": "2026-12-15",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22,
+      "metrics": {
+        "upvotes": 59,
+        "comments": 2
+      },
+      "ai": {
+        "title": "HiDream Video：从原生生成到代理、可编程交互世界",
+        "summary": "HiDream Video 系列模型旨在提升视频生成的物理和因果智能。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T11:45:02.551Z"
+      }
+    },
+    {
+      "id": "1kui9pi7vlq",
+      "key": "arxiv:2612.21487",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "excerpt": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generati…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T11:44:04.007Z",
+      "day": "2026-12-15",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "语音"
+      ],
+      "score": 21.3,
+      "metrics": {
+        "upvotes": 52,
+        "comments": 4
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "研究提出利用错误尝试改进测试时缩放方法，提升 LLM 推理与训练效果。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T11:46:47.199Z"
       }
     },
     {
@@ -3126,9 +3191,9 @@
         "语音",
         "本地部署"
       ],
-      "score": 21.2,
+      "score": 23.3,
       "metrics": {
-        "stars": 1112
+        "stars": 1597
       },
       "ai": {
         "title": "OpenSky：OpenAI Skydive 的开源替代品",
@@ -3285,7 +3350,13 @@
       "day": "2026-12-15",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "Apple 宣布 Siri Recap 和 Live Rewind 功能将推迟发布，继续优化 Audio Intelligence。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T11:46:47.199Z"
+      }
     },
     {
       "id": "zwmz38fdoh",
@@ -3362,13 +3433,31 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "model",
-      "score": 21,
+      "score": 29,
       "ai": {
         "title": "iOS 27.3 更新扩展 Siri AI 功能",
         "summary": "苹果发布 iOS 27.3，扩展 Siri AI 能力并更新多个应用。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:04:38.908Z"
+      },
+      "related": [
+        {
+          "id": "cmshtgn6hq",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4114383131117315",
+          "title": "不止国行 Apple 智能，iOS 27.3 还有这些值得关注的新特性",
+          "publishedAt": "2026-12-16T09:08:03.271Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "verge-ai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-14T18:32:19.000Z"
       }
     },
     {
@@ -3386,8 +3475,8 @@
       "category": "paper",
       "score": 33.5,
       "metrics": {
-        "points": 326,
-        "comments": 553
+        "points": 329,
+        "comments": 558
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
       "ai": {
@@ -3530,10 +3619,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 25.9,
+      "score": 26,
       "metrics": {
-        "points": 222,
-        "comments": 27
+        "points": 224,
+        "comments": 28
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50893397",
       "ai": {
@@ -3560,13 +3649,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 35.7,
+      "score": 35.8,
       "metrics": {
-        "points": 625,
-        "comments": 316
+        "points": 627,
+        "comments": 320
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hacker News 讨论 Gemini Agent。",
         "category": "agent",
@@ -3792,11 +3881,11 @@
       "category": "opensource",
       "score": 23.7,
       "metrics": {
-        "points": 157,
+        "points": 159,
         "comments": 30
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hacker News 分享一个用于计算 LLM 内存使用的工具。",
         "category": "opensource",

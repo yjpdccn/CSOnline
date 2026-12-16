@@ -198,38 +198,7 @@
       "firstSeenAt": "2026-12-13T13:05:40.481Z",
       "day": "2026-12-13",
       "category": "paper",
-      "score": 47.4,
-      "related": [
-        {
-          "id": "7c482my0so",
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50870672",
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "publishedAt": "2026-12-12T22:48:46.000Z"
-        },
-        {
-          "id": "je2o9h2yli",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4111321727190793",
-          "title": "震撼，OpenAI扩展黎曼猜想验证全通过，Claude 23分钟验完",
-          "publishedAt": "2026-12-14T00:47:08.420Z"
-        }
-      ],
-      "story": {
-        "reports": 3,
-        "sources": [
-          "the-decoder",
-          "hackernews",
-          "36kr-ai"
-        ],
-        "firstPublishedAt": "2026-12-12T22:48:46.000Z",
-        "metrics": {
-          "points": 180,
-          "comments": 103
-        }
-      },
+      "score": 15,
       "aiAttempts": 1,
       "ai": {
         "title": "数学教授称 OpenAI 证明黎曼猜想是 AI 幻觉",
@@ -237,7 +206,8 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-14T13:04:52.746Z"
-      }
+      },
+      "dupOf": "ky2jas3uei"
     },
     {
       "id": "1tymtp6a5x4",
@@ -977,7 +947,7 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:09.680Z"
       },
-      "dupOf": "21v0yn0h61i"
+      "dupOf": "ky2jas3uei"
     },
     {
       "id": "6u3osknxao",

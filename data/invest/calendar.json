@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:00:53.489Z",
+  "updatedAt": "2026-12-16T11:44:04.007Z",
   "events": [
     {
       "id": "wscn-1600076",
@@ -22,6 +22,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "4",
+      "forecast": "4.25",
       "unit": "%"
     },
     {
@@ -45,6 +46,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "19.3",
+      "forecast": "19.5",
       "unit": "万人"
     },
     {
@@ -84,6 +86,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "3.5",
+      "forecast": "3.5",
       "unit": "%"
     },
     {
@@ -95,7 +98,17 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "4.3",
+      "forecast": "4.3",
       "unit": "%"
+    },
+    {
+      "id": "wscn-16063",
+      "at": "2026-12-23T16:00:00.000Z",
+      "country": "美国",
+      "title": "圣诞周：美股24日提前收盘、25日休市",
+      "importance": 3,
+      "kind": "event",
+      "source": "华尔街见闻"
     },
     {
       "id": "wscn-1600206",
@@ -106,6 +119,16 @@
       "kind": "data",
       "source": "华尔街见闻",
       "unit": "万人"
+    },
+    {
+      "id": "wscn-1605577",
+      "at": "2026-12-31T01:30:00.000Z",
+      "country": "中国",
+      "title": "官方制造业PMI",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "49.4"
     }
   ],
   "fomc": [
