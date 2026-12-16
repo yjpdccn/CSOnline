@@ -31,7 +31,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Meta 计划扫描数百万书籍训练 AI",
+        "summary": "Meta 购买数百万本书籍并扫描训练 AI，引发版权担忧。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "1fdv3yf93tl",
@@ -46,8 +53,16 @@
       "publishedAt": "2026-12-14T15:19:57.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "专家警告阻止 AI 研究密码学可能适得其反",
+        "summary": "专家警告阻止 AI 研究密码学可能损害网络安全。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      },
+      "dupOf": "9phllyl1af"
     },
     {
       "id": "1p443c6rwsl",
@@ -66,7 +81,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Stack Overflow CEO 坚称平台未死",
+        "summary": "Stack Overflow CEO 坚称平台未死，强调 AI 对社区的影响。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "1u8ws1oy6gy",
@@ -84,10 +106,17 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 655,
-        "comments": 731
+        "points": 670,
+        "comments": 751
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50890747"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
+      "ai": {
+        "title": "Ask HN: 如何应对 AI 焦虑？",
+        "summary": "用户讨论如何应对 AI 焦虑，质疑部分 AI 热潮是否被人为制造。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "41h4y79zr9",
@@ -103,7 +132,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 19
+      "score": 19,
+      "ai": {
+        "title": "韩国推出免费政府支持 AI 服务",
+        "summary": "韩国推出免费政府支持的 AI 服务，作为 ChatGPT 的替代品。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "1jn18adg01f",
@@ -118,8 +154,15 @@
       "publishedAt": "2026-12-14T14:25:40.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
-      "category": "agent",
-      "score": 15
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "Meta 秘密 AI 书籍项目导致扫描仪短缺",
+        "summary": "Meta 秘密 AI 书籍项目导致扫描仪短缺，影响 GPU 和内存。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "11z68i7vkqs",
@@ -134,10 +177,10 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
       "category": "model",
-      "score": 32,
+      "score": 32.2,
       "metrics": {
-        "points": 184,
-        "comments": 74
+        "points": 186,
+        "comments": 79
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
       "dupOf": "vgdgojz0a"
@@ -205,8 +248,8 @@
       "category": "model",
       "score": 84,
       "metrics": {
-        "points": 2292,
-        "comments": 971
+        "points": 2332,
+        "comments": 998
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
       "related": [
@@ -279,12 +322,12 @@
         ],
         "firstPublishedAt": "2026-12-07T08:28:33.000Z",
         "metrics": {
-          "points": 2292,
-          "comments": 971,
-          "likes": 2678
+          "points": 2332,
+          "comments": 998,
+          "likes": 2924
         }
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "DeepSeek 发布 v4.1-Flash-1214 模型。",
         "category": "model",
@@ -353,8 +396,15 @@
       "publishedAt": "2026-12-14T12:00:00.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
-      "category": "industry",
-      "score": 30
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 计划保持人类对超级智能的掌控",
+        "summary": "OpenAI 计划保持 AI 研究在人类指导下，不追求完全递归自我改进。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "y146t74f8p",
@@ -502,8 +552,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 106213,
-        "starsToday": 3188
+        "stars": 107113,
+        "starsToday": 3193
       },
       "aiAttempts": 1,
       "ai": {
@@ -559,7 +609,7 @@
         "stars": 78277,
         "starsToday": 70
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "OpenAI 官方提供 API 使用示例和指南。",
         "category": "opensource",
@@ -1320,12 +1370,19 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-14",
       "category": "industry",
-      "score": 23.1,
+      "score": 23.4,
       "metrics": {
-        "points": 102,
-        "comments": 117
+        "points": 106,
+        "comments": 123
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50886353"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50886353",
+      "ai": {
+        "title": "AI 对哈佛 Math 55 课程的影响",
+        "summary": "AI 正在改变哈佛 Math 55 课程的教学方式。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "o1mep0ysoz",
@@ -2137,8 +2194,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 580,
-        "comments": 809
+        "points": 585,
+        "comments": 814
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
       "ai": {
@@ -2528,7 +2585,14 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "MIXI 团队使用 Codex 构建软件",
+        "summary": "MIXI 使用 Codex 测试游戏和构建工具，员工快速连接机器人。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "2ac33yz4lad",
@@ -2548,7 +2612,14 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "设计师使用 Codex 将设计转化为软件",
+        "summary": "设计师 Isabella Wang 使用 Codex 将设计转化为生产级代码。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "1h007s6ltjf",
@@ -2569,7 +2640,14 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Ollive AI 使用 Decisions API 和 Codex 管理代理",
+        "summary": "Ollive AI 使用 Decisions API 和 Codex 构建保险层，管理 AI 责任。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "u3bcao4uk",
@@ -2590,11 +2668,12 @@
         "Agent",
         "开源模型"
       ],
-      "score": 21.6,
+      "score": 21.8,
       "metrics": {
-        "upvotes": 55,
+        "upvotes": 57,
         "comments": 2
-      }
+      },
+      "dupOf": "eqvq7w42vg"
     },
     {
       "id": "1vo6smxhsip",
@@ -2646,8 +2725,8 @@
         }
       ],
       "metrics": {
-        "points": 817,
-        "comments": 382
+        "points": 908,
+        "comments": 434
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50899404"
     },
@@ -2738,8 +2817,8 @@
       "category": "industry",
       "score": 35.5,
       "metrics": {
-        "points": 449,
-        "comments": 294
+        "points": 452,
+        "comments": 295
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
       "ai": {
@@ -2748,7 +2827,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-14T13:04:52.746Z"
-      }
+      },
+      "dupOf": "112x0lg0woy"
     },
     {
       "id": "1euzlmz2gfq",

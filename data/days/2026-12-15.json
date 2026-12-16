@@ -13,8 +13,42 @@
       "publishedAt": "2026-12-15T15:47:52.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 30
+      "category": "opensource",
+      "score": 30,
+      "ai": {
+        "title": "Ash 驾驶 8GB Jetson 机器人臂",
+        "summary": "Hugging Face 博客展示 Ash 在 8GB Jetson 上驱动真实机器人臂。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
+    },
+    {
+      "id": "2fcjuega7dc",
+      "key": "gh:cleett/amda",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T15:21:50.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "opensource",
+      "score": 22.5,
+      "metrics": {
+        "points": 131,
+        "comments": 31
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906026",
+      "ai": {
+        "title": "AMDA：无需 ROCm 在 AMD GPU 上运行 CUDA",
+        "summary": "AMDA 是一个纯 Rust 编写的工具，可在 AMD GPU 上运行 CUDA 二进制文件。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "18qnyhslac6",
@@ -43,8 +77,15 @@
       "publishedAt": "2026-12-15T15:13:08.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "model",
-      "score": 36
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "构建稳健的领域适应表格基础模型",
+        "summary": "Hugging Face 博客探讨构建稳健的表格基础模型。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
     },
     {
       "id": "9etcorrq1n",
@@ -77,7 +118,41 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "谷歌、DeepMind 和 MIT 研究揭示科学家使用 AI 的新方式。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
+    },
+    {
+      "id": "27zpm3ytyog",
+      "key": "url:go.dev/blog/llm-era",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "paper",
+      "score": 32.1,
+      "metrics": {
+        "points": 370,
+        "comments": 128
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
+      "ai": {
+        "title": "LLM 时代的 Go 语言贡献",
+        "summary": "Hacker News 讨论 LLM 时代 Go 语言的贡献。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
     },
     {
       "id": "fgkfx73zng",
@@ -93,7 +168,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "谷歌 ATLAS 数据显示，AI 触及近八成职业，但九成对话发生在工作之外。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "23ra4sejrpr",
@@ -109,7 +191,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Freebuff 获 1500 万美元融资",
+        "summary": "Freebuff 获 1500 万美元融资，计划通过广告支持免费 AI 工具。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "22ae9y84sj0",
@@ -140,8 +229,31 @@
       "publishedAt": "2026-12-15T13:13:57.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "Claude Enterprise 引入自动模型路由",
+        "summary": "Claude Enterprise 新增自动路由功能，可在 Haiku、Sonnet 和 Opus 间切换。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
+    },
+    {
+      "id": "12xj33w9tac",
+      "key": "url:qbitai.com/2026/12/517454.html",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "excerpt": "商汤SenseNova 6.9 Flash",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T13:06:02.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 18
     },
     {
       "id": "1ph5ksz08wj",
@@ -172,11 +284,18 @@
       "publishedAt": "2026-12-15T12:41:58.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "CMA 强制 WhatsApp 允许其他 AI 智能体",
+        "summary": "CMA 要求 Meta 允许 WhatsApp 上出现其他 AI 智能体。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "rphz0dcn7p",
@@ -275,8 +394,15 @@
       "publishedAt": "2026-12-15T12:24:20.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 15
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "Claude 推出 iOS 和 Android 小组件",
+        "summary": "Claude 现在允许用户在 iOS 和 Android 上创建自定义小组件。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1vkdsv9ydyy",
@@ -324,7 +450,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "agent",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Claude 小组件暗示未来可提示手机系统",
+        "summary": "Claude 的小组件功能暗示未来用户可通过提示词自定义手机操作系统。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "djq8j8oued",
@@ -358,6 +491,13 @@
           "techcrunch-ai"
         ],
         "firstPublishedAt": "2026-12-15T12:10:55.000Z"
+      },
+      "ai": {
+        "title": "Nvidia 停止向中国发货合规 AI 芯片",
+        "summary": "Nvidia 停止向中国发货符合美国出口规则的 AI 芯片。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
       }
     },
     {
@@ -427,7 +567,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Neuralwatt 称可翻倍推理能力",
+        "summary": "Neuralwatt 开发软件，称可让数据中心在不增加电力的情况下翻倍推理能力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1imbrjb1mkf",
@@ -443,7 +590,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "2026 年 AI 娱乐仍显粗糙",
+        "summary": "2026 年 AI 娱乐内容虽增多，但质量仍显粗糙。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1842lbls3r",
@@ -459,7 +613,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AI 通过头戴摄像头指导工厂工人",
+        "summary": "AI 通过头戴摄像头实时指导工厂工人，提升生产效率。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1y9pypc5550",
@@ -496,7 +657,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Perplexity：强模型配弱模型优于自动路由",
+        "summary": "Perplexity 称强模型配弱模型在智能体任务上优于自动模型路由。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "2cg0nr1zh1y",
@@ -515,7 +683,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AI 智能体代学生完成课程获文凭",
+        "summary": "学生利用 AI 智能体完成课程和考试，最终获得大学文凭。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1qjfw517muk",
@@ -582,7 +757,14 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "富士胶片警告 vibe 编码固件风险",
+        "summary": "富士胶片警告用户避免使用 AI 编写的相机固件，存在安全风险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "wsrkwp7gbt",
@@ -654,6 +836,22 @@
       "score": 18
     },
     {
+      "id": "12rvx0omkwg",
+      "key": "url:qbitai.com/2026/12/517395.html",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "excerpt": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T11:05:05.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
       "id": "1bjy7rkwb3e",
       "key": "url:36kr.com/p/4113309167879683",
       "title": "腾讯IEG国内发行线再调整：AI转型背后，得靠游戏扛起增长",
@@ -703,6 +901,23 @@
       "day": "2026-12-15",
       "category": "industry",
       "score": 22
+    },
+    {
+      "id": "jll303f1e7",
+      "key": "url:qbitai.com/2026/12/517388.html",
+      "title": "国产超节点，“旗舰”来了！",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "excerpt": "单柜192卡全互连",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T10:59:50.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1hiq2xj1r7s"
     },
     {
       "id": "2m6wctsxwd",
@@ -986,6 +1201,22 @@
       "score": 18
     },
     {
+      "id": "2dqso2bohy9",
+      "key": "url:deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "lang": "en",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "industry",
+      "score": 30,
+      "dupOf": "t05k2k7obv"
+    },
+    {
       "id": "pv2a3k7o1e",
       "key": "url:jiqizhixin.com/articles/2026-12-15-18",
       "title": "Nature Machine Intelligence｜机器创造力的极限：回应图灵与洛夫莱斯之问，多智能体交互难逃「语义坍缩」",
@@ -1139,7 +1370,42 @@
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
       "category": "multimodal",
-      "score": 22
+      "score": 22,
+      "dupOf": "rc61cm211y"
+    },
+    {
+      "id": "rc61cm211y",
+      "key": "url:qbitai.com/2026/12/517377.html",
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "excerpt": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T09:41:45.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "multimodal",
+      "score": 30,
+      "related": [
+        {
+          "id": "1h6yfovaqg4",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-15-16",
+          "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+          "publishedAt": "2026-12-15T09:43:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "jiqizhixin"
+        ],
+        "firstPublishedAt": "2026-12-15T09:41:45.000Z"
+      }
     },
     {
       "id": "10jxph2wkf7",
@@ -1218,6 +1484,21 @@
       "dupOf": "1kg16doo0gt"
     },
     {
+      "id": "udcwyb3fxg",
+      "key": "url:qbitai.com/2026/12/517350.html",
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T08:49:21.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "opensource",
+      "score": 22
+    },
+    {
       "id": "1cor674nee3",
       "key": "url:jiqizhixin.com/articles/2026-12-15-14",
       "title": "蚂蚁灵光App入选QuestMobile年度报告，周活跃用户规模跻身行业前十",
@@ -1269,7 +1550,63 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 22
+      "score": 30,
+      "related": [
+        {
+          "id": "jll303f1e7",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517388.html",
+          "title": "国产超节点，“旗舰”来了！",
+          "publishedAt": "2026-12-15T10:59:50.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-15T08:30:13.114Z"
+      }
+    },
+    {
+      "id": "eqvq7w42vg",
+      "key": "url:qbitai.com/2026/12/517336.html",
+      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "excerpt": "真机闭环决策迈入亚秒级",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T08:30:13.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "model",
+      "score": 47.8,
+      "related": [
+        {
+          "id": "u3bcao4uk",
+          "sourceId": "hf-papers",
+          "sourceName": "HF 每日论文",
+          "url": "https://huggingface.co/papers/2612.18627",
+          "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+          "publishedAt": "2026-12-14T00:00:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "hf-papers"
+        ],
+        "firstPublishedAt": "2026-12-14T00:00:00.000Z",
+        "metrics": {
+          "upvotes": 57,
+          "comments": 2
+        }
+      }
     },
     {
       "id": "27r3t9x993i",
@@ -1302,6 +1639,32 @@
       "day": "2026-12-15",
       "category": "multimodal",
       "score": 22
+    },
+    {
+      "id": "264i2nsz3os",
+      "key": "url:openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "industry",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 30,
+      "ai": {
+        "title": "Meesho 利用 GPT‑6.1 Sol 清理低风险代码",
+        "summary": "Meesho 使用 GPT‑6.1 Sol 和 Codex SDK 构建代码审查系统。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "44c8fw5rhn",
@@ -1365,6 +1728,22 @@
       "sourceGroup": "media-zh",
       "publishedAt": "2026-12-15T07:37:18.819Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
+      "day": "2026-12-15",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "gimn81zv08",
+      "key": "url:qbitai.com/2026/12/517316.html",
+      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+      "url": "https://www.qbitai.com/2026/12/517316.html",
+      "excerpt": "刚官宣超亿元融资就交卷",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T07:36:40.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-15",
       "category": "industry",
       "score": 18
@@ -1615,7 +1994,25 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "evzixeseaw",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+          "title": "Anthropic 拒绝提供未删减安全报告",
+          "publishedAt": "2026-12-15T19:56:35.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-15T06:27:58.079Z"
+      }
     },
     {
       "id": "7b2agjcf00",
@@ -1680,11 +2077,34 @@
       "publishedAt": "2026-12-15T06:00:00.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "企业 AI 使用量在 2026 年翻倍，Agent 正在跨行业扩散。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
+    },
+    {
+      "id": "1jm9347qzga",
+      "key": "url:qbitai.com/2026/12/517305.html",
+      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+      "url": "https://www.qbitai.com/2026/12/517305.html",
+      "excerpt": "给出AI走出手机的新方向",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T05:58:57.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "qfgfm6srsb",
@@ -1876,6 +2296,25 @@
       "day": "2026-12-15",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "1vl3s57y1pk",
+      "key": "url:qbitai.com/2026/12/517293.html",
+      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "excerpt": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T04:17:01.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "model",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 28
     },
     {
       "id": "1bdwhfpl2z5",
@@ -2176,6 +2615,25 @@
       "score": 18
     },
     {
+      "id": "a89gb918g2",
+      "key": "url:qbitai.com/2026/12/517263.html",
+      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "excerpt": "AI动作戏迈入专业影视级",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-15T01:58:15.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "multimodal",
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 18
+    },
+    {
       "id": "1iwds86pd8z",
       "key": "url:leiphone.com/category/industrynews/iNEvr2fQJ6beoTBl.html",
       "title": "Apple智能正式上线，iPhone、iPad和Mac均可调用千问",
@@ -2269,17 +2727,24 @@
       "publishedAt": "2026-12-15T01:24:02.000Z",
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent",
         "MCP"
       ],
-      "score": 22,
+      "score": 23.2,
       "metrics": {
-        "points": 108,
-        "comments": 53
+        "points": 126,
+        "comments": 61
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50899739"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
+      "ai": {
+        "title": "Nubank 将为 AI Agent 提供 MCP 服务器",
+        "summary": "巴西 Nubank 计划为 AI Agent 提供 MCP 服务器。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "iyywss5bu1",
@@ -2298,7 +2763,7 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 18,
+      "score": 26,
       "related": [
         {
           "id": "wcjd8dr14f",
@@ -2307,12 +2772,21 @@
           "url": "https://www.leiphone.com/category/industrynews/WoopzzOnGQLD2eMy.html",
           "title": "可灵AI发布Kling 4.5 Preview，登顶LibTV、Higgsfield Arena双榜",
           "publishedAt": "2026-12-15T02:48:00.000Z"
+        },
+        {
+          "id": "da94delnla",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+          "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+          "publishedAt": "2026-12-15T17:31:38.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
-          "leiphone"
+          "leiphone",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-15T01:08:00.000Z"
       }
@@ -2331,7 +2805,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Oracle 称 AI 建设资金充足至 2030",
+        "summary": "Oracle 表示其 AI 建设资金充足，可支撑至 2030 年。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "u22xgyosgf",
@@ -2377,13 +2858,20 @@
       "publishedAt": "2026-12-15T00:05:28.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 25.3,
+      "category": "paper",
+      "score": 25.7,
       "metrics": {
-        "points": 141,
-        "comments": 128
+        "points": 147,
+        "comments": 138
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50899093"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+      "ai": {
+        "title": "验证 Alpöge–Anonymous–Claude Lean Proofs",
+        "summary": "Hacker News 讨论对 Claude Lean Proofs 的验证。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "sgj1fsstf1",
@@ -2406,7 +2894,14 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 3963
+        "stars": 9180
+      },
+      "ai": {
+        "title": "freefall：OpenAI Skydive 的开源替代方案",
+        "summary": "GitHub 新星项目 freefall 是 macOS 上支持语音和屏幕的 Agent。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
       }
     },
     {
@@ -2462,10 +2957,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 25.4,
+      "score": 28.4,
       "metrics": {
-        "upvotes": 98,
-        "comments": 1
+        "upvotes": 145,
+        "comments": 2
+      },
+      "ai": {
+        "title": "OpenPhysics-Bench：测量物理前沿的自主 AI 研究",
+        "summary": "HF 每日论文介绍用于评估物理前沿自主 AI 研究的基准测试。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
       }
     },
     {
@@ -2481,11 +2983,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-15T16:47:59.007Z",
       "day": "2026-12-15",
-      "category": "multimodal",
+      "category": "opensource",
       "keywords": [
         "语音"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Phonon 模型开源：从 12MB 缩减至 22MB",
+        "summary": "Hugging Face 开源三个 Text-to-Speech 模型，体积大幅缩小。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "7oxvynf6wv",
@@ -2502,10 +3011,68 @@
       "day": "2026-12-15",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.8,
+      "score": 23.2,
       "metrics": {
-        "upvotes": 67,
-        "comments": 1
+        "upvotes": 71,
+        "comments": 2
+      },
+      "ai": {
+        "title": "ArcheOne-3D：在野外定位任意 3D 对象",
+        "summary": "ArcheOne-3D 是一款 3D 原生多模态大模型，能精准定位 3D 对象。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
+    },
+    {
+      "id": "1crcpl3m40k",
+      "key": "url:huggingface.co/blog/diffusersjs",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "opensource",
+      "score": 34,
+      "ai": {
+        "title": "Diffusers.js：本地图像视频音乐生成",
+        "summary": "Hugging Face 发布 Diffusers.js，支持浏览器内本地生成。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
+    },
+    {
+      "id": "dxenofmpiq",
+      "key": "arxiv:2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "excerpt": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficienc…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 24.3,
+      "metrics": {
+        "upvotes": 83,
+        "comments": 2
+      },
+      "ai": {
+        "title": "NexTron：前沿模型的新一代训练引擎",
+        "summary": "HF 每日论文介绍 Physion Labs 的 GPU 通用训练引擎 NexTron。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
       }
     },
     {
@@ -2541,6 +3108,37 @@
       "score": 18
     },
     {
+      "id": "1sw6tlmj362",
+      "key": "gh:saadkamal/opensky",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "excerpt": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-14T22:23:08.000Z",
+      "firstSeenAt": "2026-12-16T05:00:53.489Z",
+      "day": "2026-12-15",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "语音",
+        "本地部署"
+      ],
+      "score": 21.2,
+      "metrics": {
+        "stars": 1112
+      },
+      "ai": {
+        "title": "OpenSky：OpenAI Skydive 的开源替代品",
+        "summary": "OpenSky 是 OpenAI Skydive 的开源替代方案，支持语音或文本控制桌面。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
+    },
+    {
       "id": "1uc5ipb0xum",
       "key": "url:huggingface.co/blog/ibm-research/programmatic-inference",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -2552,8 +3150,15 @@
       "publishedAt": "2026-12-14T21:49:44.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 30
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "Programmatic Inference：将请求编译为自验证程序",
+        "summary": "Hugging Face 博客介绍一种将请求转化为自验证程序的技术。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "1kt6rzwblhm",
@@ -2569,7 +3174,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Perplexity 融资估值达 350 亿美元",
+        "summary": "Perplexity 获 350 亿美元估值融资，企业 AI 转型成效显著。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "1qprgmdryrs",
@@ -2602,7 +3214,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 与 NORAD 联合推出圣诞活动",
+        "summary": "OpenAI 与 NORAD 合作推出圣诞追踪活动，包含多种互动体验。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "2eb7d5m11e2",
@@ -2622,7 +3241,14 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 将 ChatGPT Work 模式并入常规对话",
+        "summary": "OpenAI 取消独立 Work 模式，将高级智能体功能直接整合进常规对话。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
+      }
     },
     {
       "id": "anzu66go7y",
@@ -2658,7 +3284,8 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "zwmz38fdoh",
@@ -2673,8 +3300,8 @@
       "publishedAt": "2026-12-14T19:00:00.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 23,
+      "category": "model",
+      "score": 29,
       "related": [
         {
           "id": "1qprgmdryrs",
@@ -2692,6 +3319,13 @@
           "the-decoder"
         ],
         "firstPublishedAt": "2026-12-14T19:00:00.000Z"
+      },
+      "ai": {
+        "title": "OpenAI 推出 Skydive 加速版 ChatGPT",
+        "summary": "OpenAI 推出基于 GPT-6.1 Terra 的桌面版 ChatGPT，速度大幅提升。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
       }
     },
     {
@@ -2711,7 +3345,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "dupOf": "1p066e3i3b4"
     },
     {
       "id": "1itgtjv9g44",
@@ -2726,8 +3361,15 @@
       "publishedAt": "2026-12-14T18:32:19.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 15
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "iOS 27.3 更新扩展 Siri AI 功能",
+        "summary": "苹果发布 iOS 27.3，扩展 Siri AI 能力并更新多个应用。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "bztylhfape",
@@ -2742,12 +3384,19 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "paper",
-      "score": 32.6,
+      "score": 33.5,
       "metrics": {
-        "points": 292,
-        "comments": 463
+        "points": 326,
+        "comments": 553
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50894420"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
+      "ai": {
+        "title": "AI 将转向人文社科领域论文",
+        "summary": "Hacker News 讨论未来 AI 可能转向人文社科领域。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
     },
     {
       "id": "1mkhtgcwac0",
@@ -2762,8 +3411,15 @@
       "publishedAt": "2026-12-14T18:16:12.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 15
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "苹果推迟 Siri Recap 和 Live Rewind 功能",
+        "summary": "苹果推迟 Siri Recap 和 Live Rewind 功能，保留在测试版中。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "4z1e9bjb3n",
@@ -2795,11 +3451,18 @@
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "语音"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Meet Skydive：让 ChatGPT 实时操控 Mac",
+        "summary": "Skydive 允许 ChatGPT 实时查看并操作 Mac，支持语音和打字指令。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "250hmyin4yn",
@@ -2814,11 +3477,18 @@
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "保险能否解决前沿 AI Agent 风险控制问题？",
+        "summary": "Dean Ball 探讨保险公司如何利用独立评估来定价 AI Agent 的失控风险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "i1hqncs3f6",
@@ -2834,7 +3504,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "苹果 CEO 称 AI 使用频繁",
+        "summary": "苹果 CEO John Ternus 表示他每天多次使用 AI，不仅限于 Siri。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "2fu0ukazpmv",
@@ -2853,12 +3530,19 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 25.6,
+      "score": 25.9,
       "metrics": {
-        "points": 214,
-        "comments": 26
+        "points": 222,
+        "comments": 27
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50893397"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893397",
+      "ai": {
+        "title": "Show HN：Grad 开源后训练栈",
+        "summary": "开发者展示开源的后训练栈 Grad，在特定任务上表现优异。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "1n0zh7izi4f",
@@ -2876,12 +3560,19 @@
       "keywords": [
         "Agent"
       ],
-      "score": 35.6,
+      "score": 35.7,
       "metrics": {
-        "points": 602,
-        "comments": 299
+        "points": 625,
+        "comments": 316
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50893169"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 讨论 Gemini Agent。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:03:27.151Z"
+      }
     },
     {
       "id": "1tb4rg7r1kc",
@@ -2897,7 +3588,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "paper",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "小模型编辑可移除 AI 拒绝行为，但训练防御仍有效",
+        "summary": "微软研究发现，针对 AI 拒绝行为的防御技术仍能有效对抗新的移除技术。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "1g2d2dpkb6c",
@@ -2913,7 +3611,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "当 AI 模型持续变好，企业应投资什么？",
+        "summary": "NVIDIA 探讨在模型持续进步背景下，企业应如何构建专用 AI 系统。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "lkd0e4m2u0",
@@ -2928,8 +3633,15 @@
       "publishedAt": "2026-12-14T17:00:41.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "industry",
-      "score": 30
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "探索 AI 辅助的隐私漏洞发现",
+        "summary": "Meta 工程博客介绍利用 AI 辅助管道测试隐私合规性的实验。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "1avf1c8lepm",
@@ -2945,11 +3657,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Discovery with trust：连接 Agentic Web 与 A…",
+        "summary": "谷歌开发者博客介绍如何通过 ARD 和 AI Catalog 连接企业 AI 与个人 Agent。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     },
     {
       "id": "1wbsngwsfb6",
@@ -2965,7 +3684,14 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Kara 融资 820 万美元用于 AI 芯片冷却",
+        "summary": "Kara 获 820 万美元融资，利用实验室培育钻石冷却 AI 芯片。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "iz3sk3q6v1",
@@ -3022,6 +3748,13 @@
           "techcrunch-ai"
         ],
         "firstPublishedAt": "2026-12-14T17:00:00.000Z"
+      },
+      "ai": {
+        "title": "Gemini AI 获得类似 Muse 的智能体升级",
+        "summary": "Google 对 Gemini 进行大改版，使其更接近 Meta 的 Muse 等智能体。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:18.375Z"
       }
     },
     {
@@ -3056,13 +3789,20 @@
       "publishedAt": "2026-12-14T16:01:18.000Z",
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-15",
-      "category": "agent",
-      "score": 23.1,
+      "category": "opensource",
+      "score": 23.7,
       "metrics": {
-        "points": 146,
-        "comments": 28
+        "points": 157,
+        "comments": 30
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50891904"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 分享一个用于计算 LLM 内存使用的工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:03.913Z"
+      }
     }
   ]
 }

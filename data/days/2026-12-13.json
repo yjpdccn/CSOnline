@@ -40,8 +40,15 @@
       "publishedAt": "2026-12-13T15:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-13",
-      "category": "multimodal",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "研究显示 Tetris 可帮助防御 AI 网络攻击",
+        "summary": "研究显示 Tetris 等游戏可作为防御 AI 网络攻击的工具。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "yzvtme7dbk",
@@ -139,8 +146,15 @@
       "publishedAt": "2026-12-13T13:22:12.000Z",
       "firstSeenAt": "2026-12-14T02:27:46.577Z",
       "day": "2026-12-13",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "AI 在复杂任务中的表现可能超预期",
+        "summary": "AI 在哲学推理和法律分析等复杂任务中表现改善。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-16T05:04:38.908Z"
+      }
     },
     {
       "id": "tzu6ub7c6z",
@@ -750,12 +764,30 @@
       "firstSeenAt": "2026-12-13T02:49:06.287Z",
       "day": "2026-12-13",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "200 名密码学专家联名反对 Anthropic 限制密码学研究。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:09.680Z"
+      },
+      "related": [
+        {
+          "id": "1fdv3yf93tl",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+          "title": "专家警告阻止 AI 研究密码学可能适得其反",
+          "publishedAt": "2026-12-14T15:19:57.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-13T02:30:33.000Z"
       }
     },
     {
