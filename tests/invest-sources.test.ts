@@ -158,7 +158,10 @@ describe("news sources", () => {
   });
 
   describe("华尔街见闻 pages", () => {
-    afterEach(() => vi.unstubAllGlobals());
+    afterEach(() => {
+      vi.unstubAllGlobals();
+      vi.restoreAllMocks();
+    });
     const source = INVEST_SOURCES.find((s) => s.id === "wscn-global")!;
     const page = (ids: number[], next?: string) =>
       new Response(JSON.stringify({ data: { items: ids.map((id) => ({ id, title: `快讯 ${id}`, display_time: 1_797_000_000 + id, score: 2 })), next_cursor: next } }), { status: 200 });
@@ -167,6 +170,18 @@ describe("news sources", () => {
       const fetchMock = vi.fn(async (url: string | URL | Request) => {
         if (!String(url).includes("cursor=")) return page([1, 2], "c2");
         throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+      });
+      vi.stubGlobal("fetch", fetchMock);
+      expect((await fetchWscn(source)).map((i) => i.key)).toEqual(["wscn:1", "wscn:2"]);
+      expect(fetchMock).toHaveBeenCalledTimes(3);
+    });
+
+    it("tries the first page a third time when it hangs twice", async () => {
+      vi.spyOn(Math, "random").mockReturnValue(0);
+      let hangs = 2;
+      const fetchMock = vi.fn(async () => {
+        if (hangs-- > 0) throw new DOMException("The operation was aborted due to timeout", "TimeoutError");
+        return page([1, 2]);
       });
       vi.stubGlobal("fetch", fetchMock);
       expect((await fetchWscn(source)).map((i) => i.key)).toEqual(["wscn:1", "wscn:2"]);
