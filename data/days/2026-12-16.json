@@ -14,10 +14,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 34.9,
+      "score": 35.1,
       "metrics": {
-        "points": 568,
-        "comments": 226
+        "points": 605,
+        "comments": 239
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921426"
     },
@@ -120,6 +120,26 @@
       "day": "2026-12-16",
       "category": "industry",
       "score": 15
+    },
+    {
+      "id": "4ql6wjletp",
+      "key": "gh:sirillm/siri-llm",
+      "title": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "excerpt": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-16T14:01:50.000Z",
+      "firstSeenAt": "2026-12-17T14:02:28.883Z",
+      "day": "2026-12-16",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 21.6,
+      "metrics": {
+        "stars": 1206
+      }
     },
     {
       "id": "63jz6si7wz",
@@ -359,10 +379,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 28.6,
+      "score": 30,
       "metrics": {
-        "stars": 71464,
-        "starsToday": 753
+        "stars": 72034,
+        "starsToday": 1270
       },
       "ai": {
         "title": "claude-code-best-practice：从 vibe coding…",
@@ -394,7 +414,7 @@
       ],
       "score": 25.8,
       "metrics": {
-        "stars": 1927,
+        "stars": 2061,
         "starsToday": 523
       },
       "ai": {
@@ -595,10 +615,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 35.9,
+      "score": 36,
       "metrics": {
-        "points": 560,
-        "comments": 339
+        "points": 572,
+        "comments": 346
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50917761"
     },
@@ -900,10 +920,18 @@
           "url": "https://36kr.com/p/4114123072440067",
           "title": "趁圣诞节多睡点，明年 AI 节奏是今年的十倍",
           "publishedAt": "2026-12-16T01:45:28.805Z"
+        },
+        {
+          "id": "1ol5lqax2zn",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4115880959854341",
+          "title": "惊世预警，“明年AI带来的冲击感，将是今年的10倍”",
+          "publishedAt": "2026-12-17T07:13:04.635Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-flash",
           "36kr-ai"
@@ -1121,7 +1149,7 @@
       "score": 22.7,
       "metrics": {
         "points": 115,
-        "comments": 63
+        "comments": 65
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50916885"
     },
@@ -1387,12 +1415,30 @@
       "firstSeenAt": "2026-12-16T11:44:04.007Z",
       "day": "2026-12-16",
       "category": "agent",
-      "score": 22,
+      "score": 30,
       "ai": {
         "summary": "火山引擎发布豆包座舱助手双擎版，在车载端侧部署大模型，AIVA ME7 首搭。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T11:46:47.199Z"
+      },
+      "related": [
+        {
+          "id": "1qogj8pdmwb",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+          "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+          "publishedAt": "2026-12-17T12:16:22.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-16T07:10:00.000Z"
       }
     },
     {
@@ -1785,10 +1831,10 @@
       "firstSeenAt": "2026-12-16T11:44:04.007Z",
       "day": "2026-12-16",
       "category": "agent",
-      "score": 35.5,
+      "score": 35.6,
       "metrics": {
-        "points": 502,
-        "comments": 288
+        "points": 507,
+        "comments": 294
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
       "aiAttempts": 1
@@ -1920,13 +1966,52 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "豆包工作日活破1200万，豆包工作与飞书企业客户ARR超65亿元。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T11:47:05.723Z"
+      },
+      "related": [
+        {
+          "id": "j0xe06dyu0",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
+          "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+          "publishedAt": "2026-12-17T12:51:08.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-16T03:09:58.636Z"
       }
+    },
+    {
+      "id": "1ociaesvf50",
+      "key": "hf:loyalai/loyal-6gb",
+      "title": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 文本生成 · 340 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-16T02:51:33.000Z",
+      "firstSeenAt": "2026-12-17T14:02:28.883Z",
+      "day": "2026-12-16",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 26.7,
+      "metrics": {
+        "likes": 340
+      },
+      "skipLlm": true
     },
     {
       "id": "caxkarus4q",
@@ -2292,10 +2377,10 @@
       "firstSeenAt": "2026-12-16T11:44:04.007Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 26.9,
+      "score": 27,
       "metrics": {
-        "points": 193,
-        "comments": 101
+        "points": 196,
+        "comments": 102
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50913660",
       "aiAttempts": 1
@@ -2599,8 +2684,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 1170,
-        "comments": 397
+        "points": 1197,
+        "comments": 400
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50913048",
       "aiAttempts": 2,
@@ -2781,7 +2866,7 @@
       "categoryLocked": true,
       "score": 30.1,
       "metrics": {
-        "upvotes": 238,
+        "upvotes": 255,
         "comments": 2
       },
       "ai": {
@@ -2811,9 +2896,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 23,
+      "score": 23.6,
       "metrics": {
-        "upvotes": 68,
+        "upvotes": 74,
         "comments": 3
       },
       "ai": {
@@ -3023,10 +3108,10 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "model",
-      "score": 48.4,
+      "score": 48.5,
       "metrics": {
-        "points": 607,
-        "comments": 180
+        "points": 610,
+        "comments": 184
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
       "related": [
@@ -3047,8 +3132,8 @@
         ],
         "firstPublishedAt": "2026-12-15T09:55:26.000Z",
         "metrics": {
-          "points": 607,
-          "comments": 180
+          "points": 610,
+          "comments": 184
         }
       },
       "aiAttempts": 2,
@@ -3072,10 +3157,10 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 34.8,
+      "score": 35,
       "metrics": {
-        "points": 388,
-        "comments": 439
+        "points": 398,
+        "comments": 448
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
       "ai": {
@@ -3521,13 +3606,31 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "agent",
-      "score": 30,
+      "score": 38,
       "ai": {
         "title": "动态怪异机器编程",
         "summary": "OpenAI 利用 GPT-6 Cyber 和动态怪异机器编程评估 NGINX HTTP/2 漏洞。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:02:00.684Z"
+      },
+      "related": [
+        {
+          "id": "4ylu7l3447",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+          "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+          "publishedAt": "2026-12-17T12:03:01.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-15T18:00:00.000Z"
       }
     },
     {
@@ -3738,10 +3841,10 @@
       "day": "2026-12-16",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 27.1,
+      "score": 30,
       "metrics": {
-        "stars": 10247,
-        "starsToday": 621
+        "stars": 10802,
+        "starsToday": 1238
       },
       "aiAttempts": 2,
       "ai": {
@@ -3792,7 +3895,7 @@
       ],
       "score": 25.7,
       "metrics": {
-        "points": 158,
+        "points": 159,
         "comments": 109
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50906936",
@@ -3843,10 +3946,10 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "industry",
-      "score": 29,
+      "score": 29.1,
       "metrics": {
-        "points": 246,
-        "comments": 127
+        "points": 247,
+        "comments": 128
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
       "ai": {

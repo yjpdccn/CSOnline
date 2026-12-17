@@ -143,8 +143,8 @@
       "category": "paper",
       "score": 34.6,
       "metrics": {
-        "points": 520,
-        "comments": 198
+        "points": 523,
+        "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
       "ai": {
@@ -729,7 +729,25 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22
+      "score": 30,
+      "related": [
+        {
+          "id": "2377r80v7o0",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
+          "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+          "publishedAt": "2026-12-17T07:19:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-12-15T11:36:46.402Z"
+      }
     },
     {
       "id": "1q6zzrj17r0",
@@ -1397,9 +1415,9 @@
         "MCP",
         "本地部署"
       ],
-      "score": 22,
+      "score": 24.3,
       "metrics": {
-        "stars": 1285
+        "stars": 1890
       }
     },
     {
@@ -2957,7 +2975,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 19520
+        "stars": 23521
       },
       "ai": {
         "title": "freefall：OpenAI Skydive 的开源替代方案",
@@ -3156,9 +3174,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 26.1,
+      "score": 29.2,
       "metrics": {
-        "upvotes": 107,
+        "upvotes": 162,
         "comments": 2
       },
       "ai": {
@@ -3251,11 +3269,11 @@
         "语音",
         "本地部署"
       ],
-      "score": 59,
+      "score": 60,
       "metrics": {
-        "stars": 3193,
-        "points": 444,
-        "comments": 117
+        "stars": 4249,
+        "points": 557,
+        "comments": 147
       },
       "ai": {
         "title": "OpenSky：OpenAI Skydive 的开源替代品",
@@ -3922,6 +3940,30 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:04:18.375Z"
+      }
+    },
+    {
+      "id": "pdlzy7d5st",
+      "key": "gh:nexu-io/opentv",
+      "title": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "excerpt": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, S…",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-14T16:35:31.000Z",
+      "firstSeenAt": "2026-12-17T14:02:28.883Z",
+      "day": "2026-12-15",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 19.7,
+      "metrics": {
+        "stars": 852
       }
     },
     {
