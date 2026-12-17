@@ -324,7 +324,7 @@
         "metrics": {
           "points": 2342,
           "comments": 999,
-          "likes": 3053
+          "likes": 3306
         }
       },
       "aiAttempts": 2,
@@ -397,13 +397,31 @@
       "firstSeenAt": "2026-12-15T08:35:02.648Z",
       "day": "2026-12-14",
       "category": "paper",
-      "score": 30,
+      "score": 38,
       "ai": {
         "title": "OpenAI 计划保持人类对超级智能的掌控",
         "summary": "OpenAI 计划保持 AI 研究在人类指导下，不追求完全递归自我改进。",
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:04:38.908Z"
+      },
+      "related": [
+        {
+          "id": "15exxze2urt",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+          "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+          "publishedAt": "2026-12-16T16:19:42.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-14T12:00:00.000Z"
       }
     },
     {
@@ -552,7 +570,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 107778,
+        "stars": 108757,
         "starsToday": 3193
       },
       "aiAttempts": 1,
@@ -2725,8 +2743,8 @@
         }
       ],
       "metrics": {
-        "points": 921,
-        "comments": 440
+        "points": 943,
+        "comments": 454
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50899404"
     },

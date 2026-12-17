@@ -1742,22 +1742,6 @@
       ],
       "related": [
         {
-          "id": "1cdw0j4llbe",
-          "sourceId": "anthropic",
-          "sourceName": "Anthropic",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "publishedAt": "2026-12-02T17:00:00.000Z"
-        },
-        {
-          "id": "267xng4ple9",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
-          "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
-          "publishedAt": "2026-12-04T11:27:36.000Z"
-        },
-        {
           "id": "gnloyf1yok",
           "sourceId": "openai",
           "sourceName": "OpenAI",
@@ -1783,15 +1767,14 @@
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 5,
         "sources": [
           "anthropic",
           "hackernews",
-          "the-decoder",
           "openai",
           "36kr-ai"
         ],
-        "firstPublishedAt": "2026-12-02T17:00:00.000Z",
+        "firstPublishedAt": "2026-12-05T09:00:00.000Z",
         "metrics": {
           "points": 1248,
           "comments": 831

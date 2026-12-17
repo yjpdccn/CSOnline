@@ -815,8 +815,7 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "paper",
-      "score": 15,
-      "dupOf": "254ryfgtbad"
+      "score": 15
     },
     {
       "id": "1klgolpb171",
@@ -3028,21 +3027,8 @@
       "firstSeenAt": "2026-12-04T01:03:44.249Z",
       "day": "2026-12-04",
       "category": "model",
-      "score": 88.6,
+      "score": 52,
       "related": [
-        {
-          "id": "29qtu87y0rg",
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50747624",
-          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-          "publishedAt": "2026-12-03T15:52:34.000Z"
-        },
-        {
-          "sourceId": "github-new",
-          "sourceName": "GitHub 新星项目",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-        },
         {
           "id": "1ff98zmk532",
           "sourceId": "36kr-ai",
@@ -3093,22 +3079,15 @@
         }
       ],
       "story": {
-        "reports": 9,
+        "reports": 7,
         "sources": [
           "36kr-flash",
-          "hackernews",
-          "github-new",
           "36kr-ai",
           "leiphone",
           "the-decoder",
           "infoq-cn"
         ],
-        "firstPublishedAt": "2026-12-03T15:52:34.000Z",
-        "metrics": {
-          "points": 567,
-          "comments": 204,
-          "stars": 1259
-        }
+        "firstPublishedAt": "2026-12-03T23:51:24.483Z"
       },
       "ai": {
         "summary": "MiniMax 发布原生多模态模型 M4，拥有 2.74 万亿参数，支持百万 Token 上下文。",
@@ -3231,16 +3210,8 @@
       "firstSeenAt": "2026-12-04T11:32:44.476Z",
       "day": "2026-12-04",
       "category": "model",
-      "score": 70,
+      "score": 68.2,
       "related": [
-        {
-          "id": "5m59sjeo7m",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "title": "Qwen/Qwen4-35B-A3B",
-          "publishedAt": "2026-12-03T02:45:46.000Z"
-        },
         {
           "id": "gqunw1pd0h",
           "sourceId": "hf-models",
@@ -3275,15 +3246,15 @@
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 5,
         "sources": [
           "hf-blog",
           "hf-models",
           "the-decoder"
         ],
-        "firstPublishedAt": "2026-12-03T02:45:46.000Z",
+        "firstPublishedAt": "2026-12-04T00:00:00.000Z",
         "metrics": {
-          "likes": 7541
+          "likes": 849
         }
       },
       "ai": {
