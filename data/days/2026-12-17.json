@@ -2,6 +2,166 @@
   "day": "2026-12-17",
   "items": [
     {
+      "id": "13i93jfuyoh",
+      "key": "url:leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "excerpt": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统。 30 小时后，这支团队累计完成 36612 次数据库写入和 311734 次读取，整个项目的输出 Token 用量降到了此前方案的约三分之一。 没有预设好的消息协议，没有写死的任务分工，Lead Agent 拿到 Git 和 SQL 数据库后…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T15:57:00.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "18l0zxqtgcw",
+      "key": "url:infoq.cn/article/ETLLqQ71SbDg9tDUNoF5",
+      "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+      "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T15:48:09.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "multimodal",
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 18,
+      "dupOf": "1pe7ocdwsiw"
+    },
+    {
+      "id": "kmgv8hqjb7",
+      "key": "url:infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T15:39:47.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22,
+      "dupOf": "13tavbpyuh0"
+    },
+    {
+      "id": "t32asfxk07",
+      "key": "url:twitter.com/MistralAI/status/2133584867233268201",
+      "title": "New Mistral Model",
+      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-17T15:30:01.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 22.2,
+      "metrics": {
+        "points": 129,
+        "comments": 26
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50937281"
+    },
+    {
+      "id": "6ywh6hmg94",
+      "key": "url:techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "1wi3gh40wxl",
+      "key": "url:the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records",
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "excerpt": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI search…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-17T15:19:58.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "1i640e9b0q",
+      "key": "url:the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon",
+      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "excerpt": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-17T15:06:45.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 15
+    },
+    {
+      "id": "xbudf23am4",
+      "key": "url:theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "excerpt": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her ext…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "1q17n2dzemv",
+      "key": "url:techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 15
+    },
+    {
       "id": "1t1nfix6lny",
       "key": "gh:google-gemini/gemini-skills",
       "title": "google-gemini/gemini-skills",
@@ -19,10 +179,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.6,
+      "score": 21.2,
       "metrics": {
-        "stars": 5710,
-        "starsToday": 242
+        "stars": 6017,
+        "starsToday": 265
       }
     },
     {
@@ -45,7 +205,7 @@
       ],
       "score": 23.2,
       "metrics": {
-        "stars": 64999,
+        "stars": 65368,
         "starsToday": 359
       },
       "ai": {
@@ -55,6 +215,42 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-17T14:03:41.609Z"
       }
+    },
+    {
+      "id": "1jcor741x2o",
+      "key": "url:blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "excerpt": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "lang": "en",
+      "sourceId": "google-ai",
+      "sourceName": "Google AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "agent",
+      "score": 30
+    },
+    {
+      "id": "2faqfnyiffl",
+      "key": "url:economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-17T13:40:46.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 25.8,
+      "metrics": {
+        "points": 111,
+        "comments": 303
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
     },
     {
       "id": "k449y3cgsg",
@@ -353,6 +549,55 @@
       "score": 18
     },
     {
+      "id": "xbc39isqbm",
+      "key": "url:mistral.ai/news/mistral-5",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "lang": "en",
+      "sourceId": "mistral",
+      "sourceName": "Mistral AI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 63.3,
+      "metrics": {
+        "points": 990,
+        "comments": 269
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50940325"
+        }
+      ],
+      "related": [
+        {
+          "id": "b7scww5yhq",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50937919",
+          "title": "Mistral 5 Flash and Nano",
+          "publishedAt": "2026-12-17T16:05:10.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "mistral",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-17T12:00:06.000Z",
+        "metrics": {
+          "points": 990,
+          "comments": 269
+        }
+      }
+    },
+    {
       "id": "1vkbp1hc1c4",
       "key": "url:jiqizhixin.com/articles/2026-12-17-13",
       "title": "这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成",
@@ -405,6 +650,41 @@
       "firstSeenAt": "2026-12-17T14:02:28.883Z",
       "day": "2026-12-17",
       "category": "multimodal",
+      "score": 18
+    },
+    {
+      "id": "kad61x3b5e",
+      "key": "url:qbitai.com/2026/12/517829.html",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "excerpt": "跨本体跨任务零样本泛化",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T11:50:19.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "agent",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "db5rnbp2mn",
+      "key": "url:qbitai.com/2026/12/517821.html",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "excerpt": "24小时AI自主科研系统，完全开源",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T11:48:44.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
       "score": 18
     },
     {
@@ -473,6 +753,22 @@
       "day": "2026-12-17",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "k69x4ick22",
+      "key": "url:qbitai.com/2026/12/517805.html",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "excerpt": "国产算力生态迎来新变量",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T10:54:26.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "model",
+      "score": 28
     },
     {
       "id": "fhc3kzxu6r",
@@ -626,6 +922,22 @@
       "score": 18
     },
     {
+      "id": "ssasf3vbli",
+      "key": "url:qbitai.com/2026/12/517786.html",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
+      "excerpt": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T10:00:11.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "11pd2jlgkb2",
       "key": "url:leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
       "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
@@ -690,6 +1002,23 @@
       "score": 18
     },
     {
+      "id": "1bb6fw292yf",
+      "key": "url:qbitai.com/2026/12/517780.html",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
+      "excerpt": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T09:49:46.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1buzcfmqwtl"
+    },
+    {
       "id": "2am5p5dq14b",
       "key": "url:36kr.com/p/4116051510461958",
       "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
@@ -706,7 +1035,44 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "dupOf": "22xa4i6dp7v"
+    },
+    {
+      "id": "22xa4i6dp7v",
+      "key": "url:qbitai.com/2026/12/517765.html",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T09:34:39.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "paper",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 26,
+      "related": [
+        {
+          "id": "2am5p5dq14b",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4116051510461958",
+          "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+          "publishedAt": "2026-12-17T09:43:26.972Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-17T09:34:39.000Z"
+      }
     },
     {
       "id": "1leywwakjew",
@@ -739,7 +1105,25 @@
       "firstSeenAt": "2026-12-17T14:02:28.883Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1bb6fw292yf",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517780.html",
+          "title": "AIROB消费级四足机器人Brio首次公开亮相",
+          "publishedAt": "2026-12-17T09:49:46.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-17T09:33:00.000Z"
+      }
     },
     {
       "id": "pa8rjii7a5",
@@ -755,10 +1139,10 @@
       "firstSeenAt": "2026-12-17T14:02:28.883Z",
       "day": "2026-12-17",
       "category": "model",
-      "score": 37.8,
+      "score": 41.8,
       "metrics": {
-        "points": 349,
-        "comments": 139
+        "points": 713,
+        "comments": 326
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50933107",
       "ai": {
@@ -1069,6 +1453,22 @@
       "score": 18
     },
     {
+      "id": "y3rj056q7n",
+      "key": "url:qbitai.com/2026/12/517698.html",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "url": "https://www.qbitai.com/2026/12/517698.html",
+      "excerpt": "亚马逊云科技提出「纵深信任」",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T07:50:00.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "f3z7dbb2rv",
       "key": "url:jiqizhixin.com/articles/2026-12-17-8",
       "title": "6台相机如何搞定空间/体积视频重建？清华等斩获SIGGRAPH Asia 2026顶级挑战赛冠军",
@@ -1138,7 +1538,8 @@
         "Agent",
         "具身智能"
       ],
-      "score": 22
+      "score": 22,
+      "dupOf": "1iyouh1qbgk"
     },
     {
       "id": "1ol5lqax2zn",
@@ -1234,6 +1635,43 @@
       "score": 22
     },
     {
+      "id": "1iyouh1qbgk",
+      "key": "url:qbitai.com/2026/12/517693.html",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
+      "excerpt": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T06:04:03.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 30,
+      "related": [
+        {
+          "id": "hptvliqksy",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4115807152064000",
+          "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+          "publishedAt": "2026-12-17T07:14:21.651Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-17T06:04:03.000Z"
+      }
+    },
+    {
       "id": "1wfavajy3yr",
       "key": "url:infoq.cn/article/TTdu9ZJfBROHaem233aN",
       "title": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
@@ -1247,6 +1685,23 @@
       "day": "2026-12-17",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "vhyu1979i1",
+      "key": "url:qbitai.com/2026/12/517687.html",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "url": "https://www.qbitai.com/2026/12/517687.html",
+      "excerpt": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T05:39:59.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "17vw0e22pog"
     },
     {
       "id": "1gspppzsohu",
@@ -1322,10 +1777,10 @@
       "firstSeenAt": "2026-12-17T14:02:28.883Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 31.7,
+      "score": 33.1,
       "metrics": {
-        "points": 279,
-        "comments": 278
+        "points": 314,
+        "comments": 337
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
       "aiAttempts": 1,
@@ -1334,7 +1789,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-17T14:03:41.609Z"
-      }
+      },
+      "excerpt": "https://www.youtube.com/watch?v=z8LU6oyhloM"
     },
     {
       "id": "1n2p6kajm73",
@@ -1367,7 +1823,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22
+      "score": 22,
+      "dupOf": "y146t74f8p"
     },
     {
       "id": "1mpocj3n1wy",
@@ -1403,6 +1860,23 @@
       "day": "2026-12-17",
       "category": "paper",
       "score": 18
+    },
+    {
+      "id": "jmw3fhff8p",
+      "key": "url:qbitai.com/2026/12/517675.html",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "excerpt": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-17T03:24:00.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "multimodal",
+      "score": 22,
+      "dupOf": "y146t74f8p"
     },
     {
       "id": "17d2lcw0vsf",
@@ -1457,7 +1931,25 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "vhyu1979i1",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517687.html",
+          "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+          "publishedAt": "2026-12-17T05:39:59.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-17T03:10:00.000Z"
+      }
     },
     {
       "id": "1pe7ocdwsiw",
@@ -1473,7 +1965,7 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "multimodal",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "1leywwakjew",
@@ -1482,13 +1974,22 @@
           "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
           "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
           "publishedAt": "2026-12-17T09:33:28.000Z"
+        },
+        {
+          "id": "18l0zxqtgcw",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+          "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+          "publishedAt": "2026-12-17T15:48:09.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-ai",
-          "the-decoder"
+          "the-decoder",
+          "infoq-cn"
         ],
         "firstPublishedAt": "2026-12-17T02:57:54.966Z"
       }
@@ -2131,10 +2632,10 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.3,
+      "score": 21.6,
       "metrics": {
-        "upvotes": 53,
-        "comments": 1
+        "upvotes": 55,
+        "comments": 2
       }
     },
     {
@@ -2152,10 +2653,10 @@
       "day": "2026-12-17",
       "category": "paper",
       "categoryLocked": true,
-      "score": 25.3,
+      "score": 25.5,
       "metrics": {
-        "upvotes": 96,
-        "comments": 2
+        "upvotes": 98,
+        "comments": 3
       },
       "aiAttempts": 1,
       "ai": {
@@ -2185,8 +2686,8 @@
       ],
       "score": 30.1,
       "metrics": {
-        "upvotes": 189,
-        "comments": 1
+        "upvotes": 192,
+        "comments": 2
       },
       "ai": {
         "title": "Embodied-SafeWorld：具身 AI 安全基准",
@@ -2195,6 +2696,72 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-17T14:03:41.609Z"
       }
+    },
+    {
+      "id": "qxd40hamz0",
+      "key": "url:machinelearning.apple.com/research/relevance-gated-personalization",
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+      "excerpt": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "multimodal",
+      "score": 30
+    },
+    {
+      "id": "2f58s7ulz4s",
+      "key": "url:machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "excerpt": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "paper",
+      "score": 30
+    },
+    {
+      "id": "27irp3yb2b9",
+      "key": "url:huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "1ilagcdv8i6",
+      "key": "url:huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-17",
+      "category": "industry",
+      "score": 30
     },
     {
       "id": "126n97lwmnr",
@@ -2260,8 +2827,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1664,
-        "comments": 746
+        "points": 1803,
+        "comments": 799
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
       "aiAttempts": 1,
@@ -2286,10 +2853,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 31.6,
+      "score": 33.9,
       "metrics": {
-        "points": 368,
-        "comments": 105
+        "points": 478,
+        "comments": 141
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
       "ai": {
@@ -2346,7 +2913,25 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 15
+      "score": 23,
+      "related": [
+        {
+          "id": "1w3bzv9mkb6",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "publishedAt": "2026-12-17T21:56:23.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-16T20:40:00.000Z"
+      }
     },
     {
       "id": "fn9ilj6tos",
@@ -2377,10 +2962,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "agent",
-      "score": 55.3,
+      "score": 56,
       "metrics": {
-        "points": 336,
-        "comments": 127
+        "points": 358,
+        "comments": 141
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
       "related": [
@@ -2415,21 +3000,30 @@
           "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
           "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
           "publishedAt": "2026-12-17T11:56:38.000Z"
+        },
+        {
+          "id": "kmgv8hqjb7",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+          "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+          "publishedAt": "2026-12-17T15:39:47.000Z"
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 6,
         "sources": [
           "hackernews",
           "deepmind",
           "36kr-flash",
           "36kr-ai",
-          "the-decoder"
+          "the-decoder",
+          "infoq-cn"
         ],
         "firstPublishedAt": "2026-12-16T20:03:38.000Z",
         "metrics": {
-          "points": 336,
-          "comments": 127
+          "points": 358,
+          "comments": 141
         }
       },
       "ai": {
@@ -2485,10 +3079,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "paper",
-      "score": 26.4,
+      "score": 26.6,
       "metrics": {
-        "points": 170,
-        "comments": 121
+        "points": 173,
+        "comments": 128
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
       "aiAttempts": 1,
@@ -2640,9 +3234,9 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 23.6,
+      "score": 23.7,
       "metrics": {
-        "points": 135,
+        "points": 136,
         "comments": 61
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
@@ -2684,10 +3278,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 27.4,
+      "score": 28.1,
       "metrics": {
-        "points": 156,
-        "comments": 251
+        "points": 167,
+        "comments": 272
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
       "ai": {
@@ -2765,10 +3359,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "model",
-      "score": 33.9,
+      "score": 34.2,
       "metrics": {
-        "points": 228,
-        "comments": 95
+        "points": 234,
+        "comments": 99
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
       "ai": {
@@ -2811,10 +3405,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 29.2,
+      "score": 29.5,
       "metrics": {
-        "points": 214,
-        "comments": 213
+        "points": 219,
+        "comments": 226
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
       "ai": {
@@ -2838,10 +3432,10 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 35,
+      "score": 35.3,
       "metrics": {
-        "points": 554,
-        "comments": 229
+        "points": 613,
+        "comments": 260
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
       "ai": {
@@ -2867,8 +3461,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 525,
-        "comments": 387
+        "points": 549,
+        "comments": 403
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
       "ai": {
@@ -2928,8 +3522,8 @@
       "category": "model",
       "score": 85.9,
       "metrics": {
-        "points": 723,
-        "comments": 330
+        "points": 737,
+        "comments": 337
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
       "alsoOn": [
@@ -2967,8 +3561,8 @@
         ],
         "firstPublishedAt": "2026-12-16T16:00:00.000Z",
         "metrics": {
-          "points": 723,
-          "comments": 330
+          "points": 737,
+          "comments": 337
         }
       },
       "ai": {

@@ -324,7 +324,7 @@
         "metrics": {
           "points": 2342,
           "comments": 999,
-          "likes": 3452
+          "likes": 3614
         }
       },
       "aiAttempts": 2,
@@ -441,7 +441,34 @@
       "keywords": [
         "语音"
       ],
-      "score": 22
+      "score": 38,
+      "related": [
+        {
+          "id": "jmw3fhff8p",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517675.html",
+          "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+          "publishedAt": "2026-12-17T03:24:00.000Z"
+        },
+        {
+          "id": "zwhpj41gaa",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+          "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+          "publishedAt": "2026-12-17T03:56:28.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "36kr-flash",
+          "qbitai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-14T11:26:29.741Z"
+      }
     },
     {
       "id": "6gug9qlkcx",
@@ -1555,6 +1582,26 @@
       "day": "2026-12-14",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "baddyeb1pz",
+      "key": "gh:ds-kimi/keytremor",
+      "title": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "excerpt": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-14T05:09:41.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-14",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 18.6,
+      "metrics": {
+        "stars": 695
+      }
     },
     {
       "id": "3z1jxkb9f5",

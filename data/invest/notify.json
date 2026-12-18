@@ -1,14 +1,24 @@
 {
   "sent": {
-    "alert:rate:cb:boj:2026-12-15": {
-      "hash": "rate:cb:boj:2026-12-15",
-      "label": "日本央行势将以加息为历史性一年收官 后续或进一步上调政策利率",
+    "alert:move:ndx:2026-12-17": {
+      "hash": "move:ndx:2026-12-17",
+      "label": "纳斯达克100 12月17日上涨 4.4%",
       "kind": "event"
     },
-    "alert:policy:11yfxuyclsm": {
-      "hash": "policy:11yfxuyclsm",
-      "label": "财政部发布调整消费税征收环节等有关事项",
+    "alert:move:spx:2026-12-17": {
+      "hash": "move:spx:2026-12-17",
+      "label": "标普500 12月17日上涨 3.2%",
       "kind": "event"
+    },
+    "alert:rate:cb:boe:2026-12-17": {
+      "hash": "rate:cb:boe:2026-12-17",
+      "label": "英国央行行长贝利：我们投票决定维持利率不变，但这是一个票数接近的决定",
+      "kind": "event"
+    },
+    "alert:stop:paused:019172": {
+      "hash": "stop:paused:019172",
+      "label": "摩根纳斯达克100指数(QDII)人民币A（019172）暂停申购",
+      "kind": "suggestion"
     },
     "alert:replace:008702:008701": {
       "hash": "replace:008702:008701",
@@ -18,11 +28,6 @@
     "alert:replace:007466:020602": {
       "hash": "replace:007466:020602",
       "label": "华泰柏瑞中证红利低波ETF联接A（007466）",
-      "kind": "suggestion"
-    },
-    "alert:replace:050025:017641": {
-      "hash": "replace:050025:017641",
-      "label": "博时标普500ETF联接A（050025）",
       "kind": "suggestion"
     },
     "alert:stop:premium:513500": {
@@ -53,6 +58,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-15T08:35:02.648Z",
-  "held": "2026-12-17T14:02:28.883Z"
+  "lastSentAt": "2026-12-18T02:17:48.029Z"
 }

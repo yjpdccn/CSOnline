@@ -1335,7 +1335,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 18688,
+        "stars": 19237,
         "starsToday": 2615
       },
       "ai": {
@@ -2246,50 +2246,13 @@
       "keywords": [
         "图像生成"
       ],
-      "score": 46.5,
+      "score": 25,
       "ai": {
         "title": "Black Forest Labs 发布 FLUX 3.1",
         "summary": "Black Forest Labs 推出 FLUX 3.1 图像模型，支持 1MP 图像三秒生成与编辑。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-05T19:15:35.678Z"
-      },
-      "related": [
-        {
-          "id": "20iq7mayaqw",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/black-forest-labs/flung-8b",
-          "title": "black-forest-labs/flung-8b",
-          "publishedAt": "2026-12-04T09:17:50.000Z"
-        },
-        {
-          "id": "29y5y1nt7du",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
-          "title": "Black Forest Labs 收购机器人公司",
-          "publishedAt": "2026-12-10T11:58:48.000Z"
-        },
-        {
-          "id": "34m7zhpx9v",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
-          "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
-          "publishedAt": "2026-12-10T19:35:48.000Z"
-        }
-      ],
-      "story": {
-        "reports": 4,
-        "sources": [
-          "the-decoder",
-          "hf-models"
-        ],
-        "firstPublishedAt": "2026-12-04T09:17:50.000Z",
-        "metrics": {
-          "likes": 548
-        }
       }
     },
     {

@@ -18,7 +18,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 3452
+        "likes": 3614
       },
       "skipLlm": true,
       "dupOf": "vgdgojz0a"
@@ -181,9 +181,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19.3,
+      "score": 19.5,
       "metrics": {
-        "stars": 794
+        "stars": 821
       }
     },
     {
@@ -278,9 +278,9 @@
         "Agent",
         "MCP"
       ],
-      "score": 18.7,
+      "score": 19,
       "metrics": {
-        "stars": 703
+        "stars": 740
       }
     },
     {
@@ -337,9 +337,9 @@
       "day": "2026-12-12",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.9,
+      "score": 21,
       "metrics": {
-        "stars": 1062
+        "stars": 1080
       }
     },
     {
@@ -935,10 +935,26 @@
           "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
           "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
           "publishedAt": "2026-12-17T12:47:00.000Z"
+        },
+        {
+          "id": "278cuqcuia6",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "publishedAt": "2026-12-17T18:53:08.000Z"
+        },
+        {
+          "id": "107dp5bnfwb",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4116904126482432",
+          "title": "GPT-6.3 炸场之后，AI 视频的「中间层」正在塌陷",
+          "publishedAt": "2026-12-17T23:43:07.000Z"
         }
       ],
       "story": {
-        "reports": 19,
+        "reports": 21,
         "sources": [
           "jiqizhixin",
           "verge-ai",
@@ -1123,7 +1139,7 @@
       ],
       "score": 19.9,
       "metrics": {
-        "stars": 879
+        "stars": 890
       }
     },
     {
@@ -1218,6 +1234,30 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-13T02:50:41.511Z"
       }
+    },
+    {
+      "id": "2fobs87wz7m",
+      "key": "gh:flowith-ai/awesome-gpt-6.3-astra",
+      "title": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "excerpt": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-12T02:31:50.000Z",
+      "firstSeenAt": "2026-12-18T02:17:48.029Z",
+      "day": "2026-12-12",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18.3,
+      "metrics": {
+        "stars": 653
+      },
+      "dupOf": "2f9jgz3177"
     },
     {
       "id": "r72tssdop6",
@@ -1547,7 +1587,7 @@
       "categoryLocked": true,
       "score": 20.9,
       "metrics": {
-        "stars": 1052
+        "stars": 1055
       }
     },
     {
@@ -1615,7 +1655,7 @@
       ],
       "score": 21.4,
       "metrics": {
-        "stars": 1156
+        "stars": 1166
       },
       "aiAttempts": 1,
       "ai": {
@@ -1749,7 +1789,7 @@
       "firstSeenAt": "2026-12-12T04:08:36.808Z",
       "day": "2026-12-12",
       "category": "model",
-      "score": 90,
+      "score": 98.3,
       "metrics": {
         "points": 1760,
         "comments": 999
@@ -1786,6 +1826,14 @@
           "url": "https://36kr.com/p/4108553687549700",
           "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
           "publishedAt": "2026-12-12T01:28:56.131Z"
+        },
+        {
+          "id": "2fobs87wz7m",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+          "title": "flowith-ai/awesome-gpt-6.3-astra",
+          "publishedAt": "2026-12-12T02:31:50.000Z"
         },
         {
           "id": "1emymck4fex",
@@ -1853,12 +1901,13 @@
         }
       ],
       "story": {
-        "reports": 13,
+        "reports": 14,
         "sources": [
           "openai",
           "hackernews",
           "simonw",
           "36kr-ai",
+          "github-new",
           "qbitai",
           "the-decoder",
           "jiqizhixin"
@@ -1866,7 +1915,8 @@
         "firstPublishedAt": "2026-12-11T19:00:00.000Z",
         "metrics": {
           "points": 1760,
-          "comments": 999
+          "comments": 999,
+          "stars": 653
         }
       },
       "ai": {
