@@ -1709,7 +1709,7 @@
       "firstSeenAt": "2026-12-05T19:13:41.706Z",
       "day": "2026-12-06",
       "category": "industry",
-      "score": 80,
+      "score": 72,
       "metrics": {
         "points": 1248,
         "comments": 831
@@ -1723,14 +1723,6 @@
         }
       ],
       "related": [
-        {
-          "id": "gnloyf1yok",
-          "sourceId": "openai",
-          "sourceName": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "publishedAt": "2026-12-05T09:00:00.000Z"
-        },
         {
           "id": "nj5xpvr8b3",
           "sourceId": "36kr-ai",
@@ -1749,14 +1741,13 @@
         }
       ],
       "story": {
-        "reports": 5,
+        "reports": 4,
         "sources": [
           "anthropic",
           "hackernews",
-          "openai",
           "36kr-ai"
         ],
-        "firstPublishedAt": "2026-12-05T09:00:00.000Z",
+        "firstPublishedAt": "2026-12-05T17:00:00.000Z",
         "metrics": {
           "points": 1248,
           "comments": 831

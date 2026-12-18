@@ -16,8 +16,8 @@
       "category": "industry",
       "score": 35.3,
       "metrics": {
-        "points": 617,
-        "comments": 260
+        "points": 624,
+        "comments": 264
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50921426"
     },
@@ -136,9 +136,9 @@
       "day": "2026-12-16",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 23.3,
+      "score": 24.6,
       "metrics": {
-        "stars": 1606
+        "stars": 1983
       }
     },
     {
@@ -228,9 +228,30 @@
       "day": "2026-12-16",
       "category": "model",
       "categoryLocked": true,
-      "score": 32.2,
+      "score": 34,
       "metrics": {
-        "likes": 845
+        "likes": 1309
+      },
+      "skipLlm": true
+    },
+    {
+      "id": "rza4kht1hy",
+      "key": "hf:mistralai/nemochonk-flash-422b-a24b-preview",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "excerpt": "Hugging Face 趋势榜第 6 名 · 图文理解 · 472 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-16T13:27:53.000Z",
+      "firstSeenAt": "2026-12-18T16:45:32.397Z",
+      "day": "2026-12-16",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 28.6,
+      "metrics": {
+        "likes": 472
       },
       "skipLlm": true
     },
@@ -285,6 +306,29 @@
       "day": "2026-12-16",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "20rfx9fl483",
+      "key": "gh:tielixir/blender-anything",
+      "title": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "excerpt": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-16T12:56:18.000Z",
+      "firstSeenAt": "2026-12-18T16:45:32.397Z",
+      "day": "2026-12-16",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 19.5,
+      "metrics": {
+        "stars": 816
+      }
     },
     {
       "id": "pqbu7dkovu",
@@ -402,7 +446,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 72591,
+        "stars": 73253,
         "starsToday": 1270
       },
       "ai": {
@@ -488,10 +532,10 @@
       "keywords": [
         "本地部署"
       ],
-      "score": 10.5,
+      "score": 12.3,
       "metrics": {
-        "stars": 3387,
-        "starsToday": 6
+        "stars": 3484,
+        "starsToday": 30
       },
       "ai": {
         "title": "vLLM Ascend 硬件插件",
@@ -2028,9 +2072,9 @@
       "day": "2026-12-16",
       "category": "model",
       "categoryLocked": true,
-      "score": 27.9,
+      "score": 28.5,
       "metrics": {
-        "likes": 424
+        "likes": 463
       },
       "skipLlm": true
     },
@@ -3864,7 +3908,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 11319,
+        "stars": 11876,
         "starsToday": 1248
       },
       "aiAttempts": 2,
@@ -3896,6 +3940,26 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:03:27.151Z"
+      }
+    },
+    {
+      "id": "2mw65ulif8",
+      "key": "gh:kesnsandi/uncensored-ai-image-video-generator",
+      "title": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "excerpt": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-15T16:38:48.000Z",
+      "firstSeenAt": "2026-12-18T16:45:32.397Z",
+      "day": "2026-12-16",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.7,
+      "metrics": {
+        "stars": 852
       }
     },
     {

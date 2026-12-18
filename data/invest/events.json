@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:17:48.029Z",
+  "updatedAt": "2026-12-18T16:45:32.397Z",
   "bands": {
     "ndx": "low",
     "spx": "low",
@@ -8,6 +8,14 @@
     "divlowvol": "high"
   },
   "events": [
+    {
+      "id": "rate:cb:fed:2026-12-18",
+      "kind": "rate",
+      "at": "2026-12-18T13:17:00.000Z",
+      "title": "白宫经济顾问哈塞特：美联储维持利率不变、降息或加息均有理由",
+      "detail": "东方财富·全球央行 等 2 家来源",
+      "url": "https://finance.eastmoney.com/a/202612183959291877.html"
+    },
     {
       "id": "move:ndx:2026-12-17",
       "kind": "move",
