@@ -378,12 +378,19 @@
       "publishedAt": "2026-12-18T11:30:00.000Z",
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "paper",
       "keywords": [
         "Agent",
         "AI 编程"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 评估人类对代理式 AI 的监督",
+        "summary": "OpenAI 研究如何衡量人类对 AI 决策的监督，以提升研究透明度。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "2949cqim9k0",
@@ -589,12 +596,19 @@
       "publishedAt": "2026-12-18T10:03:32.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "Agent",
         "语音"
       ],
-      "score": 19
+      "score": 19,
+      "ai": {
+        "title": "Nous Research 推出 Hermes 移动应用",
+        "summary": "开源 Hermes 代理的官方应用上线，支持语音和群聊。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "1f82gyj65pg",
@@ -884,13 +898,13 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "paper",
-      "score": 34.3,
+      "score": 34.5,
       "metrics": {
-        "points": 489,
-        "comments": 175
+        "points": 535,
+        "comments": 189
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hacker News 上讨论了 AI 基准测试的问题。",
         "category": "paper",
@@ -912,10 +926,10 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "model",
-      "score": 87.4,
+      "score": 88.7,
       "metrics": {
-        "points": 402,
-        "comments": 172
+        "points": 462,
+        "comments": 204
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
       "alsoOn": [
@@ -953,8 +967,8 @@
         ],
         "firstPublishedAt": "2026-12-18T08:00:00.000Z",
         "metrics": {
-          "points": 402,
-          "comments": 172
+          "points": 462,
+          "comments": 204
         }
       },
       "ai": {
@@ -979,7 +993,14 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "ChatGPT 智能界面构建解析",
+        "summary": "OpenAI 分享如何利用新响应格式和平台原生渲染器构建智能 UI。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "12s1eomwjr0",
@@ -1165,11 +1186,11 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "opensource",
-      "score": 46.9,
+      "score": 48.6,
       "metrics": {
-        "points": 273,
-        "comments": 122,
-        "stars": 772
+        "points": 292,
+        "comments": 123,
+        "stars": 966
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
       "alsoOn": [
@@ -1182,10 +1203,11 @@
       "excerpt": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
       "aiAttempts": 1,
       "ai": {
-        "summary": "Hacker News 上讨论了一个约 30MB 的开源 Go 替代方案。",
+        "title": "Go 语言实现的 OpenAI Skydive 替代品",
+        "summary": "开源的轻量级 Go 工具，支持多平台实时语音和屏幕标注。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-19T02:09:59.434Z"
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -1528,7 +1550,8 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 19
+      "score": 19,
+      "aiAttempts": 1
     },
     {
       "id": "1xuxipz7pg5",
@@ -1838,8 +1861,8 @@
       ],
       "score": 30.2,
       "metrics": {
-        "upvotes": 338,
-        "comments": 3
+        "upvotes": 355,
+        "comments": 4
       },
       "ai": {
         "title": "HF 每日论文",
@@ -1867,10 +1890,17 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.6,
+      "score": 21.8,
       "metrics": {
-        "upvotes": 56,
-        "comments": 1
+        "upvotes": 57,
+        "comments": 2
+      },
+      "ai": {
+        "title": "WorldAtlas：世界生成基准",
+        "summary": "统一的大规模世界生成基准，用于评估世界智能。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -1888,10 +1918,17 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.3,
+      "score": 22.5,
       "metrics": {
-        "upvotes": 62,
-        "comments": 1
+        "upvotes": 64,
+        "comments": 2
+      },
+      "ai": {
+        "title": "ESPA：高效安全的个人助理",
+        "summary": "在消费设备上运行万亿参数模型，保护隐私的本地个人助理。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -1937,10 +1974,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "一家小型财富公司利用 ChatGPT、Codex 等工具自动化文书工作并构建自定义工具。",
+        "title": "小型财富公司利用 AI 自动化工作流程",
+        "summary": "Abundance Wealth Counselors 利用 ChatGPT 和 Codex 自动化文书工作并构建自定义工具。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-19T02:09:59.434Z"
+        "at": "2026-12-19T15:53:14.693Z"
       }
     },
     {
@@ -1957,8 +1995,15 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-18",
-      "category": "industry",
-      "score": 30
+      "category": "model",
+      "score": 36,
+      "ai": {
+        "title": "GPT-5.6 代码审查提速 1.5 倍",
+        "summary": "GPT-5.6 加速代码审查并减少 Token 使用，GPT-6 提升用户采纳的 Bug 发现率。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "10eukk6ghlh",
@@ -1975,7 +2020,32 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 30
+      "score": 38,
+      "ai": {
+        "title": "ChatGPT 营销插件助力营销",
+        "summary": "新营销插件可将客户研究转化为品牌广告和视频。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      },
+      "related": [
+        {
+          "id": "1zvmz62zhr2",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4118507542040834",
+          "title": "OpenAI推出面向营销领域的ChatGPT",
+          "publishedAt": "2026-12-19T02:37:28.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "36kr-flash"
+        ],
+        "firstPublishedAt": "2026-12-18T00:00:00.000Z"
+      }
     },
     {
       "id": "1riz8ibzpo6",
@@ -1992,7 +2062,14 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 模型在 Etched 芯片上加速推理",
+        "summary": "OpenAI 模型在 Etched 芯片上显著提升推理速度，优化 Kimi-K3 内核。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "ntdg80ue0d",
@@ -2012,10 +2089,48 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23,
+      "score": 24,
       "metrics": {
-        "upvotes": 69,
-        "comments": 1
+        "upvotes": 79,
+        "comments": 2
+      },
+      "ai": {
+        "title": "ARC-AGI-3D：3D 环境任务执行基准",
+        "summary": "新基准测试代理在 3D 环境中从抽象目标执行任务的能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
+    },
+    {
+      "id": "ktjofiv15r",
+      "key": "arxiv:2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "excerpt": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T15:52:13.019Z",
+      "day": "2026-12-18",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 21,
+      "metrics": {
+        "upvotes": 50,
+        "comments": 2
+      },
+      "ai": {
+        "title": "COOK-E：人机协作的厨房任务",
+        "summary": "新基准测试机器人与人类在长期厨房任务中的协作能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -2202,12 +2317,13 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 26.4,
+      "score": 26.5,
       "metrics": {
-        "points": 141,
-        "comments": 211
+        "points": 142,
+        "comments": 217
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50943084"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+      "aiAttempts": 1
     },
     {
       "id": "1crqyc0e2tg",
@@ -2496,9 +2612,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 20.7,
+      "score": 21.8,
       "metrics": {
-        "stars": 1018
+        "stars": 1232
       },
       "dupOf": "2f9jgz3177"
     },
@@ -2553,11 +2669,11 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 663,
-        "comments": 402
+        "points": 671,
+        "comments": 405
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hacker News 上讨论了 Claude Conjectures。",
         "category": "paper",
@@ -2598,10 +2714,11 @@
       "score": 30,
       "aiAttempts": 1,
       "ai": {
-        "summary": "OpenAI 发布了 2026 年全球大选报告。",
+        "title": "全球大选后报告",
+        "summary": "OpenAI 发布报告，总结 ChatGPT 在 2026 年大选期间如何帮助用户获取可靠信息。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-19T02:09:59.434Z"
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -2621,10 +2738,11 @@
       "score": 40,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Google AI 发布了用于生物医学的 EmbeddingGemma。",
+        "title": "EmbeddingGemma 专为生物医学打造",
+        "summary": "Google 发布 EmbeddingGemma，用于跨文本、图像和单细胞数据的搜索与分类。",
         "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-19T02:09:59.434Z"
+        "at": "2026-12-19T15:53:49.855Z"
       }
     },
     {
@@ -2641,7 +2759,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Google Finance iOS 应用上线",
+        "summary": "新版 Google Finance 应用提供实时市场数据和 AI 洞察。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "2fa75ew4p5i",
@@ -2657,12 +2782,19 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent",
         "A2A"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "通过 A2A 调用 Gemini Enterprise 代理",
+        "summary": "介绍如何从外部应用调用 Gemini Enterprise 中的自定义代理。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T15:53:49.855Z"
+      }
     },
     {
       "id": "9bmwe9a8td",
@@ -2679,7 +2811,7 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 52.7,
+      "score": 54.5,
       "alsoOn": [
         {
           "sourceId": "hackernews",
@@ -2688,8 +2820,8 @@
         }
       ],
       "metrics": {
-        "points": 177,
-        "comments": 38
+        "points": 222,
+        "comments": 46
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50952346",
       "related": [
@@ -2710,8 +2842,8 @@
         ],
         "firstPublishedAt": "2026-12-17T17:00:00.000Z",
         "metrics": {
-          "points": 177,
-          "comments": 38
+          "points": 222,
+          "comments": 46
         }
       },
       "ai": {
@@ -2772,11 +2904,11 @@
       "category": "industry",
       "score": 34.6,
       "metrics": {
-        "points": 456,
-        "comments": 198
+        "points": 459,
+        "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Hacker News 上讨论了 Google 暂停 GCP 项目的经历。",
         "category": "industry",

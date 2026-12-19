@@ -71,9 +71,9 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 22.5,
+      "score": 22.6,
       "metrics": {
-        "points": 135,
+        "points": 136,
         "comments": 26
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50937281"
@@ -181,7 +181,7 @@
       ],
       "score": 28.2,
       "metrics": {
-        "stars": 6602,
+        "stars": 6907,
         "starsToday": 718
       }
     },
@@ -205,7 +205,7 @@
       ],
       "score": 28.2,
       "metrics": {
-        "stars": 65855,
+        "stars": 66062,
         "starsToday": 719
       },
       "ai": {
@@ -245,10 +245,10 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 28.9,
+      "score": 29,
       "metrics": {
-        "points": 171,
-        "comments": 480
+        "points": 174,
+        "comments": 508
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
     },
@@ -563,8 +563,8 @@
       "category": "industry",
       "score": 64,
       "metrics": {
-        "points": 1645,
-        "comments": 389
+        "points": 1665,
+        "comments": 392
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
       "alsoOn": [
@@ -592,8 +592,8 @@
         ],
         "firstPublishedAt": "2026-12-17T12:00:06.000Z",
         "metrics": {
-          "points": 1645,
-          "comments": 389
+          "points": 1665,
+          "comments": 392
         }
       }
     },
@@ -1141,7 +1141,7 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 748,
+        "points": 751,
         "comments": 350
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50933107",
@@ -1777,10 +1777,10 @@
       "firstSeenAt": "2026-12-17T14:02:28.883Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 33.5,
+      "score": 33.6,
       "metrics": {
-        "points": 327,
-        "comments": 355
+        "points": 331,
+        "comments": 363
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
       "aiAttempts": 1,
@@ -2536,7 +2536,25 @@
       "firstSeenAt": "2026-12-17T03:15:13.465Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 15
+      "score": 23,
+      "related": [
+        {
+          "id": "gh1q1zg962",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+          "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+          "publishedAt": "2026-12-19T12:31:48.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "techcrunch-ai",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-17T00:21:58.000Z"
+      }
     },
     {
       "id": "16wx9etimnl",
@@ -2632,9 +2650,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.9,
+      "score": 22,
       "metrics": {
-        "upvotes": 58,
+        "upvotes": 59,
         "comments": 2
       }
     },
@@ -2653,9 +2671,9 @@
       "day": "2026-12-17",
       "category": "paper",
       "categoryLocked": true,
-      "score": 25.8,
+      "score": 26,
       "metrics": {
-        "upvotes": 102,
+        "upvotes": 105,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2827,8 +2845,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1889,
-        "comments": 835
+        "points": 1896,
+        "comments": 843
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
       "aiAttempts": 1,
@@ -2855,7 +2873,7 @@
       "category": "industry",
       "score": 34,
       "metrics": {
-        "points": 503,
+        "points": 505,
         "comments": 152
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
@@ -2902,9 +2920,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 19.9,
+      "score": 20.3,
       "metrics": {
-        "stars": 878
+        "stars": 944
       }
     },
     {
