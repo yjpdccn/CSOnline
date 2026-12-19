@@ -51,7 +51,7 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "model",
-      "score": 32,
+      "score": 40,
       "related": [
         {
           "id": "282xmzgyhjg",
@@ -60,13 +60,22 @@
           "url": "https://36kr.com/p/4117026291992836",
           "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
           "publishedAt": "2026-12-18T01:39:06.000Z"
+        },
+        {
+          "id": "177p9sra7j1",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517864.html",
+          "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+          "publishedAt": "2026-12-18T09:32:41.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "jiqizhixin",
-          "36kr-ai"
+          "36kr-ai",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-18T01:39:06.000Z"
       }
@@ -87,6 +96,38 @@
       "category": "model",
       "score": 24,
       "dupOf": "1ajicovyoaa"
+    },
+    {
+      "id": "r3efr5qfeq",
+      "key": "url:qbitai.com/2026/12/517984.html",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "excerpt": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T14:40:25.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "p6nliwsaod",
+      "key": "url:qbitai.com/2026/12/517972.html",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "excerpt": "大Bench理论是对的",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T13:33:17.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 22
     },
     {
       "id": "3siml2s29l",
@@ -325,6 +366,26 @@
       "score": 18
     },
     {
+      "id": "1x02ydue9zr",
+      "key": "url:openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 30
+    },
+    {
       "id": "2949cqim9k0",
       "key": "url:36kr.com/p/4117512030605576",
       "title": "投资人眼中的2027年：市场告别“AI狂热”，具身智能投资热潮或已结束",
@@ -377,7 +438,8 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "dupOf": "1w44m0ehwte"
     },
     {
       "id": "1mumvrvz4w5",
@@ -618,6 +680,58 @@
       "score": 18
     },
     {
+      "id": "1w44m0ehwte",
+      "key": "url:qbitai.com/2026/12/517873.html",
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T09:38:37.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "1h1gjhfoewu",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4117520480096256",
+          "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+          "publishedAt": "2026-12-18T11:03:17.292Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-18T09:38:37.000Z"
+      }
+    },
+    {
+      "id": "tkw6ry8cwc",
+      "key": "url:qbitai.com/2026/12/517876.html",
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "url": "https://www.qbitai.com/2026/12/517876.html",
+      "excerpt": "Livo要做仿生大脑。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T09:38:27.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
       "id": "5gzce0i460",
       "key": "url:leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
       "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
@@ -632,6 +746,23 @@
       "day": "2026-12-18",
       "category": "multimodal",
       "score": 18
+    },
+    {
+      "id": "177p9sra7j1",
+      "key": "url:qbitai.com/2026/12/517864.html",
+      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "url": "https://www.qbitai.com/2026/12/517864.html",
+      "excerpt": "还是算力的问题",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T09:32:41.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "23l9y20yn85"
     },
     {
       "id": "1kn4vv6a256",
@@ -752,13 +883,20 @@
       "publishedAt": "2026-12-18T08:44:07.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "model",
-      "score": 37,
+      "category": "paper",
+      "score": 34.3,
       "metrics": {
-        "points": 317,
-        "comments": 132
+        "points": 489,
+        "comments": 175
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50948647"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 上讨论了 AI 基准测试的问题。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "1p4clqidq0b",
@@ -774,10 +912,10 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "model",
-      "score": 58.7,
+      "score": 87.4,
       "metrics": {
-        "points": 104,
-        "comments": 21
+        "points": 402,
+        "comments": 172
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
       "alsoOn": [
@@ -786,7 +924,62 @@
           "sourceName": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953208"
         }
-      ]
+      ],
+      "related": [
+        {
+          "id": "290b9rreq19",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+          "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+          "publishedAt": "2026-12-18T17:43:37.000Z"
+        },
+        {
+          "id": "24qp4wrcz30",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4118483228283136",
+          "title": "OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频",
+          "publishedAt": "2026-12-19T01:37:47.351Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "openai",
+          "hackernews",
+          "the-decoder",
+          "36kr-flash"
+        ],
+        "firstPublishedAt": "2026-12-18T08:00:00.000Z",
+        "metrics": {
+          "points": 402,
+          "comments": 172
+        }
+      },
+      "ai": {
+        "title": "OpenAI 发布支持全双工视频的 GPT-Live-1.2",
+        "summary": "OpenAI 推出 GPT-Live-1.2，支持全双工视频，可在实时听、说、看的同时进行交互。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
+    },
+    {
+      "id": "1uyw2qxxu2i",
+      "key": "url:openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 30
     },
     {
       "id": "12s1eomwjr0",
@@ -972,12 +1165,28 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "opensource",
-      "score": 27.6,
+      "score": 46.9,
       "metrics": {
-        "points": 216,
-        "comments": 99
+        "points": 273,
+        "comments": 122,
+        "stars": 772
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50947359"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
+      "alsoOn": [
+        {
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/web-casa/divemakeup"
+        }
+      ],
+      "excerpt": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 上讨论了一个约 30MB 的开源 Go 替代方案。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "ut3034ks4t",
@@ -991,8 +1200,15 @@
       "publishedAt": "2026-12-18T05:00:13.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "multimodal",
-      "score": 30
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 博客",
+        "summary": "Hugging Face 博客介绍了使用 NVIDIA Nemotron 3.5 Transcribe 进行阿拉伯语 ASR。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "2g98fffgjwu",
@@ -1242,7 +1458,25 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "13e2mpy2s0i",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "publishedAt": "2026-12-18T23:43:27.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-18T02:00:16.586Z"
+      }
     },
     {
       "id": "1992e4n2ouc",
@@ -1399,6 +1633,22 @@
       "score": 18
     },
     {
+      "id": "2gk1vflylqa",
+      "key": "url:qbitai.com/2026/12/517852.html",
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "excerpt": "还能兼容92号汽油",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-18T00:55:23.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "1x39npt94q0",
       "key": "url:36kr.com/newsflashes/4117002233612297",
       "title": "网络安全支出将激增，12月以来机构资金净买入超1亿元的概念股有9只",
@@ -1529,11 +1779,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "multimodal",
+      "category": "paper",
       "keywords": [
         "语音"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Apple 机器学习研究",
+        "summary": "Apple 机器学习研究探讨了仅语音语言模型的缩放定律。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "1mhuu91d8f3",
@@ -1548,11 +1805,18 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "opensource",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 博客",
+        "summary": "Hugging Face 博客介绍了 Qwen4 的 LoRA 适配器。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "24tgpf3nb6e",
@@ -1572,10 +1836,17 @@
       "keywords": [
         "语音"
       ],
-      "score": 30.1,
+      "score": 30.2,
       "metrics": {
-        "upvotes": 311,
-        "comments": 2
+        "upvotes": 338,
+        "comments": 3
+      },
+      "ai": {
+        "title": "HF 每日论文",
+        "summary": "论文 AASIST4 提出了一种可泛化的语音深度伪造检测器。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
       }
     },
     {
@@ -1617,9 +1888,133 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.7,
+      "score": 22.3,
       "metrics": {
-        "upvotes": 57,
+        "upvotes": 62,
+        "comments": 1
+      }
+    },
+    {
+      "id": "13b19cd77ph",
+      "key": "url:openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 53.7,
+      "related": [
+        {
+          "id": "18n7esiyaxr",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906936",
+          "title": "ChatGPT：聊天、工作和 Codex 共享使用限制",
+          "publishedAt": "2026-12-15T16:30:49.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "openai",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-15T16:30:49.000Z",
+        "metrics": {
+          "points": 159,
+          "comments": 109
+        }
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "一家小型财富公司利用 ChatGPT、Codex 等工具自动化文书工作并构建自定义工具。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
+    },
+    {
+      "id": "1laobgz7jg3",
+      "key": "url:openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "10eukk6ghlh",
+      "key": "url:openai.com/index/market-beyond-your-means",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "1riz8ibzpo6",
+      "key": "url:openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "industry",
+      "score": 30
+    },
+    {
+      "id": "ntdg80ue0d",
+      "key": "arxiv:2612.28817",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "excerpt": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-18",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 23,
+      "metrics": {
+        "upvotes": 69,
         "comments": 1
       }
     },
@@ -1748,11 +2143,18 @@
       "publishedAt": "2026-12-17T22:51:03.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "paper",
       "keywords": [
         "Agent"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 博客",
+        "summary": "Hugging Face 博客介绍了用于 Agent 模型交接的微调。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "6ko417ozya",
@@ -1800,10 +2202,10 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 26.2,
+      "score": 26.4,
       "metrics": {
-        "points": 140,
-        "comments": 203
+        "points": 141,
+        "comments": 211
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50943084"
     },
@@ -1916,11 +2318,18 @@
       "publishedAt": "2026-12-17T19:24:18.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
+      "category": "opensource",
       "keywords": [
         "本地部署"
       ],
-      "score": 30
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 博客",
+        "summary": "Hugging Face 博客介绍了为 Molmo 3 添加分割和文本自由指向。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "278cuqcuia6",
@@ -2059,8 +2468,15 @@
       "publishedAt": "2026-12-17T17:52:43.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "model",
-      "score": 36
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "Hugging Face 博客",
+        "summary": "Hugging Face 博客介绍了 Granite Switch 4.1.2。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "27f8reawzx9",
@@ -2080,9 +2496,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19.7,
+      "score": 20.7,
       "metrics": {
-        "stars": 853
+        "stars": 1018
       },
       "dupOf": "2f9jgz3177"
     },
@@ -2134,13 +2550,20 @@
       "publishedAt": "2026-12-17T17:05:34.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
+      "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 651,
-        "comments": 387
+        "points": 663,
+        "comments": 402
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50938868"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 上讨论了 Claude Conjectures。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "17vb3auhhco",
@@ -2172,7 +2595,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 30
+      "score": 30,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI 发布了 2026 年全球大选报告。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "1bnb78fn9ch",
@@ -2187,8 +2617,15 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
-      "score": 34
+      "category": "model",
+      "score": 40,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Google AI 发布了用于生物医学的 EmbeddingGemma。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "238brm7q81d",
@@ -2241,8 +2678,49 @@
       "dateOnly": true,
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "model",
-      "score": 36
+      "category": "industry",
+      "score": 52.7,
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50952346"
+        }
+      ],
+      "metrics": {
+        "points": 177,
+        "comments": 38
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50952346",
+      "related": [
+        {
+          "id": "12am9g6icip",
+          "sourceId": "google-dev",
+          "sourceName": "Google 开发者博客",
+          "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+          "publishedAt": "2026-12-18T17:00:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "google-dev",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-17T17:00:00.000Z",
+        "metrics": {
+          "points": 177,
+          "comments": 38
+        }
+      },
+      "ai": {
+        "title": "Google 开发者博客",
+        "summary": "LiteRT 扩展了 Gemma 4 在桌面端的加速支持，提供三种原生后端。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "1y5bbtydr0u",
@@ -2292,12 +2770,19 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 34.5,
+      "score": 34.6,
       "metrics": {
-        "points": 450,
-        "comments": 196
+        "points": 456,
+        "comments": 198
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50938539"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Hacker News 上讨论了 Google 暂停 GCP 项目的经历。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-19T02:09:59.434Z"
+      }
     },
     {
       "id": "b7scww5yhq",

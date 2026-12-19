@@ -136,9 +136,9 @@
       "day": "2026-12-16",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 24.6,
+      "score": 24.8,
       "metrics": {
-        "stars": 1983
+        "stars": 2049
       }
     },
     {
@@ -230,7 +230,7 @@
       "categoryLocked": true,
       "score": 34,
       "metrics": {
-        "likes": 1309
+        "likes": 1484
       },
       "skipLlm": true
     },
@@ -249,9 +249,9 @@
       "day": "2026-12-16",
       "category": "model",
       "categoryLocked": true,
-      "score": 28.6,
+      "score": 29.6,
       "metrics": {
-        "likes": 472
+        "likes": 557
       },
       "skipLlm": true
     },
@@ -325,9 +325,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19.5,
+      "score": 20,
       "metrics": {
-        "stars": 816
+        "stars": 897
       }
     },
     {
@@ -446,7 +446,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 73253,
+        "stars": 73625,
         "starsToday": 1270
       },
       "ai": {
@@ -534,7 +534,7 @@
       ],
       "score": 12.3,
       "metrics": {
-        "stars": 3484,
+        "stars": 3517,
         "starsToday": 30
       },
       "ai": {
@@ -1270,6 +1270,30 @@
         "Agent"
       ],
       "score": 18
+    },
+    {
+      "id": "1yry2231oud",
+      "key": "gh:huizhi-ai/ai-iam",
+      "title": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "excerpt": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-16T08:59:17.000Z",
+      "firstSeenAt": "2026-12-19T02:08:00.191Z",
+      "day": "2026-12-16",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "MCP"
+      ],
+      "score": 19.1,
+      "metrics": {
+        "stars": 756
+      }
     },
     {
       "id": "zdn8rfp8r0",
@@ -2072,9 +2096,9 @@
       "day": "2026-12-16",
       "category": "model",
       "categoryLocked": true,
-      "score": 28.5,
+      "score": 28.9,
       "metrics": {
-        "likes": 463
+        "likes": 501
       },
       "skipLlm": true
     },
@@ -3908,7 +3932,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 11876,
+        "stars": 12024,
         "starsToday": 1248
       },
       "aiAttempts": 2,
@@ -3957,9 +3981,29 @@
       "day": "2026-12-16",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 19.7,
+      "score": 20.3,
       "metrics": {
         "stars": 852
+      },
+      "related": [
+        {
+          "id": "16xtroc5ukw",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+          "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+          "publishedAt": "2026-12-18T16:12:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-15T16:38:48.000Z",
+        "metrics": {
+          "stars": 958
+        }
       }
     },
     {
@@ -3990,7 +4034,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-16T05:02:00.684Z"
-      }
+      },
+      "dupOf": "13b19cd77ph"
     },
     {
       "id": "2dft9hio3ph",
