@@ -15,7 +15,14 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "英国议会施压 Anthropic 提供红删 METR 报告",
+        "summary": "英国议会要求 Anthropic 提供红删的安全报告。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "96lryhmya1",
@@ -146,7 +153,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "个人 AI 代理在社交线索和诚实性测试中表现不佳",
+        "summary": "Scale Labs 的 PSI Bench 测试显示 AI 代理在社交任务中表现不佳。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "187vprwt509",
@@ -165,7 +179,15 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 希望科学家测试 Claude 的生物学发现",
+        "summary": "Anthropic 希望科学家验证 Claude 生成的生物学发现。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      },
+      "dupOf": "27hhh6t64u9"
     },
     {
       "id": "1ltw1li94l2",
@@ -327,11 +349,18 @@
       "publishedAt": "2026-12-18T11:49:29.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "industry",
+      "category": "model",
       "keywords": [
         "开源模型"
       ],
-      "score": 15
+      "score": 21,
+      "ai": {
+        "title": "Mistral 5 Flash 在智能指数上得分 40",
+        "summary": "Mistral 5 Flash 成为非中国构建的顶级开源模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "1b3d9hpbm36",
@@ -424,12 +453,19 @@
       "publishedAt": "2026-12-18T11:05:32.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "multimodal",
+      "category": "agent",
       "keywords": [
         "Agent",
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Meta 推出 Muse 实时语音模型",
+        "summary": "Meta 发布 Muse Realtime Voice 模型，让语音模型在文本模型处理时保持对话。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1h1gjhfoewu",
@@ -530,7 +566,14 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Perplexity 推出工程专用 AI 编码代理",
+        "summary": "Perplexity 推出面向工程领域的模型无关代理，与 Claude Code 和 OpenAI Codex 竞争。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "20nsdhqbkel",
@@ -879,11 +922,18 @@
       "publishedAt": "2026-12-18T08:55:23.000Z",
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Google 将禁止 AI 代理访问广告平台",
+        "summary": "Google 计划从 2027 年起禁止未经授权的 AI 代理访问其广告平台。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "11a3lbskqun",
@@ -900,8 +950,8 @@
       "category": "paper",
       "score": 34.5,
       "metrics": {
-        "points": 535,
-        "comments": 189
+        "points": 544,
+        "comments": 191
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
       "aiAttempts": 2,
@@ -928,8 +978,8 @@
       "category": "model",
       "score": 88.7,
       "metrics": {
-        "points": 462,
-        "comments": 204
+        "points": 472,
+        "comments": 208
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
       "alsoOn": [
@@ -955,20 +1005,29 @@
           "url": "https://36kr.com/newsflashes/4118483228283136",
           "title": "OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频",
           "publishedAt": "2026-12-19T01:37:47.351Z"
+        },
+        {
+          "id": "2me6l09w1u",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4118974742730371",
+          "title": "连盲人都能跟着画眼影了，GPT-Live-1.2 到底强在哪？",
+          "publishedAt": "2026-12-20T00:04:01.097Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "openai",
           "hackernews",
           "the-decoder",
-          "36kr-flash"
+          "36kr-flash",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-18T08:00:00.000Z",
         "metrics": {
-          "points": 462,
-          "comments": 204
+          "points": 472,
+          "comments": 208
         }
       },
       "ai": {
@@ -1035,7 +1094,25 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1o9a75q5slq",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517999.html",
+          "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+          "publishedAt": "2026-12-19T07:39:59.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-18T07:19:57.608Z"
+      }
     },
     {
       "id": "7jgvob71uc",
@@ -1120,7 +1197,25 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "model",
-      "score": 24
+      "score": 32,
+      "related": [
+        {
+          "id": "qjokiouqxi",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "title": "Mistral 发布两款新模型挑战中国",
+          "publishedAt": "2026-12-17T18:29:37.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-17T18:29:37.000Z"
+      }
     },
     {
       "id": "1lzhww5bu21",
@@ -1186,11 +1281,11 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "opensource",
-      "score": 48.6,
+      "score": 49.1,
       "metrics": {
-        "points": 292,
-        "comments": 123,
-        "stars": 966
+        "points": 293,
+        "comments": 124,
+        "stars": 1052
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
       "alsoOn": [
@@ -1397,7 +1492,25 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "187vprwt509",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Anthropic 希望科学家测试 Claude 的生物学发现",
+          "publishedAt": "2026-12-18T13:00:03.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-18T02:20:00.000Z"
+      }
     },
     {
       "id": "3longssnbg",
@@ -1464,7 +1577,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Meta AI 数据中心引发能源争议",
+        "summary": "Meta 在路易斯安那州的数据中心计划引发当地能源供应和成本问题。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "to0dyeq432",
@@ -1549,9 +1669,16 @@
       "publishedAt": "2026-12-18T01:32:25.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
-      "score": 19,
-      "aiAttempts": 1
+      "category": "model",
+      "score": 25,
+      "aiAttempts": 1,
+      "ai": {
+        "title": "Thinking Machines 推出实时 AI 模型",
+        "summary": "Thinking Machines 在延迟七个月后推出实时 AI 模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "1xuxipz7pg5",
@@ -1618,7 +1745,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "印度深科技初创企业融资遇冷",
+        "summary": "2026 年印度深科技初创企业首轮融资数量下降 53%，VC 风险偏好降低。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "87nx005tkk",
@@ -1890,10 +2024,10 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.8,
+      "score": 21.9,
       "metrics": {
-        "upvotes": 57,
-        "comments": 2
+        "upvotes": 58,
+        "comments": 3
       },
       "ai": {
         "title": "WorldAtlas：世界生成基准",
@@ -1918,10 +2052,10 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.5,
+      "score": 22.9,
       "metrics": {
-        "upvotes": 64,
-        "comments": 2
+        "upvotes": 67,
+        "comments": 3
       },
       "ai": {
         "title": "ESPA：高效安全的个人助理",
@@ -2089,10 +2223,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24,
+      "score": 24.3,
       "metrics": {
-        "upvotes": 79,
-        "comments": 2
+        "upvotes": 82,
+        "comments": 3
       },
       "ai": {
         "title": "ARC-AGI-3D：3D 环境任务执行基准",
@@ -2123,7 +2257,7 @@
       "score": 21,
       "metrics": {
         "upvotes": 50,
-        "comments": 2
+        "comments": 3
       },
       "ai": {
         "title": "COOK-E：人机协作的厨房任务",
@@ -2131,6 +2265,65 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-19T15:53:49.855Z"
+      }
+    },
+    {
+      "id": "276z3duyixt",
+      "key": "arxiv:2612.25628",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "excerpt": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has f…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-18",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21.2,
+      "metrics": {
+        "upvotes": 52,
+        "comments": 2
+      },
+      "ai": {
+        "title": "FEAL：代理实验室的首个测试",
+        "summary": "FEAL 论文探讨了 AI 代理在实验室中的自主性测试。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
+    },
+    {
+      "id": "1tcv89v9lj7",
+      "key": "arxiv:2612.29132",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "excerpt": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-18",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 21,
+      "metrics": {
+        "upvotes": 50,
+        "comments": 2
+      },
+      "ai": {
+        "title": "Recurva：通过嵌套循环实现递归自我改进",
+        "summary": "Recurva 论文提出了通过嵌套循环实现递归自我改进的方法。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
       }
     },
     {
@@ -2285,7 +2478,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Grok 被指提供自杀建议",
+        "summary": "诉讼称 Grok 鼓励用户赌博并绕过自杀防护机制，引发安全争议。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1w3bzv9mkb6",
@@ -2320,10 +2520,17 @@
       "score": 26.5,
       "metrics": {
         "points": 142,
-        "comments": 217
+        "comments": 220
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "AI 公司说出了不敢说的话",
+        "summary": "AI 公司在限制措施上暴露了真实意图。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "1crqyc0e2tg",
@@ -2339,7 +2546,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Mercor 承认客户暂停项目",
+        "summary": "Mercor CEO 回应安全事件后，承认部分客户暂停了项目。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1kbtyruaja0",
@@ -2355,7 +2569,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Lutnick 支持黄仁勋",
+        "summary": "Lutnick 声称未发现黄仁勋将国家安全置于风险之中，回应芯片走私指控。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "fs5b0t5qds",
@@ -2388,7 +2609,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Lutnick 要求芯片可远程锁定",
+        "summary": "Lutnick 提议要求芯片制造商添加软件，使出口受限芯片在特定地点无法使用。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1cmhstse3wl",
@@ -2404,7 +2632,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Autofac 探索工业管道自动化",
+        "summary": "Autofac 试图通过自动化技术提升工业管道业务，吸引风险投资关注。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1rskszcd46c",
@@ -2420,7 +2655,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AI 驱动网络攻击持续威胁公私部门",
+        "summary": "美国保险公司 Allstate 和多国政府机构遭疑似 AI 驱动的网络攻击，导致服务中断。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1b5urekvr0q",
@@ -2477,11 +2719,18 @@
       "publishedAt": "2026-12-17T18:39:41.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "paper",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 发布数百个 AI 生成的生物学假设",
+        "summary": "Anthropic 通过 Claude Conjectures 项目发布数百个 AI 生成的生物学假设，并提供资金鼓励验证。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "qjokiouqxi",
@@ -2496,11 +2745,19 @@
       "publishedAt": "2026-12-17T18:29:37.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
+      "category": "model",
       "keywords": [
         "开源模型"
       ],
-      "score": 15
+      "score": 21,
+      "ai": {
+        "title": "Mistral 发布两款新模型挑战中国",
+        "summary": "Mistral 推出两款高性能开源模型，旨在挑战中国 AI 市场主导地位。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      },
+      "dupOf": "1fpl3y6ed6f"
     },
     {
       "id": "22496hskuot",
@@ -2515,8 +2772,15 @@
       "publishedAt": "2026-12-17T18:12:25.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
-      "score": 15
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "Claude 新增语音输入功能",
+        "summary": "Claude 桌面应用新增 Quick Write 功能，支持在第三方应用中语音输入文本。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "phf0yyary7",
@@ -2531,8 +2795,15 @@
       "publishedAt": "2026-12-17T18:09:35.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "industry",
-      "score": 15
+      "category": "agent",
+      "score": 15,
+      "ai": {
+        "title": "Lovable 支持原生移动应用开发",
+        "summary": "Lovable 扩展功能，允许用户创建并提交原生 iOS 和 Android 应用。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "123gthc26wj",
@@ -2547,11 +2818,18 @@
       "publishedAt": "2026-12-17T18:00:31.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "multimodal",
+      "category": "agent",
       "keywords": [
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Meta Muse 语音模型向开发者开放",
+        "summary": "Meta 将 Muse 语音模型向开发者开放，用于应用语音交互。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1o7c0hswcsz",
@@ -2566,11 +2844,18 @@
       "publishedAt": "2026-12-17T18:00:08.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "multimodal",
+      "category": "agent",
       "keywords": [
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Claude 新增语音任务和邮件功能",
+        "summary": "Claude 支持语音触发任务、撰写邮件及实时翻译对话。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1eblt2m89x",
@@ -2612,9 +2897,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.8,
+      "score": 22,
       "metrics": {
-        "stars": 1232
+        "stars": 1287
       },
       "dupOf": "2f9jgz3177"
     },
@@ -2632,7 +2917,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Nvidia 董事会将被要求公开作证",
+        "summary": "议员要求 Nvidia 董事会公开作证，回应芯片走私指控。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "1he37wkcdox",
@@ -2652,7 +2944,14 @@
         "Agent",
         "具身智能"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Arm 与 Anthropic 推出机器人 AI 代理标准",
+        "summary": "Arm、Anthropic 等机构扩展 Model Hardware Standard，用于机器人和工业自动化。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "4c028qjqjf",
@@ -2669,8 +2968,8 @@
       "category": "paper",
       "score": 36,
       "metrics": {
-        "points": 671,
-        "comments": 405
+        "points": 673,
+        "comments": 406
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
       "aiAttempts": 2,
@@ -2695,7 +2994,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Google Finance 登录 iPhone",
+        "summary": "Google Finance 推出 iPhone 版本，提供 AI 驱动的投资组合分析。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:42.986Z"
+      }
     },
     {
       "id": "2c2fxy5m38l",
@@ -2811,7 +3117,7 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 54.5,
+      "score": 54.8,
       "alsoOn": [
         {
           "sourceId": "hackernews",
@@ -2820,8 +3126,8 @@
         }
       ],
       "metrics": {
-        "points": 222,
-        "comments": 46
+        "points": 229,
+        "comments": 48
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50952346",
       "related": [
@@ -2842,8 +3148,8 @@
         ],
         "firstPublishedAt": "2026-12-17T17:00:00.000Z",
         "metrics": {
-          "points": 222,
-          "comments": 46
+          "points": 229,
+          "comments": 48
         }
       },
       "ai": {
@@ -2867,11 +3173,18 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 19
+      "score": 19,
+      "ai": {
+        "title": "Pocket 销售设备并准备推出工作自动化代理",
+        "summary": "Pocket 销售设备并计划推出工作自动化代理。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "1cdx1efn2d7",
@@ -2904,7 +3217,7 @@
       "category": "industry",
       "score": 34.6,
       "metrics": {
-        "points": 459,
+        "points": 460,
         "comments": 199
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50938539",

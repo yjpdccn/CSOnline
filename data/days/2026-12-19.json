@@ -2,6 +2,39 @@
   "day": "2026-12-19",
   "items": [
     {
+      "id": "a0hypvbcrm",
+      "key": "url:qbitai.com/2026/12/518011.html",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "excerpt": "想成为死前发财的游戏界梵高。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T15:59:08.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "10yjsvzc68j",
+      "key": "url:qbitai.com/2026/12/518009.html",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "excerpt": "没拍到的东西，也能被AI猜出来了！",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T15:56:44.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "model",
+      "score": 24,
+      "dupOf": "1ajicovyoaa"
+    },
+    {
       "id": "2ccxwk47dh7",
       "key": "gh:sickn33/agentic-awesome-skills",
       "title": "sickn33/agentic-awesome-skills",
@@ -21,10 +54,10 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 15.2,
+      "score": 15.6,
       "metrics": {
-        "stars": 51938,
-        "starsToday": 83
+        "stars": 52181,
+        "starsToday": 91
       },
       "ai": {
         "title": "agentic-awesome-skills：可复用的 AI 代理技能库",
@@ -53,10 +86,10 @@
         "Agent",
         "MCP"
       ],
-      "score": 11,
+      "score": 11.7,
       "metrics": {
-        "stars": 345,
-        "starsToday": 12
+        "stars": 473,
+        "starsToday": 21
       },
       "ai": {
         "title": "HiveForensics-AI/knolo-core：AI 代理知识共享框架",
@@ -81,10 +114,10 @@
       "day": "2026-12-19",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 14.8,
+      "score": 14.9,
       "metrics": {
-        "stars": 24791,
-        "starsToday": 75
+        "stars": 24871,
+        "starsToday": 77
       },
       "ai": {
         "title": "DeepSeek 4 Flash 和 PRO 本地推理引擎",
@@ -116,7 +149,7 @@
       ],
       "score": 27.5,
       "metrics": {
-        "stars": 15534,
+        "stars": 15771,
         "starsToday": 654
       },
       "ai": {
@@ -167,7 +200,7 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "paper",
-      "score": 46.8,
+      "score": 47,
       "related": [
         {
           "id": "249cu9dc5hp",
@@ -186,8 +219,8 @@
         ],
         "firstPublishedAt": "2026-12-18T23:17:24.000Z",
         "metrics": {
-          "points": 527,
-          "comments": 137
+          "points": 564,
+          "comments": 148
         }
       },
       "ai": {
@@ -211,13 +244,21 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "industry",
-      "score": 27.8,
+      "score": 36,
       "metrics": {
-        "points": 241,
-        "comments": 71
+        "points": 2025,
+        "comments": 711
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "excerpt": "https://twitter.com/ylecun/status/2134295429923676256",
+      "ai": {
+        "title": "Anthropic 成为科学自由的巨大威胁",
+        "summary": "Anthropic 的限制措施被批评为威胁科学自由。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "26s4upm40bp",
@@ -276,6 +317,33 @@
       "day": "2026-12-19",
       "category": "multimodal",
       "score": 18
+    },
+    {
+      "id": "1o9n8c2dot7",
+      "key": "url:npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-19T13:39:22.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "industry",
+      "score": 32.1,
+      "metrics": {
+        "points": 323,
+        "comments": 206
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
+      "ai": {
+        "title": "前员工称 OpenAI 和 Anthropic 优先考虑获胜而非安全",
+        "summary": "前员工指控 OpenAI 和 Anthropic 优先考虑竞争而非安全。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "28lo80st94n",
@@ -651,7 +719,7 @@
       "keywords": [
         "Agent"
       ],
-      "score": 47.6,
+      "score": 48,
       "related": [
         {
           "id": "1ac7nhh418w",
@@ -670,8 +738,8 @@
         ],
         "firstPublishedAt": "2026-12-18T21:24:54.000Z",
         "metrics": {
-          "points": 661,
-          "comments": 194
+          "points": 743,
+          "comments": 233
         }
       },
       "ai": {
@@ -764,6 +832,22 @@
         "Agent"
       ],
       "score": 18
+    },
+    {
+      "id": "1o9a75q5slq",
+      "key": "url:qbitai.com/2026/12/517999.html",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T07:39:59.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1gnldjxpmkx"
     },
     {
       "id": "20bd9mb81vl",
@@ -929,14 +1013,21 @@
       "publishedAt": "2026-12-19T03:07:18.000Z",
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
-      "category": "industry",
-      "score": 31.5,
+      "category": "opensource",
+      "score": 33.1,
       "metrics": {
-        "points": 345,
-        "comments": 122
+        "points": 400,
+        "comments": 154
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50960937",
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "如何帮助改进开源模型？",
+        "summary": "在 Anthropic 限制预训练研究后，用户询问如何改进开源模型。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "47kq4xzsjz",
@@ -1017,7 +1108,8 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "paper",
-      "score": 18
+      "score": 18,
+      "dupOf": "29c7gvo4atq"
     },
     {
       "id": "1zvmz62zhr2",
@@ -1282,6 +1374,72 @@
       "dupOf": "1eczyfij6ka"
     },
     {
+      "id": "1u9ryt9dch5",
+      "key": "url:qbitai.com/2026/12/517993.html",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "excerpt": "从预测结构到设计功能，生命科学迎来关键跃迁",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T00:48:24.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "29c7gvo4atq",
+      "key": "url:qbitai.com/2026/12/517995.html",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "excerpt": "未来数学论文的价值更多体现在叙事上",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T00:44:48.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "paper",
+      "score": 26,
+      "related": [
+        {
+          "id": "z5isp98lv9",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4118404893462784",
+          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+          "publishedAt": "2026-12-19T02:46:46.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-19T00:44:48.000Z"
+      }
+    },
+    {
+      "id": "sw1582lslx",
+      "key": "url:qbitai.com/2026/12/517989.html",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "excerpt": "编程成本暴降30%",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-19T00:38:55.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "industry",
+      "score": 22
+    },
+    {
       "id": "13e2mpy2s0i",
       "key": "url:techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -1311,10 +1469,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "agent",
-      "score": 33.8,
+      "score": 34,
       "metrics": {
-        "points": 527,
-        "comments": 137
+        "points": 564,
+        "comments": 148
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
       "ai": {
@@ -1412,10 +1570,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "model",
-      "score": 40.6,
+      "score": 41,
       "metrics": {
-        "points": 661,
-        "comments": 194
+        "points": 743,
+        "comments": 233
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50957517",
       "ai": {
@@ -1426,6 +1584,36 @@
         "at": "2026-12-19T02:09:45.036Z"
       },
       "dupOf": "20ban1m43jk"
+    },
+    {
+      "id": "q8nmputjh8",
+      "key": "gh:bndrwe/bob",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "excerpt": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T20:56:48.000Z",
+      "firstSeenAt": "2026-12-20T01:55:29.937Z",
+      "day": "2026-12-19",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22,
+      "metrics": {
+        "stars": 1273
+      },
+      "ai": {
+        "title": "bob：AI 代理的 3D 建模与路径追踪工具",
+        "summary": "bob 是一个轻量级的 AI 代理 3D 建模工具。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T01:56:34.154Z"
+      }
     },
     {
       "id": "7d87nhwp2g",
@@ -1463,10 +1651,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "industry",
-      "score": 27.2,
+      "score": 27.4,
       "metrics": {
-        "points": 154,
-        "comments": 239
+        "points": 156,
+        "comments": 249
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
       "ai": {
@@ -1516,10 +1704,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "model",
-      "score": 37.7,
+      "score": 38.7,
       "metrics": {
-        "points": 370,
-        "comments": 108
+        "points": 412,
+        "comments": 116
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
       "ai": {
@@ -1610,10 +1798,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "industry",
-      "score": 22.8,
+      "score": 23,
       "metrics": {
-        "points": 117,
-        "comments": 63
+        "points": 121,
+        "comments": 64
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
       "ai": {
@@ -1675,8 +1863,8 @@
         }
       ],
       "metrics": {
-        "points": 625,
-        "comments": 660
+        "points": 760,
+        "comments": 773
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50960304"
     },
@@ -1734,10 +1922,10 @@
       "firstSeenAt": "2026-12-19T02:08:00.191Z",
       "day": "2026-12-19",
       "category": "industry",
-      "score": 28.7,
+      "score": 29,
       "metrics": {
-        "points": 186,
-        "comments": 260
+        "points": 191,
+        "comments": 268
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
       "ai": {
@@ -1792,7 +1980,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 4860,
+        "stars": 5374,
         "starsToday": 1319
       },
       "ai": {
@@ -1849,7 +2037,7 @@
       "categoryLocked": true,
       "score": 26.8,
       "metrics": {
-        "stars": 10907,
+        "stars": 11114,
         "starsToday": 598
       },
       "aiAttempts": 1,
@@ -1878,7 +2066,7 @@
       "categoryLocked": true,
       "score": 22.1,
       "metrics": {
-        "stars": 4010,
+        "stars": 4141,
         "starsToday": 305
       },
       "aiAttempts": 1,
@@ -1932,8 +2120,8 @@
       "category": "industry",
       "score": 60,
       "metrics": {
-        "points": 767,
-        "comments": 621
+        "points": 810,
+        "comments": 660
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
       "related": [
@@ -1990,8 +2178,8 @@
         ],
         "firstPublishedAt": "2026-12-18T16:33:12.000Z",
         "metrics": {
-          "points": 767,
-          "comments": 621
+          "points": 810,
+          "comments": 660
         }
       },
       "aiAttempts": 2
@@ -2011,8 +2199,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 741,
-        "comments": 412
+        "points": 798,
+        "comments": 442
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
       "aiAttempts": 2
@@ -2034,7 +2222,7 @@
       "categoryLocked": true,
       "score": 22.7,
       "metrics": {
-        "stars": 1440
+        "stars": 1442
       },
       "dupOf": "2mw65ulif8"
     },
