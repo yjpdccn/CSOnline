@@ -70,13 +70,20 @@
       "publishedAt": "2026-12-17T15:30:01.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
-      "category": "industry",
-      "score": 22.7,
+      "category": "model",
+      "score": 28.7,
       "metrics": {
         "points": 136,
         "comments": 28
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50937281"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
+      "ai": {
+        "title": "新 Mistral 模型",
+        "summary": "Mistral 发布了新模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "6ywh6hmg94",
@@ -92,7 +99,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "前沿实验室未开放 AI 聊天机器人供安全测试",
+        "summary": "前沿实验室未开放 AI 聊天机器人供安全测试。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "1wi3gh40wxl",
@@ -107,8 +121,15 @@
       "publishedAt": "2026-12-17T15:19:58.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
-      "category": "industry",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "AI 模型发现 1593 年莎士比亚法庭文件",
+        "summary": "AI 模型在数字法律记录中发现 1593 年莎士比亚法庭文件。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "1i640e9b0q",
@@ -123,11 +144,18 @@
       "publishedAt": "2026-12-17T15:06:45.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
-      "category": "industry",
+      "category": "model",
       "keywords": [
         "具身智能"
       ],
-      "score": 15
+      "score": 21,
+      "ai": {
+        "title": "Physical Intelligence 发布新机器人模型 π1",
+        "summary": "Physical Intelligence 发布新机器人模型 π1。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "xbudf23am4",
@@ -143,7 +171,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Signal 警告 AI 可能两年内终结私人消息",
+        "summary": "Signal 警告 AI 可能两年内终结私人消息。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "1q17n2dzemv",
@@ -159,7 +194,14 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Lutnick就Megaspeed延迟作证，议员追问知情情况",
+        "summary": "美国参议院质询商务部为何延迟将Megaspeed列入黑名单，涉及Nvidia丑闻。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "1t1nfix6lny",
@@ -183,6 +225,13 @@
       "metrics": {
         "stars": 7119,
         "starsToday": 718
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "gemini-skills 是 Gemini API 的技能库。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
       }
     },
     {
@@ -229,8 +278,15 @@
       "publishedAt": "2026-12-17T14:00:00.000Z",
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-17",
-      "category": "agent",
-      "score": 30
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "2026 年艺术家对创意工具的需求",
+        "summary": "2026 年艺术家对创意工具提出了新的需求。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "2faqfnyiffl",
@@ -250,7 +306,14 @@
         "points": 181,
         "comments": 515
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=50935626"
+      "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
+      "ai": {
+        "title": "AI 接管所有工作后人们做什么",
+        "summary": "探讨 AI 接管所有工作后人们的生活。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
     },
     {
       "id": "k449y3cgsg",
@@ -285,7 +348,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "AI智能体操作资金的责任归属尚不明确",
+        "summary": "多家银行警告用户，若将资金交给AI智能体操作，后果自负。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "e3atf1dbw7",
@@ -563,8 +633,8 @@
       "category": "industry",
       "score": 64,
       "metrics": {
-        "points": 1680,
-        "comments": 392
+        "points": 1686,
+        "comments": 396
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
       "alsoOn": [
@@ -592,8 +662,8 @@
         ],
         "firstPublishedAt": "2026-12-17T12:00:06.000Z",
         "metrics": {
-          "points": 1680,
-          "comments": 392
+          "points": 1686,
+          "comments": 396
         }
       }
     },
@@ -2671,9 +2741,9 @@
       "day": "2026-12-17",
       "category": "paper",
       "categoryLocked": true,
-      "score": 26,
+      "score": 26.2,
       "metrics": {
-        "upvotes": 105,
+        "upvotes": 108,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2920,9 +2990,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 20.3,
+      "score": 20.4,
       "metrics": {
-        "stars": 955
+        "stars": 974
       }
     },
     {

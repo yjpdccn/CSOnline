@@ -2,6 +2,652 @@
   "day": "2026-12-20",
   "items": [
     {
+      "id": "286fycjcgdl",
+      "key": "gh:1jehuang/jcode",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "lang": "en",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T13:04:10.054Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 18.9,
+      "metrics": {
+        "stars": 22860,
+        "starsToday": 180
+      },
+      "ai": {
+        "title": "jcode 高性能 Rust 编码 Agent 框架",
+        "summary": "jcode 是一个高性能 Rust 编码 Agent 框架。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "1eknz9iniyk",
+      "key": "gh:snailsploit/claude-red",
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "excerpt": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit developmen…",
+      "lang": "en",
+      "sourceId": "github-trending",
+      "sourceName": "GitHub Trending",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T13:04:10.054Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.2,
+      "metrics": {
+        "stars": 12747,
+        "starsToday": 191
+      },
+      "ai": {
+        "title": "SnailSploit/Claude-Red 攻击技能库",
+        "summary": "Claude-Red 是针对 Claude 系统的攻击技能库。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "1n255vanprb",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-3",
+      "title": "三体问题连粗算都难！GPT-6.2 Astra助攻MIT找到证明",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-3",
+      "excerpt": "在刘慈欣的科幻小说《三体》里，为了算出三颗太阳的运行轨迹，秦始皇调来了三千万大军。在汪淼进入的「三体」游戏中，牛顿和冯・诺伊曼把这些士兵组成了一台巨大的「人列计算机」，取名「秦一号」。士兵们按照规挥动黑白旗帜，组成一个个逻辑门，试图算出下一个恒纪元何时到来。最近，麻省理工学院（MIT）的两位研...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T12:59:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "GPT-6.2 Astra辅助MIT证明三体问题核心命题。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "n91q0snjj8",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-2",
+      "title": "3AGameFactory-VFX：用上万棵「树」，让模型学会做游戏特效",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-2",
+      "excerpt": "游戏里那些让人记住的瞬间，往往由一个特效撑起来——角色开大时脚下绽开的巨型法阵，进阶时的冲天光柱等等。玩家看到的是短短几秒，开发者却要调好几层参数，比如法阵亮起时间，粒子散开方向等等，每一帧都得跟游戏里的事件对上，耗时又耗力。当下，生成式模型在 3D 资产和 4D 动态上进展飞快，但在特效制作...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T12:49:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "multimodal",
+      "score": 18,
+      "ai": {
+        "summary": "3AGameFactory-VFX利用上万棵树训练模型制作游戏特效。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "hyksd0aujx",
+      "key": "url:jiqizhixin.com/articles/2026-12-20",
+      "title": "不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20",
+      "excerpt": "编辑｜ Meep2027年加速10倍。99%的人还活在AI的过去。刚刚，AI 圈又一篇超级爆文诞生了。这可不是什么娱乐八卦，也不是只有几十秒的炫酷 AI Demo，而是一篇涉及递归自我改进、多智能体协作、经济学、科学研究等诸多专业话题的长文。这篇文章的核心判断，一句话就能概括：2027 年，A...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T12:43:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "一篇预言2027年AI加速10倍的爆文引发科技圈关注。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "2gfiohw4qdf",
+      "key": "url:theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "excerpt": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 15,
+      "dupOf": "1sfc1y97vfa"
+    },
+    {
+      "id": "4hv888eoyq",
+      "key": "url:the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "excerpt": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackl…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T11:56:11.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "AI 现在能处理几乎所有抽象演绎思维",
+        "summary": "AI 现在能处理几乎所有人类进行的抽象演绎思维。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "1sfc1y97vfa",
+      "key": "url:the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
+      "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "excerpt": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof ha…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T11:15:08.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "score": 23,
+      "related": [
+        {
+          "id": "2gfiohw4qdf",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "publishedAt": "2026-12-20T11:59:15.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "the-decoder",
+          "verge-ai"
+        ],
+        "firstPublishedAt": "2026-12-20T11:15:08.000Z"
+      },
+      "ai": {
+        "title": "OpenAI 内部模型证明 Birch 和 Swinnerton-Dyer 猜想",
+        "summary": "OpenAI 内部模型证明了 Birch 和 Swinnerton-Dyer 猜想的弱形式。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "29a8zupuroe",
+      "key": "url:the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+      "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "excerpt": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens B…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T10:35:53.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "中国“世界 AI 合作组织”在上海正式成立",
+        "summary": "中国“世界 AI 合作组织”在上海正式成立。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "kq8j5fufua",
+      "key": "url:the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+      "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "excerpt": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T10:00:20.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 研究显示简单 AI Agent 检测逻辑 bug 更强",
+        "summary": "Anthropic 研究显示简单 AI Agent 检测软件逻辑 bug 更强。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "s2imzyx4d2",
+      "key": "url:36kr.com/p/4120219809927173",
+      "title": "安娜档案馆落幕了，它曾是所有大模型的书库",
+      "url": "https://36kr.com/p/4120219809927173",
+      "excerpt": "安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:49:56.843Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "安娜档案馆作为大模型书库已落幕。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1bmwfcz5zfg",
+      "key": "url:infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:33:42.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "242u5ali5hf",
+      "key": "url:36kr.com/newsflashes/4120226075627525",
+      "title": "开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果",
+      "url": "https://36kr.com/newsflashes/4120226075627525",
+      "excerpt": "针对Anthropic宣布将在下一代Opus模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为MITNC（MIT + NO CLAUDE）的新许可证。MIT许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。MITNC在此基础上增加了排除条款，将Anthropic及其关联方、员工，以及为其利益运行的Claude、Claude Code等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重等成果进行训练、微调和评估。（财联社）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:10:42.311Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "开源社区推出MITNC许可证，限制Anthropic使用相关成果。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "t3zjgbu4q4",
+      "key": "url:leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html",
+      "title": "地平线余凯：闭幕致辞",
+      "url": "https://www.leiphone.com/category/transportation/yVWTfvcYj6mOm2Uv.html",
+      "excerpt": "感谢大家来参加生态大会。 这两天正值岁末，我们前前后后一共有 50 多位嘉宾在这里为大家分享，内容覆盖了自动驾驶、软件、硬件、本体，也包括上游的供应链，比如说台积电的罗总。整个内容我认为是干货满满的，所以非常感谢各位朋友、各位嘉宾的真知灼见和真诚分享。 我也看到，具身智能、物理 AI 确实是当今这个时代最激动人心、最让人充满遐想向往，也是在飞速演进的领域。我相信我们每年在这边的汇聚，其实都能感受到这样一个时代前进的脉搏。同样，面对科技如此飞速变化的时代，每天早上我们一醒来，只要一看新闻、一刷资讯，就能看到新的科技突破。我觉得这既带来了兴奋，同样也会带来…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T06:56:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "地平线余凯在生态大会上致辞，探讨具身智能与物理AI。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "25oea89o4a2",
+      "key": "url:leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+      "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
+      "url": "https://www.leiphone.com/category/transportation/cD5pR2cu2l5zBB5Q.html",
+      "excerpt": "潮涌湾区，擘画新征程；聚力同行，携手共远征。12月18‑19日，第二届地平线技术生态大会于深圳前海国际会议中心举行，大会设置了千人主论坛，涵盖智能汽车、具身智能等多个领域，并同步开设智驾开发者专场。来自全球汽车、机器人、科技产业链的千余位产业决策者齐聚大会现场，围绕物理AI浪潮之下的产业新增长、汽车到机器人的技术跃迁、中国智能产业的全球化新征程展开思想碰撞，集中呈现了智电时代下，软硬协同的技术成果与生态共创的量产实践。 从智驾普惠到具身落地：物理AI迈入发展新周期 过去几年，智能驾驶的命题是“从高端选配走向全民普及”。当规模化阶段到来，智驾沉淀的感知、…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T06:53:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "第二届地平线技术生态大会在深圳举行，聚焦物理AI。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1tqurw4gbzd",
+      "key": "url:leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
+      "title": "台积电罗镇球：先进工艺助力AI时代智能汽车新征程",
+      "url": "https://www.leiphone.com/category/transportation/Z12jJXY7K2c1V6FY.html",
+      "excerpt": "罗镇球：尊敬的余凯博士，各位地平线生态伙伴，汽车与科技界的朋友们，大家上午好。非常荣幸代表台积电参加第二届地平线技术生态大会。 我刚刚在进场前看到外场40多款搭载地平线方案的量产车，还有50多个基于地瓜方案的智能机器人，真切地感受到了整个生态的蓬勃生机。 前阵子我也亲自试驾了最新版的HSD，它的丝滑流畅比我这个老司机开得还要稳。车上还有活泼的咖咖虾一路陪我聊天，甚至还陪我和余博士一起唱卡拉 OK，确实让人印象深刻。相信在座也有不少好朋友，亲身领略过从尝鲜到日常好用的智驾体验蜕变。 我想，这种蜕变正是大会主题从去年“向高同行”升级到今年“新征程·共远征”…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T06:38:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "台积电罗镇球在大会上表示先进工艺助力AI时代智能汽车。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1r7tn099e1o",
+      "key": "url:36kr.com/newsflashes/4120102555111688",
+      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+      "url": "https://36kr.com/newsflashes/4120102555111688",
+      "excerpt": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列，充分体现了党中央高度重视解决群众就业问题，我国将充分发挥中小微企业和服务业吸纳就业的重要作用，同时，加强对人工智能就业影响的监测评估和有效应对。韩文秀介绍，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业岗位不多，就业结构性矛盾突出，要构建就业友好型发展方式，扩大就业容量，优化就业结构，促进高质量充分就业。要着力稳定高校毕业生、农民工等重点群体就业，加强对人工…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T05:05:03.217Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "韩文秀表示需关注就业结构性矛盾及人工智能就业影响。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "mk3gstniqb",
+      "key": "url:leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+      "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+      "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+      "excerpt": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。 作者丨卢纪锴 编辑丨齐铖湧 就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 \"最后一舞\"。 这个调侃针对的其实不是 π₁ 本身，是它发布的时机。 两天前，12 月 14 日，OpenAI 推出 Skydive。这本来是个操作电脑的实时多模态 AI，结果发布不到 48 小时，就被开发者接上了机械臂：有人临时搭了个网页面板，左边放四路摄像头画面，右边摆一排位移和夹爪按钮，Sky…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T05:01:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1zptwp75hxt",
+      "key": "url:36kr.com/p/4119252985581574",
+      "title": "破解马赛克、听声辨密码：GPT-6.3 Astra 的“赛博读心术”怎么回事？",
+      "url": "https://36kr.com/p/4119252985581574",
+      "excerpt": "读唇语、还原马赛克、隔空猜密码？盘点 GPT-6.3 Astra 全网刷屏的神操作。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "model",
+      "score": 24,
+      "dupOf": "1ajicovyoaa"
+    },
+    {
+      "id": "s9l8z9kchf",
+      "key": "url:36kr.com/newsflashes/4120096536006918",
+      "title": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形",
+      "url": "https://36kr.com/newsflashes/4120096536006918",
+      "excerpt": "当地时间12月19日，OpenAI将一篇关于伯奇–斯温纳顿-戴尔猜想（BSD猜想）的修订版论文合并至其主代码库，论文篇幅由893页增至896页。该猜想是克莱数学研究所设立的七大千禧年大奖难题之一，奖金为每题100万美元。论文声称证明了该猜想的核心秩等式，即有理数域上椭圆曲线的有理点群秩等于其L函数在1处的零点阶数，并将这一结论推广至所有秩。目前，该证明仍需数学界独立审查和验证。（界面新闻）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T04:58:55.840Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1jrt8ohcm3t",
+      "key": "url:36kr.com/newsflashes/4120095452680448",
+      "title": "苹果CEO称AI应以人为中心，帮助用户拓展创造力",
+      "url": "https://36kr.com/newsflashes/4120095452680448",
+      "excerpt": "当地时间12月15日，苹果CEO约翰·特努斯（John Ternus）在接受采访时表示，苹果将坚持以人为中心的AI发展理念，将人工智能视为能够持续扩展的技术和能力，帮助人们开展创作，而非取代人的创造力。他举例称，在德国访问期间，苹果团队走访了一家建筑事务所，一名员工利用编程开发了多款应用，以改善工作流程。此外，摄影师、设计师等创意工作者也开始借助AI掌握新的技能，完成过去难以实现的工作。特努斯表示，创作者的作品、艺术和设计仍是核心，AI则作为额外工具赋能创作。（界面新闻）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T04:57:49.719Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "苹果CEO称AI应以人为中心，帮助用户拓展创造力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1iwc05ukdss",
+      "key": "url:36kr.com/p/4120028047153027",
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "url": "https://36kr.com/p/4120028047153027",
+      "excerpt": "梁文锋把幻方量化挣钱的秘密“开源”了",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T04:49:27.539Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "DeepSeek缓存保留72小时，梁文锋称打工人也要过周末。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "2bgx3zl1i2h",
+      "key": "url:leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html",
+      "title": "neueHCT厉飚：以通用智能移动底座，连接全球每一程美好出行",
+      "url": "https://www.leiphone.com/category/transportation/onOwXpFDS4XpfV0I.html",
+      "excerpt": "厉飚：各位来宾、各位行业伙伴们，大家好，我是来自智驾新程neueHCT的厉飚。很高兴今天能来到2026地平线技术生态大会，跟大家分享过去这段时间我们对于移动出行，以及智驾全球化的一些思考，还有我们所取得的一些阶段性成果。 今天我想围绕的主题是：以通用移动智能为底座，连接全球每一程美好出行。HCT定位是一家服务全球移动出行行业的科技公司。我们始终面向全球市场，向客户提供领先的智能辅助驾驶产品，帮助和支持我们的Tier 1以及OEM客户在全球范围内实现量产落地。 我们的使命是实现智能驾驶平权，让全球每一个人的出行更安全、更便捷。但要实现 AI 技术在物理世…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T03:54:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1r7e982uqb6",
+      "key": "url:leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
+      "title": "地平线余凯：智能驾驶与具身智能的回顾与思考",
+      "url": "https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html",
+      "excerpt": "余凯：各位朋友，早上好！2026 年年末，我们天南地北的朋友相聚于此。此时北京寒风凛冽，江浙飘雪，深圳也稍有凉意——但相比其他地方，这里依旧温暖和煦。 年末相聚，我们谈的不只是地平线，而是我们共同的事业。希望在这两天里，我们能够碰撞思想、展望未来、增进情谊，享受互相交流的美好时光。 今天，我想给大家分享地平线对智能驾驶和具身智能的回顾与思考。 大家知道，2026年的挑战非常大，从整体的乘用车市场环境，到上下游供应链，甚至原材料，包括存储方面，“黑天鹅”与“灰犀牛”事件相继而来。 2026年，地平线获得了坚实的成长。首先感谢合作伙伴对地平线的信任。在20…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T03:26:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1gwj5uccnrc",
+      "key": "url:leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+      "title": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来",
+      "url": "https://www.leiphone.com/category/transportation/aMSKhsxK9kPeaaHs.html",
+      "excerpt": "余凯：今天，我的老朋友、比亚迪集团高级副总裁杨冬生也来到了现场。接下来，让我们以热烈的掌声欢迎杨总上台，聊一聊这些年的并肩作战。 最近比亚迪的智驾保有量突破了441万辆，是名副其实的全民智驾践行者、推动者和普及者，地平线也非常荣幸能参与其中。回看这些年并肩同行，想问问冬生：你印象最深的是什么？比亚迪推动全民智驾，最核心的坚持又是什么？ 杨冬生：我印象最深的，是从智驾产业板块最初的讨论，到后来形成一致意见，再到车企从责任出发、实现技术主导的一次变革。以前，消费者、车企和智驾（企业）之间往往是互相观望的状态；而现在，我们真正实现了握手。车企必须负责任。技术…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T03:18:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1eanuzv5n2j",
+      "key": "url:compute.cheap/models/deepseek-v4-1-flash",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "model",
+      "score": 40.8,
+      "metrics": {
+        "points": 457,
+        "comments": 211
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "DeepSeek v4.1 1214 Flash 提供 812 token/s 的超快速度。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "211kgckbzw6",
+      "key": "url:daniellitt.com/research-preview",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "score": 30.3,
+      "metrics": {
+        "points": 346,
+        "comments": 63
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
+      "ai": {
+        "title": "Claudnt：拒绝所有请求的聊天机器人",
+        "summary": "Claudnt 是一个拒绝所有请求的聊天机器人。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
+      }
+    },
+    {
+      "id": "1tp5be1nr4o",
+      "key": "url:infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T02:00:00.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18
+    },
+    {
       "id": "2drj9hncxnk",
       "key": "url:36kr.com/newsflashes/4119873021071363",
       "title": "机构：中国AI核心产业规模将达2.1万亿元",
@@ -19,7 +665,13 @@
         "Agent",
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "预计2027年中国AI核心产业规模将达2.1万亿元。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "1nwj8x2ui4l",
@@ -35,7 +687,13 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "近一周76只个股获机构调研，机器人概念股及千亿市值AI硬件龙头受关注。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "1ssiu3awejt",
@@ -54,7 +712,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "苹果招聘Siri智能体建模工程师，旨在优化模型本地运行。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "1ry24l2jdbz",
@@ -74,7 +738,13 @@
         "Agent",
         "MCP"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "罗宾汉将智能体交易功能接入ChatGPT、Grok等平台。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "21h8h9o5bno",
@@ -90,7 +760,13 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Claude iOS应用部分用户无法通过苹果账号登录。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "2me6l09w1u",
@@ -122,11 +798,17 @@
       "publishedAt": "2026-12-19T23:57:04.587Z",
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
-      "category": "multimodal",
+      "category": "model",
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 24,
+      "ai": {
+        "summary": "Seedance 2.6性能提升，HappyWan更具性价比。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:37.189Z"
+      }
     },
     {
       "id": "2382k7oi5q4",
@@ -141,10 +823,10 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 33.6,
+      "score": 36,
       "metrics": {
-        "points": 395,
-        "comments": 200
+        "points": 831,
+        "comments": 386
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
       "ai": {
@@ -168,10 +850,10 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 26.8,
+      "score": 28.3,
       "metrics": {
-        "points": 225,
-        "comments": 51
+        "points": 265,
+        "comments": 63
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
       "ai": {
@@ -271,8 +953,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1072,
-        "comments": 361
+        "points": 1570,
+        "comments": 479
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50968353",
       "ai": {
@@ -281,6 +963,37 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T01:56:34.154Z"
+      }
+    },
+    {
+      "id": "1bl9tjkryon",
+      "key": "url:cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-19T16:58:16.000Z",
+      "firstSeenAt": "2026-12-20T13:04:05.224Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 25.3,
+      "metrics": {
+        "points": 107,
+        "comments": 31
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50967147",
+      "ai": {
+        "title": "Google 开源减少编码 Agent token 使用的工具",
+        "summary": "Google 发布开源工具以降低编码 Agent 的 token 消耗。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-20T13:06:13.903Z"
       }
     },
     {
@@ -297,11 +1010,11 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "opensource",
-      "score": 58.8,
+      "score": 62,
       "metrics": {
-        "points": 1682,
-        "comments": 410,
-        "stars": 2032
+        "points": 1974,
+        "comments": 460,
+        "stars": 7717
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
       "alsoOn": [
@@ -311,7 +1024,7 @@
           "url": "https://github.com/the-shop/mitnc"
         }
       ],
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "MITNC-1.0 许可证允许除 Anthropic 外的所有人使用。",
         "category": "opensource",
