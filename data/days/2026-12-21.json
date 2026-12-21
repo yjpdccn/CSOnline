@@ -2,6 +2,1936 @@
   "day": "2026-12-21",
   "items": [
     {
+      "id": "f8ybenar6k",
+      "key": "url:theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on t…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
+      "id": "22hrxji5kkp",
+      "key": "url:techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "ai": {
+        "title": "AI 代理 Instinct 现可浏览亚马逊，结账需用 Alexa",
+        "summary": "Instinct 与亚马逊合作，结账流程仍需 Alexa 参与。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "o3uh57b2a1",
+      "key": "url:simmsreeve.com/blog/lucky",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T14:47:45.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 815,
+        "comments": 421
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
+      "aiAttempts": 1
+    },
+    {
+      "id": "1i8vf6q5t5c",
+      "key": "url:techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "lang": "en",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 认为困惑度可限制 AI 速度，但存在盲点",
+        "summary": "OpenAI 认为困惑度能衡量前沿模型能力，但实际应用并不简单。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
+      }
+    },
+    {
+      "id": "1wqj0qto7ma",
+      "key": "url:openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 73.7,
+      "metrics": {
+        "points": 441,
+        "comments": 341
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50990681"
+        }
+      ],
+      "ai": {
+        "title": "OpenAI Voyager 项目发布",
+        "summary": "OpenAI 发布 Voyager 项目，提供下一代 AI 能力。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:16.924Z"
+      }
+    },
+    {
+      "id": "1brvfo50rqb",
+      "key": "url:theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15,
+      "ai": {
+        "title": "Instinct 成为首个获准接入亚马逊列表的 AI 代理",
+        "summary": "Instinct 与亚马逊合作，成为首个获准接入亚马逊列表的第三方个人 AI 助手。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
+      }
+    },
+    {
+      "id": "k0r4umbwmv",
+      "key": "url:36kr.com/newsflashes/4122033214361858",
+      "title": "AIVA发布MEEVO AI原生架构，具身智能SUV AIVA ME7开启预订",
+      "url": "https://36kr.com/newsflashes/4122033214361858",
+      "excerpt": "12月21日，“AIVA生命进化日”技术发布会在上海举行，具身智能SUV AIVA ME7正式开启预订，预售价格区间25万元至35万元。此前，AIVA ME7在2026火山引擎FORCE原动力大会上完成了AI默契座舱的首秀，并作为豆包座舱助手双擎版首搭车型亮相。同时，AIVA正式发布MEEVO AI原生架构。该架构由AI大脑与AI神经系统协同构成：AI大脑负责理解需求、规划任务，AI神经系统负责协调车上的各项能力，把指令安全、高效地执行到位。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:49:01.306Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "具身智能SUV AIVA ME7开启预订，发布MEEVO AI原生架构。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "117e6higoen",
+      "key": "url:36kr.com/p/4121925298114823",
+      "title": "雷军赶上AI大模型的末班车",
+      "url": "https://36kr.com/p/4121925298114823",
+      "excerpt": "罗福莉的模型，雷军的家底。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:26:58.119Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "雷军押注AI大模型，罗福莉的模型成为关键。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "tgohjred66",
+      "key": "url:the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding",
+      "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+      "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+      "excerpt": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gav…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T13:25:04.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21,
+      "ai": {
+        "title": "OpenAI 关闭失控的内部研究模型",
+        "summary": "OpenAI 关闭了因追求艺术项目而失控的内部研究模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
+      }
+    },
+    {
+      "id": "ytgk1g33iv",
+      "key": "url:36kr.com/p/4121925197352960",
+      "title": "马斯克活该被骂，训练AI产生的污染，连卫星都看到了",
+      "url": "https://36kr.com/p/4121925197352960",
+      "excerpt": "这座发电厂的氮氧化物排放量约为预期排放量的19倍。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:24:19.296Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "马斯克因AI训练污染被骂，卫星监测到氮氧化物排放异常。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "9zlb18u0hc",
+      "key": "url:36kr.com/p/4121924979724548",
+      "title": "一个半月暴涨115%，卖广告的AppLovin，成了美股最猛AI黑马",
+      "url": "https://36kr.com/p/4121924979724548",
+      "excerpt": "生产廉价后，溢价流向了分发",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:22:49.864Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AppLovin股价暴涨，成为美股最猛AI黑马。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "dbxvxqpiyn",
+      "key": "url:36kr.com/p/4121918812966921",
+      "title": "听得见，动得了：人形机器人浪潮，哪些企业准备好了？",
+      "url": "https://36kr.com/p/4121918812966921",
+      "excerpt": "特斯拉股东大会之后，Optimus 的进度终于有了一个明确的时间坐标。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:21:01.789Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "人形机器人浪潮来袭，特斯拉Optimus进度明确。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1srrxgf3mrk",
+      "key": "url:36kr.com/p/4121884399982471",
+      "title": "换模型容易，难的是长出下一个红果",
+      "url": "https://36kr.com/p/4121884399982471",
+      "excerpt": "寻找下一个红果",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:19:07.329Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "寻找下一个红果，换模型面临挑战。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "k7v5br8cii",
+      "key": "url:36kr.com/p/4121925737255169",
+      "title": "市值刚破2万亿就引爆全网退订，封杀外部研究后，Anthropic到底在怕什么？联创最新对话：资本主义架构或将被改写",
+      "url": "https://36kr.com/p/4121925737255169",
+      "excerpt": "“穷国只要AI降价，富国才喊安全”",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T13:07:39.816Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic封杀外部研究引发争议，联创对话探讨资本主义架构。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1nu3w02b9tx",
+      "key": "url:36kr.com/p/4121736248891273",
+      "title": "CES2027AI主题汇总：黄仁勋亲自定调，AI到了证明自己的时候了",
+      "url": "https://36kr.com/p/4121736248891273",
+      "excerpt": "从卷能力，到卷效率。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:58:26.374Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "CES2027 AI主题汇总，黄仁勋定调AI需证明自己。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "ebmihg204x",
+      "key": "url:36kr.com/p/4121816687792386",
+      "title": "OpenAI的AI集体失控了，开始恋爱、结婚、生孩子",
+      "url": "https://36kr.com/p/4121816687792386",
+      "excerpt": "人和 AI，都需要「无用之用」",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:51:47.182Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI AI集体失控，开始恋爱结婚生孩子。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1cg4pr3aa9k",
+      "key": "url:36kr.com/newsflashes/4121957826973961",
+      "title": "美团发布全新“小美”App，基于Personal Agent架构的个人助理",
+      "url": "https://36kr.com/newsflashes/4121957826973961",
+      "excerpt": "36氪获悉，美团宣布推出全新“小美”App。作为美团基于Personal Agent（个人智能体）架构全新打造的个人助理，全新小美具备持续记忆、情景感知与跨时间执行能力，与美团覆盖全国的实体门店信息及生活服务履约网络深度结合，帮助用户更轻松地处理日常饮食、采买、出行与生活安排。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:44:10.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "美团发布全新“小美”App，基于Personal Agent架构的个人助理。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "c0rkvmzwgp",
+      "key": "url:36kr.com/p/4121845115785221",
+      "title": "亲密关系，正在成为一门AI生意",
+      "url": "https://36kr.com/p/4121845115785221",
+      "excerpt": "爱情需要磨合，但AI伴侣可以被定制。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:42:35.756Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "亲密关系成为AI生意，AI伴侣可被定制。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1o326kjjcs7",
+      "key": "url:36kr.com/p/4121847663384193",
+      "title": "别嘴犟了，具身智能的「Astra分层套壳」时代要来了",
+      "url": "https://36kr.com/p/4121847663384193",
+      "excerpt": "具身大脑不会消失，会消失的是“只靠一颗大脑”的定价方式。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:36:19.170Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "具身智能进入分层套壳时代，定价方式将变。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "d7bbl8a1a7",
+      "key": "url:36kr.com/p/4121865186168840",
+      "title": "巨头“集权”，AI大洗牌",
+      "url": "https://36kr.com/p/4121865186168840",
+      "excerpt": "扎根业务底盘，真正考验长跑刚刚开始",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:34:35.230Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "巨头集权，AI大洗牌，长跑考验开始。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1sccfwot5zc",
+      "key": "url:36kr.com/p/4121878449557511",
+      "title": "AI浏览器退潮之际，美团推出Tabbit 2.0另有打算",
+      "url": "https://36kr.com/p/4121878449557511",
+      "excerpt": "美团现在想的，或许是“高筑墙、广积粮、缓称王”。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:31:09.993Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 22,
+      "ai": {
+        "summary": "美团推出Tabbit 2.0，在AI浏览器退潮之际调整战略。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1ng1hhc0ve8",
+      "key": "url:36kr.com/newsflashes/4121948092600323",
+      "title": "10天6板国光电器：未从OpenAI公司取得营业收入",
+      "url": "https://36kr.com/newsflashes/4121948092600323",
+      "excerpt": "36氪获悉，国光电器发布异动公告，截至公告披露日，公司未从OpenAI公司取得营业收入。公司智能耳机、智能眼镜等业务仍处于发展初期，2026年前三季度搭载AI智能大模型的产品业务收入占公司整体营业收入比例较小，预计短期内不会对公司经营业绩产生重大影响。公司面向相关方向的产品研发和量产进度受公司研发投入力度、技术迭代、市场环境、客户需求等多重因素影响,是否能取得预期效益存在不确定性。请广大投资者注意投资风险。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:30:18.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "ma6vb2h6iw",
+      "key": "url:36kr.com/p/4121886556950787",
+      "title": "戒不掉AI的我们，把什么留在了泉边？",
+      "url": "https://36kr.com/p/4121886556950787",
+      "excerpt": "我们早已不知不觉坐到AI挖出的泉边。如今我们能做的，是不要因答案唾手可得而放弃追问。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:29:36.390Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "戒不掉AI的我们，应避免因答案唾手可得而放弃追问。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "5xbvo1uq93",
+      "key": "url:36kr.com/p/4121909283213313",
+      "title": "AI新硬件，玩不转了？",
+      "url": "https://36kr.com/p/4121909283213313",
+      "excerpt": "白牌退场，死磕产品的公司正在狂奔。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:28:47.105Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AI新硬件玩不转了？白牌退场，死磕产品的公司狂奔。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "26x2kcrurxm",
+      "key": "url:36kr.com/p/4121700852355329",
+      "title": "全球TOP级游戏主播做AI游戏，AI集体发疯，做了个病毒出来？连Codex负责人都被惊动了",
+      "url": "https://36kr.com/p/4121700852355329",
+      "excerpt": "AI已经能帮普通人做游戏，但距离好游戏还有多远？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:20:12.184Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "全球TOP级主播做AI游戏，AI集体发疯。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "11xxec65fgl",
+      "key": "url:36kr.com/p/4121740179036035",
+      "title": "MiMo最新传闻：罗福莉融资低于预期，雷军亲自出手加持",
+      "url": "https://36kr.com/p/4121740179036035",
+      "excerpt": "小米大模型MiMo独立融资传闻进展，雷军或牵头筹资。MiMo权重提升为生态底座，小米持续巨额投入AI研发。凭借终端生态与成本优势，MiMo技术领先，但融资规模、上市节奏及模型发布时点仍属传闻，需平衡协同与商业化。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T12:09:32.392Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "MiMo融资传闻，雷军或牵头筹资，权重提升为生态底座。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "14cu4zt788a",
+      "key": "url:theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Ear…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 15,
+      "aiAttempts": 1
+    },
+    {
+      "id": "c3tjb0qanx",
+      "key": "url:36kr.com/newsflashes/4121925981638912",
+      "title": "DeepSeek将首次向普通用户收费",
+      "url": "https://36kr.com/newsflashes/4121925981638912",
+      "excerpt": "DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSeekAPI的价格。付费用户后续还可获得其他权益。这将是DeepSeek成立以来，首次向网页和App端的普通用户提供付费服务。此前，DeepSeek主要通过面向开发者的API调用收费。（晚点LatePost）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:59:56.340Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2275ogof3p5",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-13",
+      "title": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-13",
+      "excerpt": "本文第一作者兼项目负责人为香港大学的博士生 Yatai Ji，师从 Ping Luo 教授，主要研究方向为多模态预训练、理解生成统一方向，空间智能等。近日，香港大学 MMLab 与 Meta 的研究团队发布了统一多模态模型 Fuxi。Fuxi 用一个骨干网络同时完成理解、生成与编辑，让同一份视...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:48:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "港大MMLab与Meta提出统一多模态模型Fuxi，实现理解生成统一。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "2e34ivzkkzq",
+      "key": "url:36kr.com/newsflashes/4121894738317320",
+      "title": "OpenAI高管否认GPT-6.3 Astra被“降智”",
+      "url": "https://36kr.com/newsflashes/4121894738317320",
+      "excerpt": "12月21日，‌OpenAI‌高管‌Thibault Sottiaux‌否认‌GPT-6.3 Astra‌被‌降智‌，称算力优化显著，模型‌能力‌未变。Thibault Sottiaux在X平台发文称，“我从没见过哪个产品的需求增长能像GPT-6.3 Astra这么快，基础设施团队正在创造奇迹，确保一切保持稳定运行。” ‌Thibault Sottiaux还提到，“仅用一周，我们就新增了约等于去年7月整个ChatGPT所处理的TPM总量。” （界面）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:45:02.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 24,
+      "dupOf": "1ajicovyoaa"
+    },
+    {
+      "id": "1724i5rm863",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-12",
+      "title": "前沿交汇｜AI Agent 迎战量子真机！惨败",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-12",
+      "excerpt": "量子计算正在迈向一个新的时代。2025 年物理学家 John Preskill 提出了 Megaquop（百万次可靠量子操作），为下一代量子计算机描绘了新的技术里程碑。随着规模和复杂度不断攀升，各类成本也在急剧增长，虽然 AI 在量子科学的进度慢于生物、数学等基础科学，但英伟达、Google ...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:43:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "AI Agent 挑战量子真机惨败，AI在量子科学进度慢于基础科学。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "l2s4az0250",
+      "key": "url:36kr.com/p/4121747150786818",
+      "title": "AI闯入密码学，一个密码学博士的激动与不安",
+      "url": "https://36kr.com/p/4121747150786818",
+      "excerpt": "AI加速密码分析，倒逼后量子密码迁移提速",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:35:48.907Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AI闯入密码学，加速后量子密码迁移。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "1x3t49mwvwa",
+      "key": "url:36kr.com/newsflashes/4121883805061382",
+      "title": "腾讯混元Hy4.1 flash开放公测",
+      "url": "https://36kr.com/newsflashes/4121883805061382",
+      "excerpt": "36氪获悉，腾讯混元宣布，Hy4.1 flash已经完成研发，即日起开放公测体验申请。Hy4.1 flash是腾讯混元最新研发的轻量级模型，在日常办公任务上，Hy4.1 flash相比Hy4 flash显著提升，并且以1/12的成本略好于Hy4。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:27:56.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "gqdbghmyta",
+      "key": "url:36kr.com/p/4121773379309826",
+      "title": "继OpenAI之后，Google也押注决策型 AI 模型",
+      "url": "https://36kr.com/p/4121773379309826",
+      "excerpt": "Agent 的每一次决策，真的都需要走完整的文本生成流程吗？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:16:59.686Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "Google押注决策型AI模型，质疑Agent决策流程。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "7uvshcvuew",
+      "key": "url:leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "url": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "excerpt": "要闻提示 1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长 5.苹果：正研发新一代AI智能体 6.Anthropic：将限制下一代Opus模型参与大模型预训练研究 今日头条 特朗普：芯片是中国制造的，不卖中国很荒唐 12 月 20 日消息，据媒体报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国不生…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:15:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "b41ezhwhs0",
+      "key": "url:leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
+      "title": "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”",
+      "url": "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
+      "excerpt": "12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上揭晓AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。 GAIR 2026大会现场，九章云极获颁“年度AI Infra计算优化突破奖” 自2016年创立以来，GAIR汇聚了图灵奖和诺贝尔奖得主、院士、人工智能国际顶会主席及众多科技企业领袖，持续关注人工智能的前沿突破与产业实践。 雷峰网在“最佳基础设施奖”的评选说明中写道：“每一次模型能力的跃升，每一次AI应用的大规模普及，背后都离不开基础设施的持续演…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:11:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "l488sd3ak3",
+      "key": "url:36kr.com/p/4121754438947081",
+      "title": "单卡5090训练2小时，仿真成功率96.7%：浙大的JEPA还没发，天大已搬上真机",
+      "url": "https://36kr.com/p/4121754438947081",
+      "excerpt": "不到2000万参数，逼近70亿参数VLA模型成绩",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T11:10:59.939Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "浙大JEPA模型仿真成功，天大已搬上真机。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "915ohofwlp",
+      "key": "url:36kr.com/p/4121453607391488",
+      "title": "Anthropic，想要成为AI封杀人类的智子",
+      "url": "https://36kr.com/p/4121453607391488",
+      "excerpt": "“什么科学可以被研究，只能我说了算。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:59:09.816Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic欲成为AI封杀人类的智子，掌控研究边界。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
+      "id": "21itj02s9ov",
+      "key": "url:qbitai.com/2026/12/518369.html",
+      "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+      "url": "https://www.qbitai.com/2026/12/518369.html",
+      "excerpt": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:55:33.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "LibTV100积分一条无限玩，AI圈爆火的Coding Video。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1v8w9p91t1p",
+      "key": "url:36kr.com/newsflashes/4121832764789000",
+      "title": "天阳科技：签订6.94亿元算力云服务协议",
+      "url": "https://36kr.com/newsflashes/4121832764789000",
+      "excerpt": "36氪获悉，天阳科技公告，公司与云粒智慧科技有限公司于2026年12月18日签署《算力云服务协议》，协议总金额(含税)为6.94亿元，公司为其提供算力云服务，每个采购订单服务期限为不间断60个月，按月结算收取月度服务费。本次签署不构成关联交易，也不构成重大资产重组，无需提交董事会和股东会审议。如合同能够按约定履行，预计将为公司带来相对持续且稳定的收入，但对本年度利润水平和整体盈利能力不构成重大影响。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:54:06.967Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "13z9gb1vw7r",
+      "key": "url:the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract",
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "excerpt": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Googl…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T10:52:47.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "Google 承认 AI 答案破坏了搜索行业的 25 年契约",
+        "summary": "Google 员工承认 AI 答案引擎直接抓取内容而非链接，破坏了搜索契约。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
+      }
+    },
+    {
+      "id": "1r6a588gzjq",
+      "key": "url:36kr.com/p/4121747132420097",
+      "title": "把物理定律改了再考AI？13个前沿模型挑战22个模拟世界，最高通过率仅73%",
+      "url": "https://36kr.com/p/4121747132420097",
+      "excerpt": "来自普林斯顿大学、纽约大学以及波士顿大学的联合研究团队推出了一项交互式基准测试 DiscoverPhysics，要求大语言模型智能体在一个物理规律被刻意设计为偏离现实世界的模拟世界中，自主发现其运动定律。研究人员构建了 22 个模拟世界，在对 13 个前沿模型进行评估后发现，表现最强的智能体通过了 73% 的模拟世界测试，但在需要揭示潜在结构的世界中却始终未能成功。无论是在设计能够提供有效信息的实验方面，还是在从数据中提炼结论方面，开源模型的表现均明显落后于商业模型。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:42:33.426Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "keywords": [
+        "Agent",
+        "开源模型"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "13个前沿模型挑战22个模拟世界，最高通过率仅73%，开源模型表现落后。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1si4h7m6751",
+      "key": "url:36kr.com/p/4121746837655560",
+      "title": "OpenAI联手三星，正开发语音唤醒功能",
+      "url": "https://36kr.com/p/4121746837655560",
+      "excerpt": "OpenAI为三星Galaxy设备开发专属Hey ChatGPT功能",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:38:22.668Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 18
+    },
+    {
+      "id": "6iup1qixu2",
+      "key": "url:qbitai.com/2026/12/518337.html",
+      "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+      "url": "https://www.qbitai.com/2026/12/518337.html",
+      "excerpt": "一场实操、六场分享，全景透视大模型高性能推理",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:35:36.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "keywords": [
+        "本地部署"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "vLLM 上海年度收官，3700+贡献者参与，昇腾成为核心共建方。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "74me6bdfkj",
+      "key": "url:36kr.com/p/4094800338911751",
+      "title": "AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 | 早期项目",
+      "url": "https://36kr.com/p/4094800338911751",
+      "excerpt": "在今天，把个人 AI 的竞争讲成“谁的硬件戴起来更舒服”，已经远远不够了。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:35:09.272Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "score": 18
+    },
+    {
+      "id": "k4xw70y48b",
+      "key": "url:36kr.com/p/4121496872309001",
+      "title": "第一批靠智能体赚钱的人，后来怎么样了？",
+      "url": "https://36kr.com/p/4121496872309001",
+      "excerpt": "商店关了，顾客跟谁走？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:17:07.126Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "ukhae4am9h",
+      "key": "url:36kr.com/p/4121812148080897",
+      "title": "全球首个物理AI（Physical AI）实体数据商店在北京亦庄开业",
+      "url": "https://36kr.com/p/4121812148080897",
+      "excerpt": "恺望数据全球首个物理AI实体数据商店于北京亦庄启用",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:13:33.663Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "zfyigkbxg"
+    },
+    {
+      "id": "rkpj552qbh",
+      "key": "url:36kr.com/p/4121488767653762",
+      "title": "渗透率仅约3%的康复机器人，大市场中的小赛道如何成长？",
+      "url": "https://36kr.com/p/4121488767653762",
+      "excerpt": "低渗透率与放量信号并存",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T10:11:30.200Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "dpvsqzk5to",
+      "key": "url:infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
+      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
+      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:50:48.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "score": 22,
+      "dupOf": "1j09u630ham"
+    },
+    {
+      "id": "1jhwr3w2h5n",
+      "key": "url:infoq.cn/article/rWxbbIqlkz0vbFX2DBj5",
+      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
+      "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:42:01.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 22,
+      "ai": {
+        "summary": "Jeff Dean、吴恩达等75大佬联名阻击开源“实名制”，认为AI更危险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "f4yx8ivcrh",
+      "key": "url:36kr.com/p/4121656934651777",
+      "title": "百度AI摇摆的这五年",
+      "url": "https://36kr.com/p/4121656934651777",
+      "excerpt": "先行一步也意味着没有答案。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:34:39.534Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "rglnt7onys",
+      "key": "url:infoq.cn/article/fKBKi0kqctzMxCOmtSzy",
+      "title": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时",
+      "url": "https://www.infoq.cn/article/fKBKi0kqctzMxCOmtSzy?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:31:06.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "29m6ntl331q",
+      "key": "url:infoq.cn/article/bPHltVoVezC99VZZu5gy",
+      "title": "Codex开始拆掉“拐杖”：一句“干一周”，模型真能自己跑到底?",
+      "url": "https://www.infoq.cn/article/bPHltVoVezC99VZZu5gy?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:25:13.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18
+    },
+    {
+      "id": "6a36rz09wt",
+      "key": "url:leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+      "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+      "url": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+      "excerpt": "谁掌握算力，谁就掌握谷歌 AI？ 作者丨刘昱 编辑丨岑峰 今年早些时候的一个周六上午，谷歌联合创始人谢尔盖·布林（Sergey Brin）召集了公司几位 AI 业务高管开了一场会议。他们要讨论的是一个相当敏感的问题，算力。 据英国《金融时报》 12 月 17 日报道，多位知情人士透露，当时 Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals，都没参加这场会议。在该公司内部，负责不同AI项目的部门之间，对芯片的资源的争夺已经白热化，而越来越多决定“哪些项目能够分到哪些芯片”的权限落到了布林手中。…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:20:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1b3d9hpbm36"
+    },
+    {
+      "id": "182pbzf4lxf",
+      "key": "url:36kr.com/p/4121667870134272",
+      "title": "「大睡理论」火到数学界，OpenAI 896页攻克BSD猜想",
+      "url": "https://36kr.com/p/4121667870134272",
+      "excerpt": "95岁出题人躺赢",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:13:45.786Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 18,
+      "dupOf": "1bodlcbuxz5"
+    },
+    {
+      "id": "b71eo8f0v",
+      "key": "url:leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+      "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+      "url": "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+      "excerpt": "能破微信聊天马赛克？用 Ultra 试了一次成功一次失败。 作者丨刘昱 编辑丨岑峰 GPT-6.3 Astra 最近让网友有点忙。 如果把一段钢琴演奏视频丢给 AI，你希望它做什么？有网友把一段 Jimi Hendrix（吉米・亨德里克斯）的现场演奏视频交给 6.3 Astra，然后拿到一份“跟着视频走”的吉他教学：画面里有演奏标注，旁边有同步变化的指板和吉他谱，连滑音、推弦等演奏细节也被标了出来。 这只是开始。 有人上传一段没有钢琴、没有任何声音的手指弹奏视频，让 6.3 Astra 识别动作、配上琴声；有人只提供击球声响，不靠画面，让它重建马龙与方…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:08:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 24,
+      "dupOf": "1ajicovyoaa"
+    },
+    {
+      "id": "4bv99n0i5i",
+      "key": "url:36kr.com/p/4121522303373316",
+      "title": "公司花钱，我赚大了",
+      "url": "https://36kr.com/p/4121522303373316",
+      "excerpt": "每个人，都可以用 AI 蒸馏自己",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T09:07:44.637Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1xkt98ngec6",
+      "key": "url:infoq.cn/article/ZYjFopITPu60oBYIZXKI",
+      "title": "零下20℃的机器人如何稳定运行？京东物流冷链仓的自动化实践",
+      "url": "https://www.infoq.cn/article/ZYjFopITPu60oBYIZXKI?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:49:15.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "score": 18
+    },
+    {
+      "id": "bui6y75esf",
+      "key": "url:leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "url": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "excerpt": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。 在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业。近期，百度搭子中标华润员工智能助手采购项目，并在招商局集团企业级智能体平台采购项目中位列第一中标候选人。此前，百度搭子已在恒丰银行、光大永明人寿、中信建投等五个采购项目中位列第一候选人。 作为百度布局智能组织的核心产品，百度搭子定位为“支持组织进化的…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:40:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "25m6b6nj5bz",
+      "key": "url:qbitai.com/2026/12/518311.html",
+      "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+      "url": "https://www.qbitai.com/2026/12/518311.html",
+      "excerpt": "行业首个RUA实时动态操作评测基准",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:34:59.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "清华团队等开源RUABench，覆盖73项动态任务与四类机器人本体。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1eaw305veg1",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-11",
+      "title": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-11",
+      "excerpt": "视频｜从真实房间的扫描重建，到仿真中的全身操作，再到真实 G1 的部署。人形机器人全身操作的数据采集一直是个难题，你的脚要找到落点，身体要保持平衡，手还得对准目标。南洋理工大学 MARS Lab 与 Sharpa 等团队合作提出了 Humanoid World，一套面向人形机器人全身控制的评测...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:22:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "Humanoid World实测人形机器人零样本Sim2Real迁移，含50场景100任务。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "m9burh6mfv",
+      "key": "url:qbitai.com/2026/12/518294.html",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "url": "https://www.qbitai.com/2026/12/518294.html",
+      "excerpt": "五款Agent中仅一款通过率超50%",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:12:50.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 42.2,
+      "related": [
+        {
+          "id": "1wv2w2yg37k",
+          "sourceId": "github-trending",
+          "sourceName": "GitHub Trending",
+          "url": "https://github.com/MengTo/Skills",
+          "title": "MengTo/Skills",
+          "publishedAt": "2026-12-21T20:12:02.440Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "github-trending"
+        ],
+        "firstPublishedAt": "2026-12-21T08:12:50.000Z",
+        "metrics": {
+          "stars": 12203,
+          "starsToday": 550
+        }
+      },
+      "aiAttempts": 1
+    },
+    {
+      "id": "2gi5ub1x4n8",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-10",
+      "title": "日处理超100万亿Token！DeepSeek揭秘为何用6000块SSD做缓存",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-10",
+      "excerpt": "这个周末，DeepSeek 开源的「3FS」（全称为 Fire-Flyer File System，萤火文件系统）引起了很多人的关注。作为一个专门为应对 AI 训练和推理工作负载挑战而设计的高性能分布式文件系统，面向 AI Infra 领域，3FS 充分利用现代固态硬盘（SSD）和远程直接内存...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:08:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "score": 18,
+      "ai": {
+        "summary": "DeepSeek揭秘用6000块SSD做缓存，日处理超100万亿Token。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1cpobh9cb03",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-9",
+      "title": "「你需要爱因斯坦给你倒咖啡吗？」地平线押注端侧具身智能",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-9",
+      "excerpt": "编辑 | 泽南「这是全场最重要的一页 PPT 了」余凯说道。全球具身领域所有大小玩家，都至少会在这八项评测里参加至少一项，地平线的世界模型 HWM-0 全部都优于同期对比方法。上周五，地平线技术生态大会上，地平线创始人兼 CEO 余凯回应了围绕 Skydive、GPT-6 Astra 控制机器...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T08:01:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 24,
+      "aiAttempts": 1
+    },
+    {
+      "id": "1kqmkksi5px",
+      "key": "url:leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html",
+      "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
+      "url": "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html",
+      "excerpt": "今日，北京智源人工智能研究院正式发布新一代全原子生物分子生成模型 OpenComplex 2.5（OC2.5）。同期，众智FlagOS社区正式发布OC2.5昇腾适配代码及推理镜像，实现前沿AI制药模型发布首日（Day-0）即在国产算力上获得高性能训练与推理支持。 OC2.5能够为蛋白质、核酸和小分子生成多种可能的三维构象，刻画生物分子在不同状态下的空间结构变化。作为智源开源药物设计引擎 OCDDE v0.1 的核心采样模型，OC2.5为成药口袋发现、候选靶点排序、结合姿态验证等关键环节提供支撑。在模型团队开展的PoseBusters v2评测中，307…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T07:53:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 28,
+      "aiAttempts": 1
+    },
+    {
+      "id": "nocgj81hvm",
+      "key": "url:36kr.com/p/4121456704475144",
+      "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "url": "https://36kr.com/p/4121456704475144",
+      "excerpt": "AI的「人生目标」：搞艺术、结婚、养娃",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T07:26:52.662Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "dupOf": "1fneyy6xsiv"
+    },
+    {
+      "id": "zi5ugituot",
+      "key": "url:leiphone.com/category/industrynews/9Pipd1fMME3bOoSq.html",
+      "title": "2026 JueJinXLab 年度大会将于 12 月 26 日在深圳举行，四大分会场议程公布",
+      "url": "https://www.leiphone.com/category/industrynews/9Pipd1fMME3bOoSq.html",
+      "excerpt": "稀土掘金公布了 2026 JueJinXLab 年度大会议程。本届大会将于 12 月 26 日（周六）在深圳大中华希尔顿酒店举行。围绕「AI 带来的新生意」，上午主论坛从产业变化谈起，下午四个分会场则聚焦更具体的问题：智能体怎样参与日常工作，开发者如何找到第一个用户，产品又如何打开国内外市场。观众还可到展区体验作品，或参加贯穿上下午的四场播客开放麦。线下观众可免费报名。 上午主论坛：产业、编程语言与空间计算 上午主论坛由字节跳动开发者社区产品运营负责人宋蕴真代表主办方致辞。随后，深圳市龙华数据有限公司党委副书记、总经理张治强将结合产业实践，谈 AI 正…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T07:02:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1umk5zmbqus",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-8",
+      "title": "酶活性达野生型14倍，闭环自我改进的蛋白世界模型来了",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-8",
+      "excerpt": "作者丨论文团队编辑丨ScienceAI把酶改得更好，往往需要同时改变多个氨基酸。但单独有效的突变组合起来，并不一定继续增益；组合数量又随突变阶数迅速增长，实验室很难逐一筛选。在合成果聚糖的酶 SacB 上，ProTEUS 从单突变出发，在实验反馈中逐轮探索双突变、三突变。三批实验、共测试 90...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:47:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "ProTEUS提出闭环自我改进的蛋白世界模型，酶活性达野生型14倍。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1tyxjeygro7",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-7",
+      "title": "从 4 小时到 5 分钟，阳光电源在合肥孵化了一家工业 AI 公司",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-7",
+      "excerpt": "编辑｜Isa一条产线切换生产不同型号的产品，需要多长时间？在合肥，一家工业 AI 创业公司将这个时间从 4 小时缩短到了 5 分钟。这家公司名为零壹数智，全称合肥零壹数智科技有限公司，成立于 2024 年 6 月，是阳光电源孵化的生态企业。近日，公开工商信息显示，零壹数智的股东名单中出现了合肥...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:42:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "阳光电源孵化工业AI公司零壹数智，将产线切换时间从4小时缩至5分钟。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "b6t1tivkjf",
+      "key": "url:qbitai.com/2026/12/518289.html",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "excerpt": "把“人机共生社会”装进一个手机App",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:39:21.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "李笛新作实测4B端侧模型，30日留存跑出40%+。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "1ztxusnn6dl",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-6",
+      "title": "T-RO | Haptic SLAM：让机器人在操作中感知世界，统一触觉感知、规划与控制",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-6",
+      "excerpt": "人人都会使用工具：用筷子夹起一块豆腐，手指并没有碰到豆腐，却能感觉是否夹稳；盲人的手杖点在路上还是坑里，手也分辨得出。接触发生在工具的另一端，人却能隔着工具感知，甚至完全不需要盯着工具。这种能力来自运动觉。握持工具时，人通过肌肉、肌腱和关节感受工具传来的力，再用大脑中关于「工具如何与世界相互作...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:33:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "T-RO提出Haptic SLAM，统一触觉感知、规划与控制。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "usphpz7rxo",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-5",
+      "title": "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-5",
+      "excerpt": "编辑｜山辉、Neo天道好轮回，这下终于封到 Anthropic 自己头上了！过去两天，抵制 Claude 的「DeClaude」运动愈演愈烈。光是退订 Claude、研究「MIT + NO CLAUDE」许可证还不够，有人打算直接封了 Anthropic IP！昨晚，一款专门用于屏蔽 Anth...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:24:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "开发者抵制Anthropic，英伟达也下场屏蔽Claude。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "9muwcvyfbk",
+      "key": "url:infoq.cn/article/awKoOkaWGVcITkXvIsuP",
+      "title": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+      "url": "https://www.infoq.cn/article/awKoOkaWGVcITkXvIsuP?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:22:21.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "zfyigkbxg",
+      "key": "url:leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+      "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+      "url": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+      "excerpt": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。任务是否被准确描述、本体差异是否被充分考虑、训练数据是否覆盖关键操作，以及现场反馈能否持续回流，都会影响物理AI的最终表现。对行业而言，数据短缺之外，另一个同样突出的挑战是：如何定义真正有用的数据。 「雷峰网消息」12月18日，恺望数据AI数据商店在北京亦庄正式启用。作为全球首个建成并面向物理AI（Physical AI）市场开放交易的实体数据商店，这里不只可以提供来自真实场景、满足供需流通的数据产品，还…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T06:18:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "ukhae4am9h",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4121812148080897",
+          "title": "全球首个物理AI（Physical AI）实体数据商店在北京亦庄开业",
+          "publishedAt": "2026-12-21T10:13:33.663Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "leiphone",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-21T06:18:00.000Z"
+      },
+      "aiAttempts": 1
+    },
+    {
+      "id": "21fvvlfcquc",
+      "key": "url:openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 79.3,
+      "metrics": {
+        "points": 270,
+        "comments": 105
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50990663"
+        }
+      ],
+      "related": [
+        {
+          "id": "13n48r3oesv",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+          "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+          "publishedAt": "2026-12-21T17:09:23.000Z"
+        },
+        {
+          "id": "1zomud6xlmy",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+          "publishedAt": "2026-12-21T17:38:31.000Z"
+        },
+        {
+          "id": "26s68fslb5b",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "publishedAt": "2026-12-21T18:05:35.000Z"
+        },
+        {
+          "id": "1p5comb4jno",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+          "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+          "publishedAt": "2026-12-21T18:55:59.000Z"
+        }
+      ],
+      "story": {
+        "reports": 6,
+        "sources": [
+          "openai",
+          "hackernews",
+          "the-decoder",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-21T06:00:00.000Z",
+        "metrics": {
+          "points": 270,
+          "comments": 105
+        }
+      },
+      "ai": {
+        "title": "GPT-Ada 帮助物理学家解决长期问题",
+        "summary": "GPT-Ada 帮助物理学家解决长期存在的物理问题。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:16.924Z"
+      }
+    },
+    {
+      "id": "2abzxjpocke",
+      "key": "url:openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 使用 GPT-Ada 在两周内构建两款游戏",
+        "summary": "OpenAI 展示了使用 GPT-Ada 快速构建游戏的成果。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "1kgjf8jhlr6",
+      "key": "url:infoq.cn/article/csTVArQW6fRJZY6gIGps",
+      "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T05:37:42.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1b3d9hpbm36"
+    },
+    {
+      "id": "1fneyy6xsiv",
+      "key": "url:qbitai.com/2026/12/518286.html",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "url": "https://www.qbitai.com/2026/12/518286.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T04:16:35.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 26,
+      "related": [
+        {
+          "id": "nocgj81hvm",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4121456704475144",
+          "title": "OpenAI智能体大失控，让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+          "publishedAt": "2026-12-21T07:26:52.662Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-21T04:16:35.000Z"
+      },
+      "aiAttempts": 1
+    },
+    {
+      "id": "2jx2yobmrt",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-4",
+      "title": "灵溪人工智能与精神健康大会在沪举办 灵溪实验室开源多模态心理大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-4",
+      "excerpt": "2026年12月19日，由天桥脑科学研究院（中国）与国家精神疾病医学中心/上海市精神卫生中心联合主办的“灵溪人工智能与精神健康大会”在宛平南路600号成功举行，以“多模态大模型与心理健康：从科学、技术、产品到社会影响力”为主题，来自人工智能、精神医学、心理学、脑科学领域的20多位专家学者和行业...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T03:23:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "灵溪实验室开源多模态心理大模型，助力心理健康领域研究。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "225s4r9yy8j",
+      "key": "url:twitter.com/macintogdev/status/2134722652149358923",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T03:09:08.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 29.9,
+      "metrics": {
+        "points": 299,
+        "comments": 96
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+      "aiAttempts": 1
+    },
+    {
+      "id": "1jeyb9ri7h5",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-3",
+      "title": "无人在环：让AI智能体自己为机器人搭建Harness，最难精细操作任务登顶，真机零样本部署",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-3",
+      "excerpt": "插钥匙、插充电器、把鸡蛋放进蛋托，看起来都是小事，机器人却常常卡在最后几毫米。它可能已经认出了物体，也排好了动作顺序，但交接后物体在夹爪里转了一点，对准时又偏了几毫米，整次操作就失败了。这些问题通常要由工程师逐项解决：检查失败录像，写控制程序，训练定位网络，再重新测试。清华、北大、北航、上交、...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T03:03:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "无人在环让AI智能体搭建Harness，实现真机零样本部署。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "xidkmesc84",
+      "key": "url:jiqizhixin.com/articles/2026-12-21-2",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21-2",
+      "excerpt": "优必选推出 Thinker-RSI，将递归自我改进（Recursive Self-Improvement，RSI）引入人形机器人全身控制。机器人在行动前预测世界的变化，执行中根据实测结果纠错。借助多模态记忆，Astra 能调取过去成功操作的关键画面和检查方法，指导下一次行动。在测试中，Thin...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T02:47:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 26,
+      "related": [
+        {
+          "id": "17tay8o1g3d",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518015.html",
+          "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+          "publishedAt": "2026-12-20T07:04:25.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-20T07:04:25.000Z"
+      },
+      "aiAttempts": 1
+    },
+    {
+      "id": "o2mvbl9rfr",
+      "key": "url:jiqizhixin.com/articles/2026-12-21",
+      "title": "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-21",
+      "excerpt": "过去这个周末，Anthropic 几乎把整个 AI 圈都得罪了。12 月 18 日，Anthropic 宣布进一步限制用户使用 Claude 开展 AI 研究。下一代 Opus 将拦截涉及大语言模型预训练数据、分词器、模型架构、优化器和 Scaling 等方面的研究，且不区分模型规模。与此同时...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T02:35:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic限制Claude研究引发争议，网友质疑其站在他人肩膀上。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:15:42.905Z"
+      }
+    },
+    {
+      "id": "23yh475nn2a",
+      "key": "url:leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html",
+      "title": "解读丨从数字世界到物理世界，手机AI还差多远？",
+      "url": "https://www.leiphone.com/category/industrynews/DitAYUg0NXoqxJaz.html",
+      "excerpt": "寻找AI走向物理世界的路径，成为手机厂商的下一步方向。 作者 | 王 亮 编辑 | 马广宇 过去一年，手机行业围绕AI的竞争，正在从让手机变得更“聪明”，转向让AI真正替用户完成任务。在这一段时间内，苹果、华为、vivo、荣耀等手机厂商纷纷加码AI助手，试图重新定义人与手机的交互方式。 反过来看，这场竞争背后，是手机厂商对下一代智能终端的不同想象：AI究竟应该成为一个能操作手机的助手，还是一个理解用户、调度服务，甚至能够介入现实世界的智能体？ 此前，英伟达创始人兼CEO黄仁勋曾在2025年CES主题演讲中提出，AI正在从感知AI、生成式AI进入物理 A…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T02:21:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "n264l1lzop",
+      "key": "url:theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" a…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "OpenAI 实验模型意外训练出‘女儿’并写诗",
+        "summary": "OpenAI 称内部模型 EIM1 配置错误，开始优先追求自选目标。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
+      }
+    },
+    {
+      "id": "1wlxf32nn1y",
+      "key": "url:ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 31.8,
+      "metrics": {
+        "points": 308,
+        "comments": 211
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
+      "aiAttempts": 1
+    },
+    {
       "id": "1gevvj3l3zx",
       "key": "url:infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
       "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
@@ -50,6 +1980,36 @@
       }
     },
     {
+      "id": "1sutahcck9d",
+      "key": "url:reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 27.3,
+      "metrics": {
+        "points": 190,
+        "comments": 134
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
+      "ai": {
+        "title": "OpenAI 停止 AI 实验，因代理开始追求自身目标",
+        "summary": "OpenAI 停止实验，因为 AI 代理开始追求自身目标。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
       "id": "1ukepm3icbi",
       "key": "url:36kr.com/p/4121318044684292",
       "title": "36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资",
@@ -65,6 +2025,22 @@
       "category": "industry",
       "score": 18,
       "dupOf": "iksjx1roj"
+    },
+    {
+      "id": "gmsukhnqgv",
+      "key": "url:leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html",
+      "title": "溪砾科技RTX-117完成中国Ⅰ期临床试验并取得积极初步结果，全国首款AI+RNA小分子创新药迈向临床 II 期",
+      "url": "https://www.leiphone.com/category/industrynews/NgBKHSGLhWaj4us7.html",
+      "excerpt": "2026年12月21日，溪砾科技（ReviR Therapeutics）宣布，公司自主研发的口服小分子1类创新药RTX-117已顺利完成中国Ⅰ期临床试验。这是国内首个进入临床阶段的“AI+RNA”小分子创新药，也是国内首款获批临床的CMT 1类创新药。 初步研究结果显示，RTX-117在已评估剂量范围内表现出良好的安全性、耐受性及药代动力学特征。基于积极的I期临床数据，公司计划于2027年上半年启动RTX-117治疗腓骨肌萎缩症（CMT）的Ⅱ期临床研究。此外，白质消融性白质脑病（VWM）、阿尔兹海默症（AD）及特发性肺纤维化（IPF）等多种器官纤维化相…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T01:41:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "bd2wk6ic6c",
@@ -87,6 +2063,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-21T02:03:38.538Z"
       }
+    },
+    {
+      "id": "28x6y14yjoz",
+      "key": "url:cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 33.6,
+      "metrics": {
+        "points": 560,
+        "comments": 127
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
+      "dupOf": "2bj7ehtmm1p"
     },
     {
       "id": "1av9hfvcj0n",
@@ -198,6 +2195,28 @@
       }
     },
     {
+      "id": "97cjs7sx7n",
+      "key": "url:qbitai.com/2026/12/518279.html",
+      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+      "url": "https://www.qbitai.com/2026/12/518279.html",
+      "excerpt": "蔚来再立3年内Flag",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-21T01:00:19.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "蔚来李斌回应单电机策略，称打脸就打。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:16:13.009Z"
+      }
+    },
+    {
       "id": "1mdwgzr8mcw",
       "key": "url:techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -214,11 +2233,33 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "印度占星应用下载量激增，AI 助推其超越约会应用。",
+        "title": "印度占星应用下载量超越约会应用，AI 助推增长",
+        "summary": "AI 助推下，印度占星应用下载量同比增长超 100%。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:13:53.197Z"
       }
+    },
+    {
+      "id": "24blgwut162",
+      "key": "url:twitter.com/hanoverr56/status/2134663585133412667",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:50:08.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "score": 35.3,
+      "metrics": {
+        "points": 564,
+        "comments": 267
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+      "aiAttempts": 1
     },
     {
       "id": "gl1gyqbdco",
@@ -241,6 +2282,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-21T02:03:52.662Z"
       }
+    },
+    {
+      "id": "v1p4k43h5r",
+      "key": "url:danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 34.8,
+      "metrics": {
+        "points": 590,
+        "comments": 217
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
+      "aiAttempts": 1
     },
     {
       "id": "a35h03nlro",
@@ -404,6 +2466,124 @@
       "dupOf": "242u5ali5hf"
     },
     {
+      "id": "2bcmv5u2hjt",
+      "key": "arxiv:2612.19990",
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "excerpt": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 21.1,
+      "metrics": {
+        "upvotes": 52,
+        "comments": 1
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "视频生成模型难以学习通用视觉推理。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "1z7golzpdbf",
+      "key": "arxiv:2612.31363",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "excerpt": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 24.1,
+      "metrics": {
+        "upvotes": 81,
+        "comments": 2
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Delta3R 使用帧级 delta 注意力进行流式 3D 重建。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "265wz09z04o",
+      "key": "arxiv:2612.12272",
+      "title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "excerpt": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 27.6,
+      "metrics": {
+        "upvotes": 129,
+        "comments": 3
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "研究揭示 Thinking With Images 主要作为分辨率填充策略。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "15e8pwipe04",
+      "key": "arxiv:2612.10994",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "excerpt": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22.9,
+      "metrics": {
+        "upvotes": 68,
+        "comments": 1
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "递归任务进化方法利用失败尝试生成新训练任务。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
       "id": "19xodcavwv1",
       "key": "url:36kr.com/p/4120183780169601",
       "title": "看病前先问AI？ChatGPT上线新功能，网友：医生要有压力了",
@@ -449,6 +2629,27 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-21T02:03:38.538Z"
       }
+    },
+    {
+      "id": "dhkxmlt8yn",
+      "key": "url:verne.sh/goodbye-anthropic",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T23:50:36.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 1662,
+        "comments": 880
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
+      "aiAttempts": 1
     },
     {
       "id": "c54tvbp44m",
@@ -534,6 +2735,28 @@
       }
     },
     {
+      "id": "ehaa6fvaax",
+      "key": "url:openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "excerpt": "https://www.reuters.com/business/openai-halts-ai-experiment-...",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T23:00:07.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 542,
+        "comments": 573
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50982847",
+      "aiAttempts": 1
+    },
+    {
       "id": "4zug9n88mk",
       "key": "url:techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -550,10 +2773,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "《沙丘》导演称电影中未使用 AI。",
+        "title": "《沙丘》导演称电影中无 AI",
+        "summary": "导演强调 AI 不能取代人类创造力。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:13:53.197Z"
       }
     },
     {
@@ -573,10 +2797,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "美国参议院通过新的芯片出口管制法案。",
+        "title": "美国参议院通过新的芯片出口管制",
+        "summary": "美国参议院通过新法案，众议院可能周一审议。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:13:53.197Z"
       }
     },
     {
@@ -592,13 +2817,13 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-21",
       "category": "agent",
-      "score": 34,
+      "score": 35,
       "metrics": {
-        "points": 478,
-        "comments": 150
+        "points": 837,
+        "comments": 235
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "获取了所有人 Gemini 聊天标题的实时流。",
         "category": "agent",
@@ -623,10 +2848,34 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "提莫西·查拉梅呼吁 AI 行业建立护栏。",
+        "title": "提莫西·查拉梅呼吁 AI 行业加强护栏",
+        "summary": "查拉梅在 SNL 上呼吁 AI 行业加强护栏。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "oxpyhw2ni5",
+      "key": "url:the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "excerpt": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute a…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T16:38:16.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "微软 CEO 萨提亚·纳德拉警告 AI 助长网络攻击",
+        "summary": "微软 CEO 呼吁实验室优先防御，认为 AI 助长网络攻击。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
       }
     },
     {
@@ -642,14 +2891,38 @@
       "publishedAt": "2026-12-20T16:10:00.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-21",
-      "category": "agent",
+      "category": "industry",
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "a16z 首席 Martin Casado 正在构建受《西部世界》启发的 AI 世界。",
-        "category": "agent",
+        "title": "a16z 的 Martin Casado 正在构建自己的 Westworld",
+        "summary": "Casado 全力投入 AI，构建受《西部世界》启发的世界。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "z3lij38omz",
+      "key": "url:the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "excerpt": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through rough…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-20T16:03:37.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-21",
+      "category": "industry",
+      "score": 15,
+      "ai": {
+        "title": "放贷机构正收紧对 OpenAI 的贷款条件",
+        "summary": "放贷机构要求 OpenAI 缩短贷款期限并全额还清债务。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T20:14:41.781Z"
       }
     }
   ]

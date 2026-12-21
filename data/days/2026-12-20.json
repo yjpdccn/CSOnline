@@ -15,13 +15,13 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "paper",
-      "score": 28.4,
+      "score": 29.2,
       "metrics": {
-        "points": 161,
-        "comments": 340
+        "points": 181,
+        "comments": 415
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "讨论 AI 的未来及其对就业和初创公司的潜在影响。",
         "category": "paper",
@@ -79,7 +79,24 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "related": [
+        {
+          "id": "2fuxy8jwin9",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518444.html",
+          "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+          "publishedAt": "2026-12-21T18:42:33.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-20T13:21:15.000Z"
+      }
     },
     {
       "id": "1ujxletsp7y",
@@ -160,10 +177,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 18.9,
+      "score": 24.8,
       "metrics": {
-        "stars": 23091,
-        "starsToday": 180
+        "stars": 23385,
+        "starsToday": 454
       },
       "ai": {
         "title": "jcode 高性能 Rust 编码 Agent 框架",
@@ -215,7 +232,25 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "182pbzf4lxf",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4121667870134272",
+          "title": "「大睡理论」火到数学界，OpenAI 896页攻克BSD猜想",
+          "publishedAt": "2026-12-21T09:13:45.786Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-20T13:04:00.000Z"
+      }
     },
     {
       "id": "1n255vanprb",
@@ -339,11 +374,11 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1398,
-        "comments": 602
+        "points": 1616,
+        "comments": 653
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "开发者分享如何阻止 Anthropic 流量访问其网站。",
         "category": "agent",
@@ -696,7 +731,8 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "dupOf": "xidkmesc84"
     },
     {
       "id": "jpn9vg2tnd",
@@ -1004,8 +1040,8 @@
       "category": "model",
       "score": 41,
       "metrics": {
-        "points": 468,
-        "comments": 228
+        "points": 472,
+        "comments": 233
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
       "aiAttempts": 2,
@@ -1029,10 +1065,10 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "agent",
-      "score": 31.3,
+      "score": 31.4,
       "metrics": {
-        "points": 386,
-        "comments": 72
+        "points": 391,
+        "comments": 73
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
       "ai": {
@@ -1239,8 +1275,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 960,
-        "comments": 433
+        "points": 983,
+        "comments": 449
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
       "ai": {
@@ -1264,10 +1300,10 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 28.6,
+      "score": 28.9,
       "metrics": {
-        "points": 277,
-        "comments": 63
+        "points": 289,
+        "comments": 64
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
       "ai": {
@@ -1296,16 +1332,17 @@
       "keywords": [
         "MCP"
       ],
-      "score": 20.2,
+      "score": 23.4,
       "metrics": {
-        "stars": 926
+        "stars": 1610
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "Markdown 优先的预训练知识库与轻量级图谱。",
-        "category": "paper",
+        "title": "Markdown-first 预训练知识库 & lite-graph",
+        "summary": "Sudhendra/pretrain-index 提供包含 354 规格和 1,450 边的知识库。",
+        "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:14:41.781Z"
       }
     },
     {
@@ -1397,8 +1434,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1832,
-        "comments": 543
+        "points": 1876,
+        "comments": 559
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50968353",
       "ai": {
@@ -1430,10 +1467,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "基于 Anthropic Rattle 的开源 TradingView 替代品。",
+        "title": "Anthropic Rattle 编写的开源 TradingView 替代品",
+        "summary": "RitOnchain/opentick 是一个无依赖、无签名的轻量级交易图表工具。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-21T02:03:38.538Z"
+        "at": "2026-12-21T20:14:41.781Z"
       }
     },
     {
@@ -1453,9 +1491,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 25.6,
+      "score": 25.7,
       "metrics": {
-        "points": 113,
+        "points": 115,
         "comments": 31
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50967147",
@@ -1483,9 +1521,9 @@
       "category": "opensource",
       "score": 62,
       "metrics": {
-        "points": 2082,
-        "comments": 504,
-        "stars": 12950
+        "points": 2144,
+        "comments": 528,
+        "stars": 19155
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
       "alsoOn": [

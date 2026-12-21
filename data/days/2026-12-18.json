@@ -403,7 +403,34 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 18
+      "score": 34,
+      "related": [
+        {
+          "id": "1kgjf8jhlr6",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps?utm_source=rss&utm_medium=article",
+          "title": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+          "publishedAt": "2026-12-21T05:37:42.000Z"
+        },
+        {
+          "id": "6a36rz09wt",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+          "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+          "publishedAt": "2026-12-21T09:20:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn",
+          "leiphone"
+        ],
+        "firstPublishedAt": "2026-12-18T11:38:31.649Z"
+      }
     },
     {
       "id": "1nye2hbdx1j",
@@ -1317,9 +1344,9 @@
       "day": "2026-12-18",
       "category": "model",
       "categoryLocked": true,
-      "score": 28.4,
+      "score": 30.9,
       "metrics": {
-        "likes": 461
+        "likes": 685
       },
       "skipLlm": true
     },
@@ -2079,9 +2106,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 22.2,
+      "score": 22.3,
       "metrics": {
-        "upvotes": 60,
+        "upvotes": 61,
         "comments": 3
       },
       "ai": {
@@ -2107,9 +2134,9 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.1,
+      "score": 23.2,
       "metrics": {
-        "upvotes": 69,
+        "upvotes": 70,
         "comments": 3
       },
       "ai": {
@@ -2309,9 +2336,9 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 21.1,
+      "score": 21.2,
       "metrics": {
-        "upvotes": 50,
+        "upvotes": 51,
         "comments": 4
       },
       "ai": {
@@ -2368,9 +2395,9 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.2,
+      "score": 21.6,
       "metrics": {
-        "upvotes": 52,
+        "upvotes": 55,
         "comments": 2
       },
       "ai": {
@@ -2379,6 +2406,27 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T01:56:34.154Z"
+      }
+    },
+    {
+      "id": "cxz1eh0uow",
+      "key": "arxiv:2612.29408",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "excerpt": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable visio…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-18",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 21.1,
+      "metrics": {
+        "upvotes": 50,
+        "comments": 4
       }
     },
     {
@@ -2762,6 +2810,26 @@
       "dupOf": "1ajicovyoaa"
     },
     {
+      "id": "8wwdhe2avd",
+      "key": "gh:julianpatrick73/anime-ai-image-video-generator",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "excerpt": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-17T18:51:24.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-18",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 25.5,
+      "metrics": {
+        "stars": 2262
+      }
+    },
+    {
       "id": "26un84cx8af",
       "key": "url:the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses",
       "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
@@ -2813,6 +2881,46 @@
         "at": "2026-12-20T01:56:42.986Z"
       },
       "dupOf": "1fpl3y6ed6f"
+    },
+    {
+      "id": "1khrjf2qshi",
+      "key": "gh:erlansandi76/ai-futa-manhwa-generator",
+      "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "excerpt": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-17T18:20:29.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-18",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 22.7,
+      "metrics": {
+        "stars": 1440
+      }
+    },
+    {
+      "id": "mfdvhcjenh",
+      "key": "gh:arkanapatrick/ai-waifu-generator",
+      "title": "arkanapatrick/AI-Waifu-Generator",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "excerpt": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-17T18:14:39.000Z",
+      "firstSeenAt": "2026-12-21T20:11:57.334Z",
+      "day": "2026-12-18",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 22.7,
+      "metrics": {
+        "stars": 1439
+      }
     },
     {
       "id": "22496hskuot",
@@ -2952,9 +3060,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.7,
+      "score": 22.9,
       "metrics": {
-        "stars": 1435
+        "stars": 1494
       },
       "dupOf": "2f9jgz3177"
     },
