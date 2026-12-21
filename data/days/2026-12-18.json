@@ -88,6 +88,33 @@
       }
     },
     {
+      "id": "1km8bk0t832",
+      "key": "url:sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-18T14:51:24.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-18",
+      "category": "model",
+      "score": 35.9,
+      "metrics": {
+        "points": 352,
+        "comments": 45
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50952276",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "讨论 Mistral 5 的架构设计。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:38.538Z"
+      }
+    },
+    {
       "id": "bpof2eqcyb",
       "key": "url:jiqizhixin.com/articles/2026-12-18-12",
       "title": "GPT-6.3 Astra封神视频，被打假了？",
@@ -950,7 +977,7 @@
       "category": "paper",
       "score": 34.6,
       "metrics": {
-        "points": 546,
+        "points": 550,
         "comments": 194
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
@@ -978,8 +1005,8 @@
       "category": "model",
       "score": 88.8,
       "metrics": {
-        "points": 477,
-        "comments": 212
+        "points": 480,
+        "comments": 213
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
       "alsoOn": [
@@ -1026,8 +1053,8 @@
         ],
         "firstPublishedAt": "2026-12-18T08:00:00.000Z",
         "metrics": {
-          "points": 477,
-          "comments": 212
+          "points": 480,
+          "comments": 213
         }
       },
       "ai": {
@@ -1290,9 +1317,9 @@
       "day": "2026-12-18",
       "category": "model",
       "categoryLocked": true,
-      "score": 26.1,
+      "score": 28.4,
       "metrics": {
-        "likes": 307
+        "likes": 461
       },
       "skipLlm": true
     },
@@ -1309,11 +1336,11 @@
       "firstSeenAt": "2026-12-18T16:45:32.397Z",
       "day": "2026-12-18",
       "category": "opensource",
-      "score": 49.7,
+      "score": 50.1,
       "metrics": {
-        "points": 298,
-        "comments": 125,
-        "stars": 1134
+        "points": 301,
+        "comments": 128,
+        "stars": 1189
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
       "alsoOn": [
@@ -2052,9 +2079,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.9,
+      "score": 22.2,
       "metrics": {
-        "upvotes": 58,
+        "upvotes": 60,
         "comments": 3
       },
       "ai": {
@@ -2080,9 +2107,9 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.9,
+      "score": 23.1,
       "metrics": {
-        "upvotes": 67,
+        "upvotes": 69,
         "comments": 3
       },
       "ai": {
@@ -2251,10 +2278,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.4,
+      "score": 24.9,
       "metrics": {
-        "upvotes": 84,
-        "comments": 3
+        "upvotes": 89,
+        "comments": 4
       },
       "ai": {
         "title": "ARC-AGI-3D：3D 环境任务执行基准",
@@ -2282,10 +2309,10 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 21,
+      "score": 21.1,
       "metrics": {
         "upvotes": 50,
-        "comments": 3
+        "comments": 4
       },
       "ai": {
         "title": "COOK-E：人机协作的厨房任务",
@@ -2313,9 +2340,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.2,
+      "score": 21.4,
       "metrics": {
-        "upvotes": 52,
+        "upvotes": 54,
         "comments": 2
       },
       "ai": {
@@ -2341,9 +2368,9 @@
       "day": "2026-12-18",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.1,
+      "score": 21.2,
       "metrics": {
-        "upvotes": 51,
+        "upvotes": 52,
         "comments": 2
       },
       "ai": {
@@ -2925,9 +2952,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.5,
+      "score": 22.7,
       "metrics": {
-        "stars": 1393
+        "stars": 1435
       },
       "dupOf": "2f9jgz3177"
     },
@@ -3145,7 +3172,7 @@
       "firstSeenAt": "2026-12-18T02:17:48.029Z",
       "day": "2026-12-18",
       "category": "industry",
-      "score": 54.9,
+      "score": 55.1,
       "alsoOn": [
         {
           "sourceId": "hackernews",
@@ -3154,8 +3181,8 @@
         }
       ],
       "metrics": {
-        "points": 232,
-        "comments": 48
+        "points": 237,
+        "comments": 50
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50952346",
       "related": [
@@ -3176,8 +3203,8 @@
         ],
         "firstPublishedAt": "2026-12-17T17:00:00.000Z",
         "metrics": {
-          "points": 232,
-          "comments": 48
+          "points": 237,
+          "comments": 50
         }
       },
       "ai": {

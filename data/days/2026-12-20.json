@@ -2,6 +2,146 @@
   "day": "2026-12-20",
   "items": [
     {
+      "id": "ntu3zdaa5a",
+      "key": "hn:50977135",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "excerpt": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T14:12:38.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "score": 28.4,
+      "metrics": {
+        "points": 161,
+        "comments": 340
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "讨论 AI 的未来及其对就业和初创公司的潜在影响。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:38.538Z"
+      }
+    },
+    {
+      "id": "29r0yc8t6ot",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-8",
+      "title": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-8",
+      "excerpt": "假设一台家用机器人接到任务：数清家里一共有多少个杯子。机器人走进客厅，看到了两个杯子；来到厨房，又看到了一个。它没有打开橱柜，却给出了答案：「四个。」答案恰好是对的——因为橱柜里确实还有一个杯子。但问题来了：机器人并没有看到第四个杯子，它真的完成了任务吗？再换一种情况。机器人走遍房间，打开橱柜...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:45:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "fw2mhis8m1",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-7",
+      "title": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-7",
+      "excerpt": "Anthropic 可能没想到，自己刚刚给 Claude 的 AI 研究能力设下限制，开发者们就反手给它写了一份专属许可证。名字简单粗暴，MIT + NO CLAUDE，简称 MITNC。GitHub 项目地址：https://github.com/the-shop/mitnc你可以免费使用这...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:39:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "score": 22,
+      "dupOf": "242u5ali5hf"
+    },
+    {
+      "id": "zz5hkfot36",
+      "key": "url:qbitai.com/2026/12/518200.html",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "excerpt": "模型与硬件的协同边界，正在被重新定义",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:21:15.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1ujxletsp7y",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-6",
+      "title": "突发｜美国刚刚加码EDA管制，国产光子仿真引擎就宣布开源！",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-6",
+      "excerpt": "近日，美国对先进芯片的出口管制，进一步延伸至芯片设计与制造所依赖的底层工业软件。12 月 15 日，美国商务部工业与安全局（BIS）正式发布新规，对背面供电相关的专用 EDA 软件及制造技术实施全球出口许可管制，新规于当日生效。此次新增的两项出口管制分别指向背面供电芯片的专用设计软件和研发制造...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:21:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "美国加码 EDA 管制，国产光子仿真引擎宣布开源。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
+    },
+    {
+      "id": "1f62je76reu",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-5",
+      "title": "全网痛斥！Anthropic彻底禁止Claude用于AI开发，试图垄断前沿智能",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-5",
+      "excerpt": "「我们预计这个做法不会受欢迎。」尽管他们对此有所预期，Anthropic 还是做出了一个令人遗憾，令人愤怒的决定。Anthropic 联合创始人、负责任扩展官 Sam McCandlish 发布了一条推文，并附上 Anthropic 官方文章《Expanding our safeguards ...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:12:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2fy8r2am2sy",
+      "key": "url:qbitai.com/2026/12/518186.html",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "excerpt": "从算得更少转向硬件代价最小",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:10:09.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "model",
+      "score": 28,
+      "ai": {
+        "summary": "华为盘古重写核心算子，昇腾上最高加速 3.5 倍。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
+    },
+    {
       "id": "286fycjcgdl",
       "key": "gh:1jehuang/jcode",
       "title": "1jehuang/jcode",
@@ -22,7 +162,7 @@
       ],
       "score": 18.9,
       "metrics": {
-        "stars": 22860,
+        "stars": 23091,
         "starsToday": 180
       },
       "ai": {
@@ -50,7 +190,7 @@
       "categoryLocked": true,
       "score": 19.2,
       "metrics": {
-        "stars": 12747,
+        "stars": 13003,
         "starsToday": 191
       },
       "ai": {
@@ -60,6 +200,22 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-20T13:06:13.903Z"
       }
+    },
+    {
+      "id": "1bodlcbuxz5",
+      "key": "url:jiqizhixin.com/articles/2026-12-20-4",
+      "title": "突发！OpenAI宣称又攻克一道千禧年难题「BSD秩猜想」",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-20-4",
+      "excerpt": "「要解决这个问题，计算机帮不上忙。」2008 年，英国数学家彼得・斯温纳顿－戴尔在一次访谈中，谈起了以自己和同事布莱恩・伯奇命名的数学猜想。这话由他说出来，多少有些出人意料。就在同一次访谈中，他还回忆，当年在剑桥，如果没有计算机的帮助，这个猜想恐怕很难令人信服。18 年后，OpenAI 公布了...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T13:04:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "1n255vanprb",
@@ -81,6 +237,28 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "1bdlucmb8b0",
+      "key": "url:qbitai.com/2026/12/518072.html",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "excerpt": "俄罗斯方块专治顶级AI",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T12:53:41.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "AI 服务器半路玩游戏，GPT/Claude/Qwen 翻车。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
       }
     },
     {
@@ -106,6 +284,22 @@
       }
     },
     {
+      "id": "1kx2wvqazi5",
+      "key": "url:qbitai.com/2026/12/518024.html",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "excerpt": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T12:47:42.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "hyksd0aujx",
       "key": "url:jiqizhixin.com/articles/2026-12-20",
       "title": "不到24小时，一篇预言引爆科技圈，马斯克、李飞飞都来了",
@@ -128,6 +322,33 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T13:06:37.189Z"
+      }
+    },
+    {
+      "id": "26ly3miogjo",
+      "key": "gh:lexuge/robotic",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "score": 36,
+      "metrics": {
+        "points": 1398,
+        "comments": 602
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "开发者分享如何阻止 Anthropic 流量访问其网站。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:38.538Z"
       }
     },
     {
@@ -171,6 +392,25 @@
       }
     },
     {
+      "id": "y4vee8sb6r",
+      "key": "url:leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+      "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+      "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+      "excerpt": "十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。 模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。 2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。 彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T11:38:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
       "id": "1sfc1y97vfa",
       "key": "url:the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics",
       "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -210,6 +450,22 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-20T13:06:13.903Z"
       }
+    },
+    {
+      "id": "j7mvz5eer2",
+      "key": "url:leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+      "title": "北京市首个人工智能安全产业园在朝阳开园",
+      "url": "https://www.leiphone.com/category/industrynews/ZMrMOn4uaNqE7Gni.html",
+      "excerpt": "12月20日，北京市首个以人工智能安全为主题的产业园——朝阳人工智能安全产业园，在电子城国际电子总部正式开园。 园区由中关村朝阳园管委会（朝阳区科信局）指导，定位为“人工智能安全产业创新策源地与特色集聚区”。360集团作为园区链主企业，提供技术支持，带动上下游企业集聚；电子城高科负责园区空间运营和企业服务。 北京市人民政府副秘书长舒毕磊，北京市经济和信息化局局长姜广智，朝阳区委书记吴小杰，北京电控党委副书记、总经理李前，朝阳区委常委、统战部部长韩雪，朝阳区副区长娄毅翔，360集团创始人、董事长周鸿祎，360集团副总裁、数字安全集团总裁胡振泉，电子城高科…",
+      "lang": "zh",
+      "sourceId": "leiphone",
+      "sourceName": "雷峰网",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T11:12:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "29a8zupuroe",
@@ -261,6 +517,38 @@
       }
     },
     {
+      "id": "1cs6726h7x9",
+      "key": "url:qbitai.com/2026/12/518027.html",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "excerpt": "科学大模型正在突破人类感知极限",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T09:23:58.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
+      "id": "leh35942nt",
+      "key": "url:qbitai.com/2026/12/518025.html",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "excerpt": "一方客厅养一方机器人，专治买完吃灰",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T09:19:59.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "agent",
+      "score": 18
+    },
+    {
       "id": "s2imzyx4d2",
       "key": "url:36kr.com/p/4120219809927173",
       "title": "安娜档案馆落幕了，它曾是所有大模型的书库",
@@ -294,11 +582,42 @@
       "publishedAt": "2026-12-20T07:33:42.000Z",
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AICon 2026 北京站落幕，探讨 AI Agent 规模化落地。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
+    },
+    {
+      "id": "2g8ix6dvd6a",
+      "key": "url:qbitai.com/2026/12/518022.html",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "excerpt": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:11:46.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "paper",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "普林斯顿教授刘壮开源 10 年顶会写作心得。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
     },
     {
       "id": "242u5ali5hf",
@@ -317,13 +636,84 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 22,
+      "score": 38,
       "ai": {
         "summary": "开源社区推出MITNC许可证，限制Anthropic使用相关成果。",
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T13:06:37.189Z"
+      },
+      "related": [
+        {
+          "id": "fw2mhis8m1",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-20-7",
+          "title": "开源社区反击Anthropic!「MIT+No Claude」许可证爆火，800+仓库已采用",
+          "publishedAt": "2026-12-20T13:39:00.000Z"
+        },
+        {
+          "id": "1oglesr8juc",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4120307215929608",
+          "title": "开源社区反击Anthropic，「MIT+No Claude」许可证爆火，800+仓库已采用",
+          "publishedAt": "2026-12-20T23:44:06.550Z"
+        },
+        {
+          "id": "1o9wgh4cw7l",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4121205029212169",
+          "title": "Anthropic遭连夜拉黑，英伟达马斯克带头抵制，MIT禁止Claude屠榜GitHub",
+          "publishedAt": "2026-12-21T00:02:27.374Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "36kr-flash",
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-20T07:10:42.311Z"
       }
+    },
+    {
+      "id": "17tay8o1g3d",
+      "key": "url:qbitai.com/2026/12/518015.html",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "excerpt": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:04:25.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "jpn9vg2tnd",
+      "key": "url:qbitai.com/2026/12/518018.html",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "excerpt": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-20T07:02:36.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1fwzv2i6f6h"
     },
     {
       "id": "t3zjgbu4q4",
@@ -432,11 +822,17 @@
       "publishedAt": "2026-12-20T05:01:00.000Z",
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
-      "category": "industry",
+      "category": "model",
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 24,
+      "ai": {
+        "summary": "PI 发布机器人基础模型 π₁，获 15 亿美元融资。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
     },
     {
       "id": "1zptwp75hxt",
@@ -535,7 +931,13 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "neueHCT 厉飚：以通用智能移动底座连接全球出行。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
     },
     {
       "id": "1r7e982uqb6",
@@ -554,7 +956,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "地平线余凯：回顾智能驾驶与具身智能的思考。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
     },
     {
       "id": "1gwj5uccnrc",
@@ -573,7 +981,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "比亚迪杨冬生：全民智驾普及与具身智能汽车的未来。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:52.662Z"
+      }
     },
     {
       "id": "1eanuzv5n2j",
@@ -588,13 +1002,13 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "model",
-      "score": 40.8,
+      "score": 41,
       "metrics": {
-        "points": 457,
-        "comments": 211
+        "points": 468,
+        "comments": 228
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "DeepSeek v4.1 1214 Flash 提供 812 token/s 的超快速度。",
         "category": "model",
@@ -615,10 +1029,10 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "agent",
-      "score": 30.3,
+      "score": 31.3,
       "metrics": {
-        "points": 346,
-        "comments": 63
+        "points": 386,
+        "comments": 72
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
       "ai": {
@@ -825,8 +1239,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 831,
-        "comments": 386
+        "points": 960,
+        "comments": 433
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
       "ai": {
@@ -850,9 +1264,9 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 28.3,
+      "score": 28.6,
       "metrics": {
-        "points": 265,
+        "points": 277,
         "comments": 63
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
@@ -862,6 +1276,36 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T01:56:34.154Z"
+      }
+    },
+    {
+      "id": "vqjawgyd0i",
+      "key": "gh:sudhendra/pretrain-index",
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "excerpt": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-19T21:14:14.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "MCP"
+      ],
+      "score": 20.2,
+      "metrics": {
+        "stars": 926
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Markdown 优先的预训练知识库与轻量级图谱。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:38.538Z"
       }
     },
     {
@@ -953,8 +1397,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1570,
-        "comments": 479
+        "points": 1832,
+        "comments": 543
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50968353",
       "ai": {
@@ -963,6 +1407,33 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-20T01:56:34.154Z"
+      }
+    },
+    {
+      "id": "oohevxmew8",
+      "key": "gh:ritonchain/opentick",
+      "title": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "excerpt": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-19T18:23:00.000Z",
+      "firstSeenAt": "2026-12-21T02:01:24.090Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 20.7,
+      "metrics": {
+        "stars": 1027
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "基于 Anthropic Rattle 的开源 TradingView 替代品。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-21T02:03:38.538Z"
       }
     },
     {
@@ -982,9 +1453,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 25.3,
+      "score": 25.6,
       "metrics": {
-        "points": 107,
+        "points": 113,
         "comments": 31
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50967147",
@@ -1012,9 +1483,9 @@
       "category": "opensource",
       "score": 62,
       "metrics": {
-        "points": 1974,
-        "comments": 460,
-        "stars": 7717
+        "points": 2082,
+        "comments": 504,
+        "stars": 12950
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
       "alsoOn": [
