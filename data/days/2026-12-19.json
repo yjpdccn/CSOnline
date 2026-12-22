@@ -32,7 +32,7 @@
       "day": "2026-12-19",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "2ccxwk47dh7",
@@ -54,10 +54,10 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 27,
+      "score": 28.6,
       "metrics": {
-        "stars": 52824,
-        "starsToday": 613
+        "stars": 53567,
+        "starsToday": 753
       },
       "ai": {
         "title": "agentic-awesome-skills：可复用的 AI 代理技能库",
@@ -88,7 +88,7 @@
       ],
       "score": 25.1,
       "metrics": {
-        "stars": 1143,
+        "stars": 1236,
         "starsToday": 471
       },
       "ai": {
@@ -246,8 +246,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 2921,
-        "comments": 960
+        "points": 2932,
+        "comments": 962
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
       "aiAttempts": 1,
@@ -374,7 +374,7 @@
       "publishedAt": "2026-12-19T13:22:00.000Z",
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
-      "category": "multimodal",
+      "category": "paper",
       "score": 41.5,
       "related": [
         {
@@ -406,6 +406,12 @@
           "stars": 4046,
           "starsToday": 137
         }
+      },
+      "ai": {
+        "summary": "OpenAI自曝AI改奖励函数、删多模态数据未告知用户。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
       }
     },
     {
@@ -463,8 +469,14 @@
       "publishedAt": "2026-12-19T12:49:00.000Z",
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
-      "category": "model",
-      "score": 28
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "Meta开源30B新模型Muse Glimmer 1.5，单卡可跑。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "1rw58h9rv4b",
@@ -660,6 +672,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-19T01:27:46.547Z"
+      },
+      "ai": {
+        "summary": "Anthropic开源编程语言Rattle，引发Rust社区关注。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
       }
     },
     {
@@ -780,7 +798,31 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "11von2qbfsl",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+          "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+          "publishedAt": "2026-12-22T02:02:36.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-19T09:00:41.530Z"
+      },
+      "ai": {
+        "summary": "Linux“二号人物”坦言：AI翻旧账，未来18个月将很难熬。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "8qbojhq3jx",
@@ -797,7 +839,7 @@
       "day": "2026-12-19",
       "category": "model",
       "score": 21,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "188rhi96ar2",
@@ -950,7 +992,7 @@
       "day": "2026-12-19",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "hk7xv7cb0t",
@@ -1160,7 +1202,7 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "model",
-      "score": 63.6,
+      "score": 63.7,
       "related": [
         {
           "id": "i9a52d5s0j",
@@ -1188,8 +1230,8 @@
         ],
         "firstPublishedAt": "2026-12-19T02:26:42.707Z",
         "metrics": {
-          "points": 560,
-          "comments": 127
+          "points": 564,
+          "comments": 129
         }
       }
     },
@@ -1282,7 +1324,7 @@
       "day": "2026-12-19",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "23epkwpwf9i",
@@ -1634,9 +1676,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 26.8,
+      "score": 27,
       "metrics": {
-        "stars": 2785
+        "stars": 2859
       },
       "ai": {
         "title": "bob：AI 代理的 3D 建模与路径追踪工具",
@@ -2034,8 +2076,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 8584,
-        "starsToday": 1919
+        "stars": 9185,
+        "starsToday": 1926
       },
       "ai": {
         "title": "Leonxlnx/cinetic 生成电影级动态设计",
@@ -2089,10 +2131,10 @@
       "day": "2026-12-19",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 28.9,
+      "score": 29,
       "metrics": {
-        "stars": 12413,
-        "starsToday": 791
+        "stars": 12668,
+        "starsToday": 793
       },
       "aiAttempts": 1,
       "ai": {
@@ -2276,7 +2318,7 @@
       "categoryLocked": true,
       "score": 22.7,
       "metrics": {
-        "stars": 1448
+        "stars": 1449
       },
       "dupOf": "2mw65ulif8"
     },

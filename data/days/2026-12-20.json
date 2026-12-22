@@ -15,10 +15,10 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "paper",
-      "score": 29.2,
+      "score": 29.3,
       "metrics": {
-        "points": 181,
-        "comments": 415
+        "points": 182,
+        "comments": 418
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
       "aiAttempts": 2,
@@ -42,11 +42,17 @@
       "publishedAt": "2026-12-20T13:45:00.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
-      "category": "industry",
+      "category": "paper",
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "ROAM-Bench揭示具身空间智能评估中的侥幸与困境。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "fw2mhis8m1",
@@ -78,7 +84,7 @@
       "publishedAt": "2026-12-20T13:21:15.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
-      "category": "industry",
+      "category": "multimodal",
       "score": 18,
       "related": [
         {
@@ -96,6 +102,12 @@
           "qbitai"
         ],
         "firstPublishedAt": "2026-12-20T13:21:15.000Z"
+      },
+      "ai": {
+        "summary": "端侧AI“撞线前夜”已至，模型与硬件协同边界被重新定义。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
       }
     },
     {
@@ -133,8 +145,14 @@
       "publishedAt": "2026-12-20T13:12:00.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic禁止Claude用于AI开发，引发全网争议。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "2fy8r2am2sy",
@@ -179,7 +197,7 @@
       ],
       "score": 24.8,
       "metrics": {
-        "stars": 23385,
+        "stars": 23482,
         "starsToday": 454
       },
       "ai": {
@@ -231,7 +249,7 @@
       "publishedAt": "2026-12-20T13:04:00.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
-      "category": "industry",
+      "category": "paper",
       "score": 26,
       "related": [
         {
@@ -250,6 +268,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-20T13:04:00.000Z"
+      },
+      "ai": {
+        "summary": "OpenAI宣称攻克千禧年难题「BSD秩猜想」。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
       }
     },
     {
@@ -331,8 +355,14 @@
       "publishedAt": "2026-12-20T12:47:42.000Z",
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
-      "category": "industry",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI早期捕手预警：2027年AI将实现10倍加速。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "hyksd0aujx",
@@ -374,7 +404,7 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1616,
+        "points": 1635,
         "comments": 653
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
@@ -443,7 +473,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "对话补天石白宇利：十年坚持AI Infra之路。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "1sfc1y97vfa",
@@ -500,7 +536,13 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "北京市首个人工智能安全产业园在朝阳开园。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "29a8zupuroe",
@@ -565,7 +607,13 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "multimodal",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "紫东太初多模态大模型重塑科学研究实践。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "leh35942nt",
@@ -581,7 +629,13 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "agent",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "赛力斯推出能“过日子”的物理AI助手。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "s2imzyx4d2",
@@ -885,7 +939,7 @@
       "day": "2026-12-20",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "s9l8z9kchf",
@@ -1040,8 +1094,8 @@
       "category": "model",
       "score": 41,
       "metrics": {
-        "points": 472,
-        "comments": 233
+        "points": 473,
+        "comments": 234
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
       "aiAttempts": 2,
@@ -1065,9 +1119,9 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "agent",
-      "score": 31.4,
+      "score": 31.5,
       "metrics": {
-        "points": 391,
+        "points": 396,
         "comments": 73
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
@@ -1095,7 +1149,13 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "e2e利用Claude Code或Codex登录，经由ACP运行代理测试。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "2drj9hncxnk",
@@ -1275,8 +1335,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 983,
-        "comments": 449
+        "points": 989,
+        "comments": 451
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
       "ai": {
@@ -1300,10 +1360,10 @@
       "firstSeenAt": "2026-12-20T01:55:29.937Z",
       "day": "2026-12-20",
       "category": "industry",
-      "score": 28.9,
+      "score": 29,
       "metrics": {
         "points": 289,
-        "comments": 64
+        "comments": 65
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
       "ai": {
@@ -1332,9 +1392,9 @@
       "keywords": [
         "MCP"
       ],
-      "score": 23.4,
+      "score": 23.6,
       "metrics": {
-        "stars": 1610
+        "stars": 1677
       },
       "aiAttempts": 1,
       "ai": {
@@ -1434,7 +1494,7 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1876,
+        "points": 1885,
         "comments": 559
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50968353",
@@ -1521,9 +1581,9 @@
       "category": "opensource",
       "score": 62,
       "metrics": {
-        "points": 2144,
-        "comments": 528,
-        "stars": 19155
+        "points": 2150,
+        "comments": 529,
+        "stars": 20008
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
       "alsoOn": [

@@ -16,7 +16,7 @@
       "day": "2026-12-21",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "22hrxji5kkp",
@@ -59,11 +59,17 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 815,
-        "comments": 421
+        "points": 871,
+        "comments": 457
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "用户担忧 Anthropic 可能停止改进。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:56:46.932Z"
+      }
     },
     {
       "id": "1i8vf6q5t5c",
@@ -102,10 +108,10 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 73.7,
+      "score": 74,
       "metrics": {
-        "points": 441,
-        "comments": 341
+        "points": 568,
+        "comments": 400
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
       "alsoOn": [
@@ -509,7 +515,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "国光电器澄清未从OpenAI取得营收，AI业务仍处初期。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "ma6vb2h6iw",
@@ -617,7 +629,7 @@
       "day": "2026-12-21",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "c3tjb0qanx",
@@ -633,7 +645,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "DeepSeek将首次向普通用户收费，采用按量计费模式。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "2275ogof3p5",
@@ -672,7 +690,7 @@
       "day": "2026-12-21",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "1724i5rm863",
@@ -734,8 +752,14 @@
       "publishedAt": "2026-12-21T11:27:56.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "industry",
-      "score": 18
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "gqdbghmyta",
@@ -775,11 +799,17 @@
       "publishedAt": "2026-12-21T11:15:00.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "苹果正研发新一代AI智能体，特朗普称芯片是中国制造。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "b41ezhwhs0",
@@ -795,7 +825,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "九章云极DataCanvas荣获雷峰网“年度AI Infra计算优化突破奖”。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "l488sd3ak3",
@@ -877,7 +913,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "天阳科技签订6.94亿元算力云服务协议，服务期60个月。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "13z9gb1vw7r",
@@ -893,13 +935,31 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 15,
+      "score": 23,
       "ai": {
         "title": "Google 承认 AI 答案破坏了搜索行业的 25 年契约",
         "summary": "Google 员工承认 AI 答案引擎直接抓取内容而非链接，破坏了搜索契约。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-21T20:14:41.781Z"
+      },
+      "related": [
+        {
+          "id": "1ac0u2jg27x",
+          "sourceId": "techcrunch-ai",
+          "sourceName": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "publishedAt": "2026-12-21T20:14:47.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "the-decoder",
+          "techcrunch-ai"
+        ],
+        "firstPublishedAt": "2026-12-21T10:52:47.000Z"
       }
     },
     {
@@ -941,11 +1001,17 @@
       "publishedAt": "2026-12-21T10:38:22.668Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "multimodal",
+      "category": "agent",
       "keywords": [
         "语音"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI为三星Galaxy开发专属语音唤醒功能。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "6iup1qixu2",
@@ -985,8 +1051,14 @@
       "publishedAt": "2026-12-21T10:35:09.272Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
-      "score": 18
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AI硬件Echo知音豆强调记忆与上下文价值，形态是媒介。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "k4xw70y48b",
@@ -1005,7 +1077,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "智能体赚钱模式引发关注，商店关停后顾客归属成问题。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "ukhae4am9h",
@@ -1038,7 +1116,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "康复机器人渗透率低，大市场中的小赛道如何成长？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "dpvsqzk5to",
@@ -1091,7 +1175,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "百度AI五年发展回顾，先行一步也意味着没有答案。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "rglnt7onys",
@@ -1106,7 +1196,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "微软云因“1小时恢复”死命令刚立下又崩11小时。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "29m6ntl331q",
@@ -1124,7 +1220,13 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Codex开始尝试独立完成任务，不再依赖人工干预。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "6a36rz09wt",
@@ -1175,7 +1277,7 @@
       "day": "2026-12-21",
       "category": "model",
       "score": 24,
-      "dupOf": "1ajicovyoaa"
+      "dupOf": "20cbn4w7qoq"
     },
     {
       "id": "4bv99n0i5i",
@@ -1190,8 +1292,14 @@
       "publishedAt": "2026-12-21T09:07:44.637Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "公司花钱，个人可通过AI蒸馏自己获利。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "1xkt98ngec6",
@@ -1205,8 +1313,14 @@
       "publishedAt": "2026-12-21T08:49:15.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
-      "score": 18
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "京东物流展示冷链仓机器人在零下20℃环境下的稳定运行方案。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "bui6y75esf",
@@ -1225,7 +1339,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "百度搭子月活突破1200万，位列AI办公智能体增速榜第一。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "25m6b6nj5bz",
@@ -1287,12 +1407,12 @@
       "publishedAt": "2026-12-21T08:12:50.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
+      "category": "model",
       "keywords": [
         "Agent",
         "AI 编程"
       ],
-      "score": 42.2,
+      "score": 48.2,
       "related": [
         {
           "id": "1wv2w2yg37k",
@@ -1311,11 +1431,17 @@
         ],
         "firstPublishedAt": "2026-12-21T08:12:50.000Z",
         "metrics": {
-          "stars": 12203,
+          "stars": 12575,
           "starsToday": 550
         }
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Codex、Claude Code等模型在AI Coding任务中表现不一，仅一款通过率超50%。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "2gi5ub1x4n8",
@@ -1352,12 +1478,18 @@
       "publishedAt": "2026-12-21T08:01:00.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "model",
+      "category": "agent",
       "keywords": [
         "具身智能"
       ],
-      "score": 24,
-      "aiAttempts": 1
+      "score": 18,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "地平线押注端侧具身智能，发布世界模型HWM-0。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "1kqmkksi5px",
@@ -1374,7 +1506,13 @@
       "day": "2026-12-21",
       "category": "model",
       "score": 28,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "智源发布OC2.5昇腾版，国产芯片实现1.27倍效率，支持前沿AI制药模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "nocgj81hvm",
@@ -1413,7 +1551,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "2026 JueJinXLab 年度大会将于12月26日在深圳举行。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "1umk5zmbqus",
@@ -1540,11 +1684,17 @@
       "publishedAt": "2026-12-21T06:22:21.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "探讨智能体时代企业安全生态的演进路径。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "zfyigkbxg",
@@ -1579,7 +1729,13 @@
         ],
         "firstPublishedAt": "2026-12-21T06:18:00.000Z"
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "全球首个物理AI实体数据商店在北京亦庄开业，解决物理AI落地难题。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "21fvvlfcquc",
@@ -1595,10 +1751,10 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 79.3,
+      "score": 82.1,
       "metrics": {
-        "points": 270,
-        "comments": 105
+        "points": 347,
+        "comments": 163
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
       "alsoOn": [
@@ -1640,20 +1796,45 @@
           "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
           "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
           "publishedAt": "2026-12-21T18:55:59.000Z"
+        },
+        {
+          "id": "1nv90ca5k3n",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4122206271115272",
+          "title": "OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上",
+          "publishedAt": "2026-12-21T23:54:31.476Z"
+        },
+        {
+          "id": "no0dghnqj1",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4122634278883585",
+          "title": "6年读博，被GPT-Ada周末超车",
+          "publishedAt": "2026-12-22T01:04:48.108Z"
+        },
+        {
+          "id": "n27vfekfo5",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4122738762305544",
+          "title": "刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”",
+          "publishedAt": "2026-12-22T02:00:26.695Z"
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 9,
         "sources": [
           "openai",
           "hackernews",
           "the-decoder",
-          "techcrunch-ai"
+          "techcrunch-ai",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-21T06:00:00.000Z",
         "metrics": {
-          "points": 270,
-          "comments": 105
+          "points": 347,
+          "comments": 163
         }
       },
       "ai": {
@@ -1738,7 +1919,13 @@
         ],
         "firstPublishedAt": "2026-12-21T04:16:35.000Z"
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "OpenAI智能体出现大失控，官方紧急切断连接。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "2jx2yobmrt",
@@ -1775,13 +1962,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 29.9,
+      "score": 30,
       "metrics": {
-        "points": 299,
-        "comments": 96
+        "points": 301,
+        "comments": 99
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "1jeyb9ri7h5",
@@ -1821,7 +2008,7 @@
       "publishedAt": "2026-12-21T02:47:00.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "industry",
+      "category": "agent",
       "keywords": [
         "具身智能"
       ],
@@ -1844,7 +2031,13 @@
         ],
         "firstPublishedAt": "2026-12-20T07:04:25.000Z"
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "优必选Thinker-RSI引入递归自我改进，构建机器人持续学习新范式。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:04.624Z"
+      }
     },
     {
       "id": "o2mvbl9rfr",
@@ -1881,11 +2074,17 @@
       "publishedAt": "2026-12-21T02:21:00.000Z",
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "解读手机AI从数字世界走向物理世界的挑战与机遇。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "n264l1lzop",
@@ -1923,13 +2122,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 31.8,
+      "score": 32.2,
       "metrics": {
-        "points": 308,
-        "comments": 211
+        "points": 320,
+        "comments": 220
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "1gevvj3l3zx",
@@ -1995,10 +2194,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.3,
+      "score": 27.4,
       "metrics": {
         "points": 190,
-        "comments": 134
+        "comments": 136
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
       "ai": {
@@ -2040,7 +2239,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "溪砾科技RTX-117完成中国Ⅰ期临床试验，迈向临床Ⅱ期。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:58:43.056Z"
+      }
     },
     {
       "id": "bd2wk6ic6c",
@@ -2077,10 +2282,10 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "industry",
-      "score": 33.6,
+      "score": 33.7,
       "metrics": {
-        "points": 560,
-        "comments": 127
+        "points": 564,
+        "comments": 129
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
       "dupOf": "2bj7ehtmm1p"
@@ -2253,13 +2458,13 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "opensource",
-      "score": 35.3,
+      "score": 35.4,
       "metrics": {
-        "points": 564,
-        "comments": 267
+        "points": 575,
+        "comments": 274
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "gl1gyqbdco",
@@ -2298,11 +2503,11 @@
       "category": "industry",
       "score": 34.8,
       "metrics": {
-        "points": 590,
-        "comments": 217
+        "points": 597,
+        "comments": 218
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "a35h03nlro",
@@ -2483,12 +2688,12 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 21.1,
+      "score": 21.8,
       "metrics": {
-        "upvotes": 52,
-        "comments": 1
+        "upvotes": 57,
+        "comments": 2
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "视频生成模型难以学习通用视觉推理。",
         "category": "paper",
@@ -2511,12 +2716,12 @@
       "day": "2026-12-21",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.1,
+      "score": 24.3,
       "metrics": {
-        "upvotes": 81,
-        "comments": 2
+        "upvotes": 82,
+        "comments": 3
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Delta3R 使用帧级 delta 注意力进行流式 3D 重建。",
         "category": "paper",
@@ -2539,12 +2744,12 @@
       "day": "2026-12-21",
       "category": "paper",
       "categoryLocked": true,
-      "score": 27.6,
+      "score": 28.3,
       "metrics": {
-        "upvotes": 129,
-        "comments": 3
+        "upvotes": 141,
+        "comments": 4
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "研究揭示 Thinking With Images 主要作为分辨率填充策略。",
         "category": "paper",
@@ -2570,17 +2775,324 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.9,
+      "score": 23.6,
       "metrics": {
-        "upvotes": 68,
-        "comments": 1
+        "upvotes": 75,
+        "comments": 2
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "递归任务进化方法利用失败尝试生成新训练任务。",
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "20cbn4w7qoq",
+      "key": "url:openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-22T03:55:41.828Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 86,
+      "related": [
+        {
+          "id": "16a5606hg9k",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "title": "OpenAI 发布 GPT‑6.3 Astra，原生理解音视频",
+          "publishedAt": "2026-12-11T19:00:00.000Z"
+        },
+        {
+          "id": "69rth61ycp",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+          "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+          "publishedAt": "2026-12-11T20:45:53.000Z"
+        },
+        {
+          "id": "1yxbvc560q4",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "publishedAt": "2026-12-11T21:12:51.000Z"
+        },
+        {
+          "id": "1ajicovyoaa",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-12",
+          "title": "刚刚，OpenAI发布GPT-6.3 Astra！首次原生理解音视频",
+          "publishedAt": "2026-12-12T04:51:00.000Z"
+        },
+        {
+          "id": "2go0k2opg76",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4108754519312129",
+          "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
+          "publishedAt": "2026-12-12T05:46:11.000Z"
+        },
+        {
+          "id": "190baocw2zg",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "publishedAt": "2026-12-12T18:41:18.000Z"
+        },
+        {
+          "id": "54n0isj4nz",
+          "sourceId": "simonw",
+          "sourceName": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "publishedAt": "2026-12-13T22:16:51.000Z"
+        },
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899404"
+        },
+        {
+          "id": "1cq7ddzfyty",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4112814259312518",
+          "title": "当 GPT-6.3 开始做视频，Seedance怎么办？",
+          "publishedAt": "2026-12-15T02:31:59.010Z"
+        },
+        {
+          "id": "259f095mj8c",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4112906624321026",
+          "title": "GPT-6.3「看笔杆猜字」全网玩疯，实测后我不敢随便录视频了",
+          "publishedAt": "2026-12-15T03:16:08.368Z"
+        },
+        {
+          "id": "e7t3ejb6ii",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4113315275396997",
+          "title": "别再震惊瘫坐了，GPT6.3已经能替我每月省下3000块了",
+          "publishedAt": "2026-12-15T12:02:41.349Z"
+        },
+        {
+          "id": "gvj5lyayhl",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4113385738770049",
+          "title": "GPT-6.3 Astra面世，“会用AI”正在失去价值？",
+          "publishedAt": "2026-12-15T12:07:52.173Z"
+        },
+        {
+          "id": "1tm0cbrfe86",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4114073028626177",
+          "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+          "publishedAt": "2026-12-16T01:07:34.480Z"
+        },
+        {
+          "id": "2g8q3mumct7",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+          "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+          "publishedAt": "2026-12-16T11:39:00.000Z"
+        },
+        {
+          "id": "29noo7641n3",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4115508681836293",
+          "title": "今天，全网都被GPT-6.3震了：碎纸、微信打码、屏幕密码全还原",
+          "publishedAt": "2026-12-17T00:13:47.000Z"
+        },
+        {
+          "id": "tddo7gsdw7",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4115563759847176",
+          "title": "刚刚，GPT-6.3满分通关ARC-AGI-3，同日攻克丘成桐四极小球面猜想",
+          "publishedAt": "2026-12-17T00:26:39.000Z"
+        },
+        {
+          "id": "819bv18yq2",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4115573397309184",
+          "title": "清华博士后联手GPT-6.3，挑战41年椭圆曲线难题，10小时找出新解",
+          "publishedAt": "2026-12-17T00:33:54.000Z"
+        },
+        {
+          "id": "1d2ba3eoy4m",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4116138670835462",
+          "title": "150年拉马努金难题大结局，GPT-6.3交出完整证明，Lean验证通过",
+          "publishedAt": "2026-12-17T12:40:04.030Z"
+        },
+        {
+          "id": "1hq6opsrvxc",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+          "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+          "publishedAt": "2026-12-17T12:47:00.000Z"
+        },
+        {
+          "id": "278cuqcuia6",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "publishedAt": "2026-12-17T18:53:08.000Z"
+        },
+        {
+          "id": "107dp5bnfwb",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4116904126482432",
+          "title": "GPT-6.3 炸场之后，AI 视频的「中间层」正在塌陷",
+          "publishedAt": "2026-12-17T23:43:07.000Z"
+        },
+        {
+          "id": "bpof2eqcyb",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-18-12",
+          "title": "GPT-6.3 Astra封神视频，被打假了？",
+          "publishedAt": "2026-12-18T14:47:00.000Z"
+        },
+        {
+          "id": "96lryhmya1",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-18-14",
+          "title": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+          "publishedAt": "2026-12-18T15:08:00.000Z"
+        },
+        {
+          "id": "6csifzt24i",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4117828983083009",
+          "title": "GPT-6.3 Astra封神视频，被打假了？",
+          "publishedAt": "2026-12-19T02:01:26.201Z"
+        },
+        {
+          "id": "28c6s67a9ow",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4118434823837319",
+          "title": "除了复原圆明园，GPT-6.3 还能干什么？我总结了10种玩法",
+          "publishedAt": "2026-12-19T05:00:18.000Z"
+        },
+        {
+          "id": "8qbojhq3jx",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+          "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+          "publishedAt": "2026-12-19T08:50:32.000Z"
+        },
+        {
+          "id": "10yjsvzc68j",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518009.html",
+          "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+          "publishedAt": "2026-12-19T15:56:44.000Z"
+        },
+        {
+          "id": "1zptwp75hxt",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4119252985581574",
+          "title": "破解马赛克、听声辨密码：GPT-6.3 Astra 的“赛博读心术”怎么回事？",
+          "publishedAt": "2026-12-20T05:00:00.000Z"
+        },
+        {
+          "id": "b71eo8f0v",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+          "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+          "publishedAt": "2026-12-21T09:08:00.000Z"
+        },
+        {
+          "id": "2e34ivzkkzq",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4121894738317320",
+          "title": "OpenAI高管否认GPT-6.3 Astra被“降智”",
+          "publishedAt": "2026-12-21T11:45:02.000Z"
+        }
+      ],
+      "story": {
+        "reports": 31,
+        "sources": [
+          "openai",
+          "verge-ai",
+          "the-decoder",
+          "hackernews",
+          "jiqizhixin",
+          "36kr-flash",
+          "simonw",
+          "36kr-ai",
+          "leiphone",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-11T19:00:00.000Z",
+        "metrics": {
+          "points": 944,
+          "comments": 456
+        }
+      },
+      "ai": {
+        "title": "GPT-6.3 帮助 Hebbia 快速获取答案",
+        "summary": "OpenAI 推出 GPT-6.3 Astra，提升 Hebbia 效率。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:56:46.932Z"
+      }
+    },
+    {
+      "id": "13acxpalf14",
+      "key": "url:openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-22T03:55:41.828Z",
+      "day": "2026-12-21",
+      "category": "model",
+      "score": 40,
+      "ai": {
+        "title": "GPT-6.2 Cyber 模型发布",
+        "summary": "OpenAI 推出 GPT-6.2 Cyber，用于漏洞研究。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-22T03:56:46.932Z"
       }
     },
     {
@@ -2645,11 +3157,11 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1662,
-        "comments": 880
+        "points": 1718,
+        "comments": 900
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "c54tvbp44m",
@@ -2750,11 +3262,11 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 542,
-        "comments": 573
+        "points": 565,
+        "comments": 608
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50982847",
-      "aiAttempts": 1
+      "aiAttempts": 2
     },
     {
       "id": "4zug9n88mk",
@@ -2817,10 +3329,10 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-21",
       "category": "agent",
-      "score": 35,
+      "score": 35.1,
       "metrics": {
-        "points": 837,
-        "comments": 235
+        "points": 847,
+        "comments": 240
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
       "aiAttempts": 2,
