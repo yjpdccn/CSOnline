@@ -1,6 +1,38 @@
 {
   "history": [
     {
+      "startedAt": "2026-12-23T03:19:26.712Z",
+      "finishedAt": "2026-12-23T03:27:04.101Z",
+      "durationMs": 457389,
+      "trigger": "schedule",
+      "scheduledFor": "2026-12-22T23:13:00.000Z",
+      "delayMinutes": 246,
+      "news": {
+        "fetched": 819,
+        "relevant": 393,
+        "added": 82
+      },
+      "ai": {
+        "enabled": true,
+        "titles": 8,
+        "overview": "fallback",
+        "requests": 3,
+        "error": "市场概览：模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
+      },
+      "health": {
+        "ok": true,
+        "warn": 0,
+        "minor": 0
+      },
+      "alerts": 15,
+      "suggestions": 8,
+      "notify": {
+        "result": "sent",
+        "channel": "serverchan",
+        "title": "投资日报：1 项重大事件"
+      }
+    },
+    {
       "startedAt": "2026-12-22T17:57:47.885Z",
       "finishedAt": "2026-12-22T18:04:01.000Z",
       "durationMs": 373115,
@@ -1757,45 +1789,15 @@
         "channel": "serverchan",
         "title": "投资日报：2 项重大事件，4 条策略建议"
       }
-    },
-    {
-      "startedAt": "2026-11-25T20:27:54.043Z",
-      "finishedAt": "2026-11-25T20:32:29.576Z",
-      "durationMs": 275533,
-      "trigger": "schedule",
-      "scheduledFor": "2026-11-25T11:13:00.000Z",
-      "delayMinutes": 555,
-      "news": {
-        "fetched": 871,
-        "relevant": 451,
-        "added": 168
-      },
-      "ai": {
-        "enabled": true,
-        "titles": 11,
-        "overview": "ai",
-        "requests": 2
-      },
-      "health": {
-        "ok": true,
-        "warn": 0,
-        "minor": 1
-      },
-      "alerts": 20,
-      "suggestions": 10,
-      "notify": {
-        "result": "held",
-        "title": "投资日报：2 项重大事件，4 条策略建议"
-      }
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-22T17:57:47.885Z",
-    "finishedAt": "2026-12-22T18:04:01.000Z",
-    "durationMs": 373115,
+    "startedAt": "2026-12-23T03:19:26.712Z",
+    "finishedAt": "2026-12-23T03:27:04.101Z",
+    "durationMs": 457389,
     "trigger": "schedule",
-    "scheduledFor": "2026-12-22T11:13:00.000Z",
-    "delayMinutes": 405,
+    "scheduledFor": "2026-12-22T23:13:00.000Z",
+    "delayMinutes": 246,
     "sources": [
       {
         "id": "eastmoney-quotes",
@@ -1804,15 +1806,15 @@
         "ok": true,
         "count": 21,
         "total": 21,
-        "ms": 1009
+        "ms": 1049
       },
       {
         "id": "treasury",
         "name": "美国财政部实际利率",
         "kind": "行情",
         "ok": true,
-        "count": 243,
-        "ms": 370
+        "count": 244,
+        "ms": 217
       },
       {
         "id": "danjuan",
@@ -1820,7 +1822,7 @@
         "kind": "估值",
         "ok": true,
         "count": 63,
-        "ms": 1066
+        "ms": 730
       },
       {
         "id": "csindex",
@@ -1829,7 +1831,7 @@
         "ok": true,
         "count": 2,
         "total": 2,
-        "ms": 2390
+        "ms": 2055
       },
       {
         "id": "fund-nav",
@@ -1838,7 +1840,7 @@
         "ok": true,
         "count": 23,
         "total": 23,
-        "ms": 1712
+        "ms": 1372
       },
       {
         "id": "fund-fees",
@@ -1847,15 +1849,15 @@
         "ok": true,
         "count": 23,
         "total": 23,
-        "ms": 5302
+        "ms": 17980
       },
       {
         "id": "wscn-global",
         "name": "华尔街见闻",
         "kind": "新闻",
         "ok": true,
-        "count": 81,
-        "ms": 21342
+        "count": 80,
+        "ms": 6616
       },
       {
         "id": "wscn-gold",
@@ -1863,15 +1865,15 @@
         "kind": "新闻",
         "ok": true,
         "count": 100,
-        "ms": 783
+        "ms": 1027
       },
       {
         "id": "wscn-us",
         "name": "华尔街见闻·美股",
         "kind": "新闻",
         "ok": true,
-        "count": 22,
-        "ms": 877
+        "count": 10,
+        "ms": 1227
       },
       {
         "id": "cls",
@@ -1879,7 +1881,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 100,
-        "ms": 19863
+        "ms": 2406
       },
       {
         "id": "em-focus",
@@ -1887,7 +1889,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 100,
-        "ms": 1523
+        "ms": 1840
       },
       {
         "id": "em-pboc",
@@ -1895,7 +1897,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 50,
-        "ms": 1227
+        "ms": 1157
       },
       {
         "id": "em-cb",
@@ -1903,7 +1905,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 50,
-        "ms": 1182
+        "ms": 1132
       },
       {
         "id": "em-commodity",
@@ -1911,15 +1913,15 @@
         "kind": "新闻",
         "ok": true,
         "count": 50,
-        "ms": 19123
+        "ms": 1064
       },
       {
         "id": "sina",
         "name": "新浪财经",
         "kind": "新闻",
         "ok": true,
-        "count": 105,
-        "ms": 20451
+        "count": 150,
+        "ms": 4557
       },
       {
         "id": "cnbc-economy",
@@ -1927,7 +1929,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 30,
-        "ms": 166
+        "ms": 326
       },
       {
         "id": "cnbc-top",
@@ -1935,7 +1937,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 30,
-        "ms": 18029
+        "ms": 218
       },
       {
         "id": "ft-markets",
@@ -1943,7 +1945,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 25,
-        "ms": 18098
+        "ms": 350
       },
       {
         "id": "marketwatch",
@@ -1951,7 +1953,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 10,
-        "ms": 86
+        "ms": 137
       },
       {
         "id": "fed",
@@ -1959,7 +1961,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 15,
-        "ms": 104
+        "ms": 157
       },
       {
         "id": "ecb",
@@ -1967,7 +1969,7 @@
         "kind": "新闻",
         "ok": true,
         "count": 4,
-        "ms": 504
+        "ms": 497
       },
       {
         "id": "nbs",
@@ -1975,15 +1977,15 @@
         "kind": "新闻",
         "ok": true,
         "count": 15,
-        "ms": 3688
+        "ms": 3611
       },
       {
         "id": "wscn-calendar",
         "name": "华尔街见闻财经日历",
         "kind": "日历",
         "ok": true,
-        "count": 10,
-        "ms": 2233
+        "count": 11,
+        "ms": 299
       },
       {
         "id": "fomc",
@@ -1991,7 +1993,7 @@
         "kind": "日历",
         "ok": true,
         "count": 4,
-        "ms": 35
+        "ms": 86
       },
       {
         "id": "fund-notices",
@@ -2000,7 +2002,7 @@
         "ok": true,
         "count": 23,
         "total": 23,
-        "ms": 4154
+        "ms": 5986
       },
       {
         "id": "peer-status",
@@ -2009,30 +2011,31 @@
         "ok": true,
         "count": 19,
         "total": 19,
-        "ms": 6708
+        "ms": 19122
       }
     ],
     "news": {
-      "fetched": 787,
-      "relevant": 365,
-      "added": 100
+      "fetched": 819,
+      "relevant": 393,
+      "added": 82
     },
     "ai": {
       "enabled": true,
-      "titles": 0,
-      "overview": "ai",
+      "titles": 8,
+      "overview": "fallback",
       "requests": 3,
-      "error": "英文标题：模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
+      "error": "市场概览：模型繁忙：HTTP 429 · 1305 该模型当前访问量过大，请您稍后再试"
     },
     "health": {
       "ok": true,
       "warn": 0,
       "minor": 0
     },
-    "alerts": 16,
+    "alerts": 15,
     "suggestions": 8,
     "notify": {
-      "result": "held",
+      "result": "sent",
+      "channel": "serverchan",
       "title": "投资日报：1 项重大事件"
     }
   }

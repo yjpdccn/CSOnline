@@ -223,8 +223,14 @@
       "publishedAt": "2026-12-22T13:35:00.000Z",
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "地平线携手象形机器人打造通用型低速无人车平台。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "1u14vw076pi",
@@ -399,7 +405,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "CEO承认网站宕机系遭受AI攻击，主动关停系统。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "znwxlo1k1m",
@@ -430,8 +442,14 @@
       "publishedAt": "2026-12-22T12:48:43.170Z",
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "清楚分工的员工更倾向使用公司AI平台。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "108yglxh7x1",
@@ -447,7 +465,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "美股大型科技股盘前多数下跌，英伟达跌超4%。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "2cyaploqjgm",
@@ -463,7 +487,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "2026年有人离开字节、华为去创业。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "3435y85msh",
@@ -478,11 +508,17 @@
       "publishedAt": "2026-12-22T12:38:31.083Z",
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
-      "category": "paper",
+      "category": "agent",
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "具身智能不需要“大睡理论”。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "24untwgm3ba",
@@ -498,7 +534,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "给AI“降温”成了大生意，有人靠火箭技术干出一家独角兽。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "1il1vr5dv3k",
@@ -513,8 +555,14 @@
       "publishedAt": "2026-12-22T12:20:48.746Z",
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
-      "category": "industry",
-      "score": 18
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "GAIR 2026：机器人开始用场景交答卷。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "28zm4f0t2ro",
@@ -596,7 +644,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "互联大厂AI组织战：CEO带队、科学家退场。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "5hbo9ufvb9",
@@ -612,10 +666,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 61.2,
+      "score": 63.4,
       "metrics": {
-        "points": 471,
-        "comments": 102
+        "points": 1339,
+        "comments": 271
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
       "alsoOn": [
@@ -634,6 +688,29 @@
       }
     },
     {
+      "id": "z41z1rzw9t",
+      "key": "url:openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "lang": "en",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T03:19:26.711Z",
+      "day": "2026-12-22",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "OpenAI 更新安全案例方法",
+        "summary": "OpenAI 介绍如何利用安全案例来评估对齐、监控和训练流程。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:22:08.675Z"
+      }
+    },
+    {
       "id": "1d4wv8g40w4",
       "key": "url:36kr.com/p/4123227934855176",
       "title": "为了能被AI推荐，品牌愿意花多少钱？",
@@ -647,7 +724,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "为了能被AI推荐，品牌愿意花多少钱？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "19jjp4m2tz3",
@@ -682,8 +765,14 @@
       "publishedAt": "2026-12-22T11:44:21.967Z",
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
-      "category": "industry",
-      "score": 18
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "大模型“新王登基”频率加快，保质期缩短。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "v25bivumyz",
@@ -769,7 +858,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "全球企业活跃智能体今年将超7900万个。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "218mo0e3zq8",
@@ -785,7 +880,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "TCL电视送爱奇艺会员12年失效，DeepSeek将向普通用户收费。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "y0k3yddqqu",
@@ -801,7 +902,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "华尔街对OpenAI和Anthropic的信用表示怀疑。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "jkt7p5bfmq",
@@ -817,7 +924,13 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI正在改变律所的实习生工作方式。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:24:29.081Z"
+      }
     },
     {
       "id": "ljxov6ehk9",
@@ -1101,13 +1214,40 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 21,
+      "score": 37,
       "ai": {
         "title": "Claude Code 创始人 Boris Cherny 称软件奇点已到",
         "summary": "Claude Code 创始人 Boris Cherny 称软件奇点已到。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-22T18:00:10.221Z"
+      },
+      "related": [
+        {
+          "id": "20y8jvks3ab",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518900.html",
+          "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+          "publishedAt": "2026-12-23T00:07:51.000Z"
+        },
+        {
+          "id": "94e7hmw9tv",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4124039920996358",
+          "title": "奇点已至，刚刚，Claude Code之父发表长文：人类只剩想象力",
+          "publishedAt": "2026-12-23T00:14:36.349Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "the-decoder",
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-22T09:40:04.000Z"
       }
     },
     {
@@ -1126,8 +1266,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1098,
-        "comments": 486
+        "points": 1261,
+        "comments": 560
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
       "ai": {
@@ -1519,10 +1659,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 35.8,
+      "score": 36,
       "metrics": {
-        "points": 1188,
-        "comments": 328
+        "points": 1261,
+        "comments": 350
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
       "ai": {
@@ -1553,8 +1693,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 939,
-        "comments": 416
+        "points": 1284,
+        "comments": 525
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
       "ai": {
@@ -1680,8 +1820,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1456,
-        "comments": 447
+        "points": 1688,
+        "comments": 512
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
       "ai": {
@@ -1983,10 +2123,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 21.9,
+      "score": 22.5,
       "metrics": {
-        "points": 125,
-        "comments": 23
+        "points": 136,
+        "comments": 24
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
       "ai": {
@@ -2010,10 +2150,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 28.7,
+      "score": 28.9,
       "metrics": {
-        "points": 271,
-        "comments": 75
+        "points": 275,
+        "comments": 79
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
       "ai": {
@@ -2331,7 +2471,7 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 71.5,
+      "score": 73.3,
       "related": [
         {
           "id": "1khe4wquw35",
@@ -2408,8 +2548,8 @@
         ],
         "firstPublishedAt": "2026-12-21T19:20:53.000Z",
         "metrics": {
-          "points": 776,
-          "comments": 120
+          "points": 839,
+          "comments": 269
         }
       },
       "ai": {
@@ -2455,10 +2595,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "opensource",
-      "score": 33.5,
+      "score": 33.7,
       "metrics": {
-        "points": 776,
-        "comments": 120
+        "points": 839,
+        "comments": 132
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
       "dupOf": "eow6jkpn4o"
@@ -2500,8 +2640,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1099,
-        "comments": 551
+        "points": 1189,
+        "comments": 629
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
       "aiAttempts": 1,
@@ -2555,7 +2695,7 @@
       "keywords": [
         "Agent"
       ],
-      "score": 68.2,
+      "score": 68.3,
       "related": [
         {
           "id": "vsdqz8jdr4",
@@ -2591,8 +2731,8 @@
         ],
         "firstPublishedAt": "2026-12-22T02:10:43.000Z",
         "metrics": {
-          "points": 856,
-          "comments": 162
+          "points": 896,
+          "comments": 174
         }
       },
       "ai": {
@@ -2615,10 +2755,10 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 40.2,
+      "score": 40.3,
       "metrics": {
-        "points": 856,
-        "comments": 162
+        "points": 896,
+        "comments": 174
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000756",
       "dupOf": "ov0navspjh"
@@ -2936,10 +3076,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 29.7,
+      "score": 30.4,
       "metrics": {
-        "upvotes": 168,
-        "comments": 5
+        "upvotes": 182,
+        "comments": 7
       },
       "ai": {
         "title": "自管理代理团队实现集体智能",
@@ -2967,10 +3107,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.9,
+      "score": 29.6,
       "metrics": {
-        "upvotes": 135,
-        "comments": 3
+        "upvotes": 168,
+        "comments": 4
       },
       "ai": {
         "title": "CyberPlayground：代理漏洞发现可控基准",
@@ -2978,6 +3118,58 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-22T17:59:56.343Z"
+      }
+    },
+    {
+      "id": "b4iewhdr16",
+      "key": "url:machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "excerpt": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-fee…",
+      "lang": "en",
+      "sourceId": "apple-ml",
+      "sourceName": "Apple 机器学习研究",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2026-12-23T03:19:26.711Z",
+      "day": "2026-12-22",
+      "category": "paper",
+      "score": 30,
+      "ai": {
+        "title": "Apple 提出生成式检索器强化学习",
+        "summary": "Apple 研究如何利用强化学习进化生成式检索器以提升搜索和广告系统。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:22:08.675Z"
+      }
+    },
+    {
+      "id": "567e3l6cac",
+      "key": "arxiv:2612.33656",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "excerpt": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T03:19:26.711Z",
+      "day": "2026-12-22",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 23.9,
+      "metrics": {
+        "upvotes": 76,
+        "comments": 5
+      },
+      "ai": {
+        "title": "Hidden Positives：代码检索基准低估模型质量",
+        "summary": "研究提出统一评估协议，证明代码检索嵌入模型性能优于更大基线。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T03:22:08.675Z"
       }
     },
     {
@@ -3059,7 +3251,7 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 71.2,
+      "score": 71.4,
       "related": [
         {
           "id": "20fwzb3qylf",
@@ -3093,8 +3285,8 @@
         ],
         "firstPublishedAt": "2026-12-21T23:47:39.000Z",
         "metrics": {
-          "points": 679,
-          "comments": 102
+          "points": 704,
+          "comments": 112
         }
       },
       "ai": {
@@ -3118,10 +3310,10 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 51.2,
+      "score": 51.4,
       "metrics": {
-        "points": 679,
-        "comments": 102
+        "points": 704,
+        "comments": 112
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
       "alsoOn": [
@@ -3190,9 +3382,9 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 20.8,
+      "score": 21,
       "metrics": {
-        "points": 105,
+        "points": 108,
         "comments": 22
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
@@ -3304,8 +3496,8 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 12400,
-        "starsToday": 1024
+        "stars": 12578,
+        "starsToday": 1025
       },
       "aiAttempts": 1,
       "ai": {
@@ -3333,7 +3525,7 @@
       "categoryLocked": true,
       "score": 26.4,
       "metrics": {
-        "stars": 12032,
+        "stars": 12207,
         "starsToday": 568
       },
       "aiAttempts": 1,
@@ -3366,8 +3558,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 13012,
-        "starsToday": 918
+        "stars": 13222,
+        "starsToday": 920
       },
       "dupOf": "m9burh6mfv"
     },
@@ -3389,8 +3581,8 @@
       ],
       "score": 35.3,
       "metrics": {
-        "points": 915,
-        "comments": 261
+        "points": 931,
+        "comments": 267
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
       "aiAttempts": 1,
@@ -3464,7 +3656,7 @@
       "category": "model",
       "score": 31.5,
       "metrics": {
-        "points": 176,
+        "points": 177,
         "comments": 65
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
@@ -3490,10 +3682,10 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 26.8,
+      "score": 27.2,
       "metrics": {
-        "points": 183,
-        "comments": 119
+        "points": 186,
+        "comments": 132
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
       "aiAttempts": 1,
@@ -3577,7 +3769,7 @@
       "category": "agent",
       "score": 36.2,
       "metrics": {
-        "points": 407,
+        "points": 409,
         "comments": 92
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
@@ -3781,10 +3973,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 33.3,
+      "score": 33.4,
       "metrics": {
-        "points": 321,
-        "comments": 404
+        "points": 325,
+        "comments": 422
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50993690",
       "aiAttempts": 2,
