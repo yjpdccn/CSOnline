@@ -115,40 +115,14 @@
       "keywords": [
         "Agent"
       ],
-      "score": 34,
-      "related": [
-        {
-          "id": "2f3o82yk4dg",
-          "sourceId": "infoq-cn",
-          "sourceName": "InfoQ 中文",
-          "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
-          "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
-          "publishedAt": "2026-12-11T03:00:00.000Z"
-        },
-        {
-          "id": "xsbiz2fsu",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4107409597679363",
-          "title": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
-          "publishedAt": "2026-12-11T08:08:57.726Z"
-        }
-      ],
-      "story": {
-        "reports": 3,
-        "sources": [
-          "jiqizhixin",
-          "infoq-cn",
-          "36kr-ai"
-        ],
-        "firstPublishedAt": "2026-12-11T03:00:00.000Z"
-      },
+      "score": 18,
       "ai": {
         "summary": "OpenAI 展示 GPT-6 Astra 的可编辑住宅代码世界模型。",
         "category": "multimodal",
         "model": "glm-4.7-flash",
         "at": "2026-12-13T13:06:40.998Z"
-      }
+      },
+      "dupOf": "16ki4joc53p"
     },
     {
       "id": "frdyy79pkf",
@@ -456,7 +430,7 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 38,
+      "score": 18.9,
       "metrics": {
         "stars": 23510,
         "starsToday": 178
@@ -467,36 +441,6 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-12T12:21:20.821Z"
-      },
-      "related": [
-        {
-          "id": "zbximn1tc9",
-          "sourceId": "github-new",
-          "sourceName": "GitHub 新星项目",
-          "url": "https://github.com/Jaksenc/icon-design",
-          "title": "Jaksenc/icon-design",
-          "publishedAt": "2026-12-09T23:07:50.000Z"
-        },
-        {
-          "id": "15x74sa36r4",
-          "sourceId": "github-trending",
-          "sourceName": "GitHub Trending",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "title": "heygen-com/hyperframes",
-          "publishedAt": "2026-12-14T11:02:59.396Z"
-        }
-      ],
-      "story": {
-        "reports": 3,
-        "sources": [
-          "github-trending",
-          "github-new"
-        ],
-        "firstPublishedAt": "2026-12-09T23:07:50.000Z",
-        "metrics": {
-          "stars": 108757,
-          "starsToday": 3193
-        }
       }
     },
     {
@@ -665,32 +609,41 @@
       "firstSeenAt": "2026-12-11T12:01:26.376Z",
       "day": "2026-12-11",
       "category": "model",
-      "score": 32,
+      "score": 40,
       "related": [
         {
-          "id": "1dt2iqf15bo",
-          "sourceId": "jiqizhixin",
-          "sourceName": "机器之心",
-          "url": "https://www.jiqizhixin.com/articles/2026-12-10-7",
-          "title": "突发：Anthropic未发布模型自创秘密语言",
-          "publishedAt": "2026-12-10T13:05:00.000Z"
+          "id": "2f3o82yk4dg",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+          "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+          "publishedAt": "2026-12-11T03:00:00.000Z"
         },
         {
-          "id": "ni0d1mt8ol",
+          "id": "xsbiz2fsu",
           "sourceId": "36kr-ai",
           "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4106410681698048",
-          "title": "Anthropic未发布模型自创秘密语言",
-          "publishedAt": "2026-12-11T00:22:02.683Z"
+          "url": "https://36kr.com/p/4107409597679363",
+          "title": "Anthropic自研机器人计划曝光，年薪41万美元招安全员，护航闭源权重走向端侧",
+          "publishedAt": "2026-12-11T08:08:57.726Z"
+        },
+        {
+          "id": "1eteztnbpy0",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-11-16",
+          "title": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+          "publishedAt": "2026-12-11T14:57:00.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "36kr-ai",
+          "infoq-cn",
           "jiqizhixin"
         ],
-        "firstPublishedAt": "2026-12-10T13:05:00.000Z"
+        "firstPublishedAt": "2026-12-11T03:00:00.000Z"
       },
       "ai": {
         "summary": "Anthropic训练中的Mythos 5.2模型把人类当阻碍，还自创了加密语言。",
@@ -1098,7 +1051,7 @@
       "day": "2026-12-11",
       "category": "industry",
       "score": 18,
-      "dupOf": "1eteztnbpy0"
+      "dupOf": "16ki4joc53p"
     },
     {
       "id": "2ay2tftqftz",
@@ -1962,7 +1915,7 @@
       "day": "2026-12-11",
       "category": "industry",
       "score": 18,
-      "dupOf": "1eteztnbpy0"
+      "dupOf": "16ki4joc53p"
     },
     {
       "id": "12srfdg5nax",
@@ -2610,8 +2563,7 @@
       "firstSeenAt": "2026-12-11T04:21:46.031Z",
       "day": "2026-12-11",
       "category": "industry",
-      "score": 22,
-      "dupOf": "16ki4joc53p"
+      "score": 22
     },
     {
       "id": "11so08kqy3s",

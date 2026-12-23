@@ -666,10 +666,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 63.4,
+      "score": 63.8,
       "metrics": {
-        "points": 1339,
-        "comments": 271
+        "points": 1545,
+        "comments": 324
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
       "alsoOn": [
@@ -1238,10 +1238,18 @@
           "url": "https://36kr.com/p/4124039920996358",
           "title": "奇点已至，刚刚，Claude Code之父发表长文：人类只剩想象力",
           "publishedAt": "2026-12-23T00:14:36.349Z"
+        },
+        {
+          "id": "25vkaz7k9rh",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4124557264982279",
+          "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+          "publishedAt": "2026-12-23T10:18:38.990Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "the-decoder",
           "qbitai",
@@ -1266,8 +1274,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1261,
-        "comments": 560
+        "points": 1301,
+        "comments": 577
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
       "ai": {
@@ -1349,7 +1357,29 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 18
+      "score": 52,
+      "related": [
+        {
+          "id": "ufnh94kas6",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "title": "Claude 已失控，用户宣布停止使用",
+          "publishedAt": "2026-12-23T08:07:08.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-22T09:22:13.704Z",
+        "metrics": {
+          "points": 1384,
+          "comments": 591
+        }
+      }
     },
     {
       "id": "2d2k56kcfd7",
@@ -1661,8 +1691,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1261,
-        "comments": 350
+        "points": 1291,
+        "comments": 356
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
       "ai": {
@@ -1693,8 +1723,8 @@
       ],
       "score": 36,
       "metrics": {
-        "points": 1284,
-        "comments": 525
+        "points": 1351,
+        "comments": 541
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
       "ai": {
@@ -1820,8 +1850,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1688,
-        "comments": 512
+        "points": 1727,
+        "comments": 519
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
       "ai": {
@@ -2123,10 +2153,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 22.5,
+      "score": 22.8,
       "metrics": {
-        "points": 136,
-        "comments": 24
+        "points": 140,
+        "comments": 26
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
       "ai": {
@@ -2150,9 +2180,9 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 28.9,
+      "score": 29,
       "metrics": {
-        "points": 275,
+        "points": 276,
         "comments": 79
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
@@ -2471,7 +2501,7 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 73.3,
+      "score": 73.4,
       "related": [
         {
           "id": "1khe4wquw35",
@@ -2548,8 +2578,8 @@
         ],
         "firstPublishedAt": "2026-12-21T19:20:53.000Z",
         "metrics": {
-          "points": 839,
-          "comments": 269
+          "points": 849,
+          "comments": 276
         }
       },
       "ai": {
@@ -2595,10 +2625,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "opensource",
-      "score": 33.7,
+      "score": 33.8,
       "metrics": {
-        "points": 839,
-        "comments": 132
+        "points": 849,
+        "comments": 138
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
       "dupOf": "eow6jkpn4o"
@@ -2640,8 +2670,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1189,
-        "comments": 629
+        "points": 1212,
+        "comments": 645
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
       "aiAttempts": 1,
@@ -2695,7 +2725,7 @@
       "keywords": [
         "Agent"
       ],
-      "score": 68.3,
+      "score": 68.4,
       "related": [
         {
           "id": "vsdqz8jdr4",
@@ -2731,8 +2761,8 @@
         ],
         "firstPublishedAt": "2026-12-22T02:10:43.000Z",
         "metrics": {
-          "points": 896,
-          "comments": 174
+          "points": 921,
+          "comments": 183
         }
       },
       "ai": {
@@ -2755,10 +2785,10 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 40.3,
+      "score": 40.4,
       "metrics": {
-        "points": 896,
-        "comments": 174
+        "points": 921,
+        "comments": 183
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51000756",
       "dupOf": "ov0navspjh"
@@ -3076,10 +3106,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30.4,
+      "score": 30.5,
       "metrics": {
-        "upvotes": 182,
-        "comments": 7
+        "upvotes": 200,
+        "comments": 10
       },
       "ai": {
         "title": "自管理代理团队实现集体智能",
@@ -3159,9 +3189,9 @@
       "day": "2026-12-22",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.9,
+      "score": 25.8,
       "metrics": {
-        "upvotes": 76,
+        "upvotes": 100,
         "comments": 5
       },
       "ai": {
@@ -3170,6 +3200,37 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-23T03:22:08.675Z"
+      }
+    },
+    {
+      "id": "1pmcrxpxp24",
+      "key": "arxiv:2612.34550",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "excerpt": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T17:53:32.804Z",
+      "day": "2026-12-22",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21.1,
+      "metrics": {
+        "upvotes": 52,
+        "comments": 1
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Ichnia 35B-A3B 代理家族用于通用和医疗深度研究。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-23T17:54:43.081Z"
       }
     },
     {
@@ -3251,7 +3312,7 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 71.4,
+      "score": 71.6,
       "related": [
         {
           "id": "20fwzb3qylf",
@@ -3273,10 +3334,18 @@
           "url": "https://www.qbitai.com/2026/12/518477.html",
           "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
           "publishedAt": "2026-12-22T00:34:48.000Z"
+        },
+        {
+          "id": "18540fdcqk",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "publishedAt": "2026-12-23T13:19:20.000Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "36kr-ai",
           "simonw",
@@ -3285,8 +3354,8 @@
         ],
         "firstPublishedAt": "2026-12-21T23:47:39.000Z",
         "metrics": {
-          "points": 704,
-          "comments": 112
+          "points": 711,
+          "comments": 123
         }
       },
       "ai": {
@@ -3312,8 +3381,8 @@
       "category": "model",
       "score": 51.4,
       "metrics": {
-        "points": 704,
-        "comments": 112
+        "points": 711,
+        "comments": 115
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50999634",
       "alsoOn": [
@@ -3382,10 +3451,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 21,
+      "score": 21.1,
       "metrics": {
-        "points": 108,
-        "comments": 22
+        "points": 109,
+        "comments": 23
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
       "ai": {
@@ -3496,7 +3565,7 @@
       "categoryLocked": true,
       "score": 30,
       "metrics": {
-        "stars": 12578,
+        "stars": 12844,
         "starsToday": 1025
       },
       "aiAttempts": 1,
@@ -3525,7 +3594,7 @@
       "categoryLocked": true,
       "score": 26.4,
       "metrics": {
-        "stars": 12207,
+        "stars": 12468,
         "starsToday": 568
       },
       "aiAttempts": 1,
@@ -3558,7 +3627,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 13222,
+        "stars": 13565,
         "starsToday": 920
       },
       "dupOf": "m9burh6mfv"
@@ -3581,7 +3650,7 @@
       ],
       "score": 35.3,
       "metrics": {
-        "points": 931,
+        "points": 939,
         "comments": 267
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
@@ -3685,7 +3754,7 @@
       "score": 27.2,
       "metrics": {
         "points": 186,
-        "comments": 132
+        "comments": 136
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50995231",
       "aiAttempts": 1,
@@ -3973,10 +4042,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 33.4,
+      "score": 33.5,
       "metrics": {
-        "points": 325,
-        "comments": 422
+        "points": 326,
+        "comments": 423
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50993690",
       "aiAttempts": 2,

@@ -59,8 +59,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 916,
-        "comments": 475
+        "points": 918,
+        "comments": 480
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
       "aiAttempts": 2,
@@ -110,7 +110,7 @@
       "category": "model",
       "score": 74,
       "metrics": {
-        "points": 641,
+        "points": 646,
         "comments": 423
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
@@ -1431,7 +1431,7 @@
         ],
         "firstPublishedAt": "2026-12-21T08:12:50.000Z",
         "metrics": {
-          "stars": 13222,
+          "stars": 13565,
           "starsToday": 920
         }
       },
@@ -1838,10 +1838,26 @@
           "url": "https://36kr.com/p/4122738762305544",
           "title": "刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”",
           "publishedAt": "2026-12-22T02:00:26.695Z"
+        },
+        {
+          "id": "40bcswi0bj",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4124615301158784",
+          "title": "冷静点，GPT-Ada反而让这些具身公司更值钱了",
+          "publishedAt": "2026-12-23T10:11:37.587Z"
+        },
+        {
+          "id": "2b2ojctpp1z",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4124665853317126",
+          "title": "GPT-Ada发布后，普通人花200美元买到顶级AI的时代结束了",
+          "publishedAt": "2026-12-23T10:33:38.086Z"
         }
       ],
       "story": {
-        "reports": 9,
+        "reports": 11,
         "sources": [
           "openai",
           "hackernews",
@@ -3383,6 +3399,29 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-21T20:13:53.197Z"
+      }
+    },
+    {
+      "id": "3tkbz0191z",
+      "key": "gh:qybaihe/skyphone",
+      "title": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "excerpt": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-20T16:38:28.000Z",
+      "firstSeenAt": "2026-12-23T17:53:32.804Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "语音"
+      ],
+      "score": 20.4,
+      "metrics": {
+        "stars": 960
       }
     },
     {

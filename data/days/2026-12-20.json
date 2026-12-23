@@ -197,7 +197,7 @@
       ],
       "score": 24.8,
       "metrics": {
-        "stars": 23773,
+        "stars": 23913,
         "starsToday": 454
       },
       "ai": {
@@ -402,10 +402,11 @@
       "firstSeenAt": "2026-12-21T02:01:24.090Z",
       "day": "2026-12-20",
       "category": "agent",
-      "score": 36,
+      "score": 53.8,
       "metrics": {
         "points": 1653,
-        "comments": 654
+        "comments": 654,
+        "stars": 871
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
       "aiAttempts": 2,
@@ -414,7 +415,15 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-21T02:03:38.538Z"
-      }
+      },
+      "alsoOn": [
+        {
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/LEXUGE/robotic"
+        }
+      ],
+      "excerpt": "Block known Anthropic source networks"
     },
     {
       "id": "2gfiohw4qdf",
@@ -1348,6 +1357,29 @@
       }
     },
     {
+      "id": "ycttp8kxca",
+      "key": "gh:pyckamil/skyfall",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "excerpt": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-19T22:45:06.000Z",
+      "firstSeenAt": "2026-12-23T17:53:32.804Z",
+      "day": "2026-12-20",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22.7,
+      "metrics": {
+        "stars": 1437
+      }
+    },
+    {
       "id": "1icf8kelmlx",
       "key": "url:dumpclaude.com/",
       "title": "Cancel Claude and Keep AI Research Open",
@@ -1392,9 +1424,9 @@
       "keywords": [
         "MCP"
       ],
-      "score": 23.8,
+      "score": 23.9,
       "metrics": {
-        "stars": 1735
+        "stars": 1762
       },
       "aiAttempts": 1,
       "ai": {
@@ -1521,9 +1553,9 @@
       "day": "2026-12-20",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.3,
+      "score": 22.7,
       "metrics": {
-        "stars": 1361
+        "stars": 1443
       },
       "aiAttempts": 1,
       "ai": {
@@ -1583,7 +1615,7 @@
       "metrics": {
         "points": 2150,
         "comments": 529,
-        "stars": 22219
+        "stars": 23294
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
       "alsoOn": [

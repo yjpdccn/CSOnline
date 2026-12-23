@@ -1040,7 +1040,7 @@
       "firstSeenAt": "2026-12-19T15:52:13.019Z",
       "day": "2026-12-19",
       "category": "opensource",
-      "score": 30,
+      "score": 56.2,
       "related": [
         {
           "id": "dpvsqzk5to",
@@ -1049,15 +1049,28 @@
           "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&utm_medium=article",
           "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
           "publishedAt": "2026-12-21T09:50:48.000Z"
+        },
+        {
+          "id": "11j5d97wpju",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51010508",
+          "title": "Anthropic 新语言 Rattle：70% 代码来自开源",
+          "publishedAt": "2026-12-22T17:56:45.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-ai",
-          "infoq-cn"
+          "infoq-cn",
+          "hackernews"
         ],
-        "firstPublishedAt": "2026-12-19T03:30:57.000Z"
+        "firstPublishedAt": "2026-12-19T03:30:57.000Z",
+        "metrics": {
+          "points": 235,
+          "comments": 97
+        }
       }
     },
     {
@@ -1676,9 +1689,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.5,
+      "score": 28,
       "metrics": {
-        "stars": 3089
+        "stars": 3398
       },
       "ai": {
         "title": "bob：AI 代理的 3D 建模与路径追踪工具",
@@ -2076,7 +2089,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 10586,
+        "stars": 11338,
         "starsToday": 1949
       },
       "ai": {
@@ -2133,7 +2146,7 @@
       "categoryLocked": true,
       "score": 29,
       "metrics": {
-        "stars": 13330,
+        "stars": 13697,
         "starsToday": 803
       },
       "aiAttempts": 1,
