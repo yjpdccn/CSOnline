@@ -521,6 +521,28 @@
       }
     },
     {
+      "id": "20mvl32ieww",
+      "key": "hf:tencent/hy4.1-flash",
+      "title": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 图文理解 · 241 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-22T12:27:47.000Z",
+      "firstSeenAt": "2026-12-24T17:41:52.326Z",
+      "day": "2026-12-22",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 24.8,
+      "metrics": {
+        "likes": 241
+      },
+      "skipLlm": true,
+      "dupOf": "1x3t49mwvwa"
+    },
+    {
       "id": "24untwgm3ba",
       "key": "url:36kr.com/p/4123242719481858",
       "title": "给AI“降温”成了大生意，有人靠火箭技术干出一家独角兽",
@@ -666,10 +688,10 @@
       "firstSeenAt": "2026-12-22T17:57:47.884Z",
       "day": "2026-12-22",
       "category": "industry",
-      "score": 63.8,
+      "score": 63.9,
       "metrics": {
-        "points": 1564,
-        "comments": 328
+        "points": 1582,
+        "comments": 333
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
       "alsoOn": [
@@ -1246,10 +1268,18 @@
           "url": "https://36kr.com/p/4124557264982279",
           "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
           "publishedAt": "2026-12-23T10:18:38.990Z"
+        },
+        {
+          "id": "rhwii0q7hf",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4125774368690944",
+          "title": "Claude Code之父：人类想点子的速度赶不上AI了",
+          "publishedAt": "2026-12-24T08:28:17.509Z"
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 5,
         "sources": [
           "the-decoder",
           "qbitai",
@@ -1376,8 +1406,8 @@
         ],
         "firstPublishedAt": "2026-12-22T09:22:13.704Z",
         "metrics": {
-          "points": 1589,
-          "comments": 711
+          "points": 1624,
+          "comments": 730
         }
       }
     },
@@ -2501,7 +2531,7 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-22",
       "category": "model",
-      "score": 73.4,
+      "score": 73.5,
       "related": [
         {
           "id": "1khe4wquw35",
@@ -2579,7 +2609,7 @@
         "firstPublishedAt": "2026-12-21T19:20:53.000Z",
         "metrics": {
           "points": 854,
-          "comments": 278
+          "comments": 283
         }
       },
       "ai": {
@@ -3043,6 +3073,26 @@
       "dupOf": "13s9l7tjjgv"
     },
     {
+      "id": "q1enucblh6",
+      "key": "gh:khang99kl/ai-pentest",
+      "title": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "excerpt": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-22T00:14:01.000Z",
+      "firstSeenAt": "2026-12-24T17:41:52.326Z",
+      "day": "2026-12-22",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 21.5,
+      "metrics": {
+        "stars": 1172
+      }
+    },
+    {
       "id": "166blegh0h3",
       "key": "url:36kr.com/p/4121991661555713",
       "title": "AI的需求到底在哪里？",
@@ -3355,7 +3405,7 @@
         "firstPublishedAt": "2026-12-21T23:47:39.000Z",
         "metrics": {
           "points": 716,
-          "comments": 185
+          "comments": 186
         }
       },
       "ai": {
@@ -3463,6 +3513,29 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-22T18:00:10.221Z"
+      }
+    },
+    {
+      "id": "44yek2lcd",
+      "key": "gh:vunokfertoas/codex-jailbreak",
+      "title": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "excerpt": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T22:18:06.000Z",
+      "firstSeenAt": "2026-12-24T17:41:52.326Z",
+      "day": "2026-12-22",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 23.1,
+      "metrics": {
+        "stars": 1549
       }
     },
     {

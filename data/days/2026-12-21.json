@@ -753,12 +753,33 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 24,
+      "score": 40.8,
       "ai": {
         "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-22T03:58:04.624Z"
+      },
+      "related": [
+        {
+          "id": "20mvl32ieww",
+          "sourceId": "hf-models",
+          "sourceName": "HF 热门模型",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "title": "tencent/Hy4.1-flash",
+          "publishedAt": "2026-12-22T12:27:47.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-flash",
+          "hf-models"
+        ],
+        "firstPublishedAt": "2026-12-21T11:27:56.000Z",
+        "metrics": {
+          "likes": 241
+        }
       }
     },
     {
@@ -1421,18 +1442,26 @@
           "url": "https://github.com/MengTo/Skills",
           "title": "MengTo/Skills",
           "publishedAt": "2026-12-21T20:12:02.440Z"
+        },
+        {
+          "id": "3bg4gxsvfv",
+          "sourceId": "github-trending",
+          "sourceName": "GitHub Trending",
+          "url": "https://github.com/pingdotgg/t3code",
+          "title": "pingdotgg/t3code",
+          "publishedAt": "2026-12-24T17:41:58.791Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "qbitai",
           "github-trending"
         ],
         "firstPublishedAt": "2026-12-21T08:12:50.000Z",
         "metrics": {
-          "stars": 13565,
-          "starsToday": 920
+          "stars": 110668,
+          "starsToday": 1050
         }
       },
       "aiAttempts": 1,
@@ -3419,9 +3448,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 20.5,
+      "score": 21,
       "metrics": {
-        "stars": 991
+        "stars": 1079
       }
     },
     {
