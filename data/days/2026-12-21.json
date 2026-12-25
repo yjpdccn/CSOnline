@@ -753,7 +753,7 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 42.1,
+      "score": 42.7,
       "ai": {
         "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
         "category": "model",
@@ -778,7 +778,7 @@
         ],
         "firstPublishedAt": "2026-12-21T11:27:56.000Z",
         "metrics": {
-          "likes": 305
+          "likes": 343
         }
       }
     },
@@ -1460,8 +1460,8 @@
         ],
         "firstPublishedAt": "2026-12-21T08:12:50.000Z",
         "metrics": {
-          "stars": 111122,
-          "starsToday": 1051
+          "stars": 111925,
+          "starsToday": 1283
         }
       },
       "aiAttempts": 1,
@@ -2869,54 +2869,6 @@
       "score": 86,
       "related": [
         {
-          "id": "16a5606hg9k",
-          "sourceId": "verge-ai",
-          "sourceName": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "title": "OpenAI 发布 GPT‑6.3 Astra，原生理解音视频",
-          "publishedAt": "2026-12-11T19:00:00.000Z"
-        },
-        {
-          "id": "69rth61ycp",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-          "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-          "publishedAt": "2026-12-11T20:45:53.000Z"
-        },
-        {
-          "id": "1yxbvc560q4",
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-          "publishedAt": "2026-12-11T21:12:51.000Z"
-        },
-        {
-          "id": "1ajicovyoaa",
-          "sourceId": "jiqizhixin",
-          "sourceName": "机器之心",
-          "url": "https://www.jiqizhixin.com/articles/2026-12-12",
-          "title": "刚刚，OpenAI发布GPT-6.3 Astra！首次原生理解音视频",
-          "publishedAt": "2026-12-12T04:51:00.000Z"
-        },
-        {
-          "id": "2go0k2opg76",
-          "sourceId": "36kr-flash",
-          "sourceName": "36氪快讯",
-          "url": "https://36kr.com/newsflashes/4108754519312129",
-          "title": "OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉",
-          "publishedAt": "2026-12-12T05:46:11.000Z"
-        },
-        {
-          "id": "190baocw2zg",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-          "publishedAt": "2026-12-12T18:41:18.000Z"
-        },
-        {
           "id": "54n0isj4nz",
           "sourceId": "simonw",
           "sourceName": "Simon Willison",
@@ -3107,20 +3059,20 @@
         }
       ],
       "story": {
-        "reports": 31,
+        "reports": 25,
         "sources": [
           "openai",
-          "verge-ai",
-          "the-decoder",
-          "hackernews",
-          "jiqizhixin",
-          "36kr-flash",
           "simonw",
+          "hackernews",
           "36kr-ai",
           "leiphone",
-          "qbitai"
+          "the-decoder",
+          "verge-ai",
+          "jiqizhixin",
+          "qbitai",
+          "36kr-flash"
         ],
-        "firstPublishedAt": "2026-12-11T19:00:00.000Z",
+        "firstPublishedAt": "2026-12-13T22:16:51.000Z",
         "metrics": {
           "points": 944,
           "comments": 456
@@ -3448,9 +3400,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 21.1,
+      "score": 21.4,
       "metrics": {
-        "stars": 1095
+        "stars": 1149
       }
     },
     {

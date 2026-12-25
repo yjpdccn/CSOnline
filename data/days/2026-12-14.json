@@ -269,21 +269,13 @@
       "firstSeenAt": "2026-12-14T13:04:10.260Z",
       "day": "2026-12-14",
       "category": "model",
-      "score": 84,
+      "score": 66,
       "metrics": {
         "points": 2342,
         "comments": 999
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
       "related": [
-        {
-          "id": "5jfw9fsdr8",
-          "sourceId": "hf-models",
-          "sourceName": "HF 热门模型",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "publishedAt": "2026-12-12T15:40:56.000Z"
-        },
         {
           "id": "mc7ktntmzq",
           "sourceId": "deepseek",
@@ -326,20 +318,18 @@
         }
       ],
       "story": {
-        "reports": 7,
+        "reports": 6,
         "sources": [
           "hackernews",
-          "hf-models",
           "deepseek",
           "the-decoder",
           "techcrunch-ai",
           "36kr-ai"
         ],
-        "firstPublishedAt": "2026-12-12T15:40:56.000Z",
+        "firstPublishedAt": "2026-12-14T02:00:00.000Z",
         "metrics": {
           "points": 2342,
-          "comments": 999,
-          "likes": 3838
+          "comments": 999
         }
       },
       "aiAttempts": 2,

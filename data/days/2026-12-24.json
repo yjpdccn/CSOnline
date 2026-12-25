@@ -15,12 +15,19 @@
       "firstSeenAt": "2026-12-25T03:04:08.900Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 24.2,
+      "score": 24.9,
       "metrics": {
-        "points": 121,
-        "comments": 121
+        "points": 133,
+        "comments": 129
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51039208"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+      "ai": {
+        "title": "租用 Apple Studio M5 Ultra 是最佳 AI 订阅吗？",
+        "summary": "用户询问租用 Apple Studio M5 Ultra 是否是最佳 AI 订阅方案。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
+      }
     },
     {
       "id": "1meejnvzbnp",
@@ -129,10 +136,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 32.7,
+      "score": 32.9,
       "metrics": {
-        "points": 345,
-        "comments": 212
+        "points": 350,
+        "comments": 219
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
       "ai": {
@@ -276,9 +283,16 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.1,
+      "score": 28,
       "metrics": {
-        "stars": 1809
+        "stars": 4541
+      },
+      "ai": {
+        "title": "yetone/alma：AI Agent 框架及 GUI 客户端",
+        "summary": "yetone/alma 是一个跨平台的 AI Agent 框架及 GUI 客户端。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -360,8 +374,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1106,
-        "comments": 677
+        "points": 1257,
+        "comments": 748
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
       "ai": {
@@ -370,7 +384,8 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-25T03:04:45.074Z"
-      }
+      },
+      "dupOf": "iz0b73txe2"
     },
     {
       "id": "1ptgtqvz0wx",
@@ -899,9 +914,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 25,
+      "score": 26,
       "metrics": {
-        "stars": 2096
+        "stars": 2470
       },
       "dupOf": "2mw65ulif8"
     },
@@ -1178,10 +1193,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 26.5,
+      "score": 26.6,
       "metrics": {
-        "points": 198,
-        "comments": 74
+        "points": 200,
+        "comments": 76
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
       "ai": {
@@ -1379,7 +1394,25 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "23ss9d9n4sh",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO?utm_source=rss&utm_medium=article",
+          "title": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+          "publishedAt": "2026-12-25T07:21:09.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-24T03:39:20.455Z"
+      }
     },
     {
       "id": "hzaejo6bqu",
@@ -1399,10 +1432,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 11.1,
+      "score": 15.8,
       "metrics": {
-        "stars": 29582,
-        "starsToday": 14
+        "stars": 30222,
+        "starsToday": 95
+      },
+      "ai": {
+        "title": "MLflow：AI 工程平台",
+        "summary": "MLflow 是一个开源的 AI 工程平台，用于调试、评估和监控 AI 应用。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -1676,9 +1716,16 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 21.1,
+      "score": 21.6,
       "metrics": {
-        "stars": 1107
+        "stars": 1190
+      },
+      "ai": {
+        "title": "adaptyteam/paywall-expert：Claude Code 技能",
+        "summary": "adaptyteam/paywall-expert 是一个用于付费墙和定价决策的 Claude Code 技能。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -1920,10 +1967,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30.5,
+      "score": 30.6,
       "metrics": {
-        "upvotes": 200,
-        "comments": 10
+        "upvotes": 224,
+        "comments": 11
       },
       "ai": {
         "title": "WebsiteBench：AI 代理人能否通过浏览器探索重建网站？",
@@ -1948,10 +1995,17 @@
       "day": "2026-12-24",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.5,
+      "score": 22.7,
       "metrics": {
-        "upvotes": 63,
+        "upvotes": 65,
         "comments": 4
+      },
+      "ai": {
+        "title": "集中梯度放大遗忘：多模态持续学习的投影方法",
+        "summary": "研究提出一种基于 LoRA 的多模态持续学习投影方法以减少灾难性遗忘。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -1969,10 +2023,17 @@
       "day": "2026-12-24",
       "category": "paper",
       "categoryLocked": true,
-      "score": 25,
+      "score": 25.2,
       "metrics": {
-        "upvotes": 92,
+        "upvotes": 94,
         "comments": 2
+      },
+      "ai": {
+        "title": "并行化流程以实现单次动作生成",
+        "summary": "研究提出并行化流程以加速基于流的机器人策略生成。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -1993,10 +2054,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.5,
+      "score": 21.7,
       "metrics": {
-        "upvotes": 54,
+        "upvotes": 56,
         "comments": 3
+      },
+      "ai": {
+        "title": "Agent-Venus：提升高效智能体的能力-安全边界",
+        "summary": "研究提出 Agent-Venus 以在紧凑模型规模下提升智能体的能力-安全边界。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
       }
     },
     {
@@ -2017,10 +2085,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30.3,
+      "score": 30.4,
       "metrics": {
-        "upvotes": 193,
-        "comments": 6
+        "upvotes": 214,
+        "comments": 7
       },
       "ai": {
         "title": "学习记住什么：长期 AI 代理人的专用记忆写入器",
@@ -2063,7 +2131,7 @@
       "keywords": [
         "Agent"
       ],
-      "score": 35.5,
+      "score": 35.7,
       "alsoOn": [
         {
           "sourceId": "hackernews",
@@ -2072,7 +2140,7 @@
         }
       ],
       "metrics": {
-        "points": 100,
+        "points": 102,
         "comments": 93
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
@@ -2100,10 +2168,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.6,
+      "score": 27.8,
       "metrics": {
-        "points": 212,
-        "comments": 104
+        "points": 216,
+        "comments": 108
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
       "ai": {
@@ -2130,8 +2198,8 @@
       "category": "industry",
       "score": 35,
       "metrics": {
-        "points": 563,
-        "comments": 230
+        "points": 571,
+        "comments": 231
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
       "ai": {
@@ -2157,8 +2225,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1119,
-        "comments": 389
+        "points": 1846,
+        "comments": 645
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
       "ai": {
@@ -2182,12 +2250,19 @@
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 25.4,
+      "score": 25.5,
       "metrics": {
-        "points": 139,
+        "points": 142,
         "comments": 140
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51027369"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+      "ai": {
+        "title": "审计员查看 Anthropic 内部后感到震惊",
+        "summary": "审计员查看 Anthropic 内部后对其状况感到震惊。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
+      }
     },
     {
       "id": "19m8ry6frd1",
@@ -2239,8 +2314,8 @@
       "category": "agent",
       "score": 35.1,
       "metrics": {
-        "points": 487,
-        "comments": 241
+        "points": 491,
+        "comments": 242
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
       "ai": {
@@ -2264,12 +2339,19 @@
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 21.1,
+      "score": 21.2,
       "metrics": {
-        "points": 115,
+        "points": 116,
         "comments": 16
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51025904"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025904",
+      "ai": {
+        "title": "决策模型的推理工程",
+        "summary": "讨论决策模型的推理工程相关话题。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T17:45:34.403Z"
+      }
     },
     {
       "id": "2dhy7c1cvee",
@@ -2310,8 +2392,8 @@
       "category": "industry",
       "score": 31.8,
       "metrics": {
-        "points": 260,
-        "comments": 362
+        "points": 261,
+        "comments": 363
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
       "ai": {
