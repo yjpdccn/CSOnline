@@ -2,6 +2,27 @@
   "day": "2026-12-24",
   "items": [
     {
+      "id": "1dri74jx0j9",
+      "key": "hn:51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision.The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T15:58:39.000Z",
+      "firstSeenAt": "2026-12-25T03:04:08.900Z",
+      "day": "2026-12-24",
+      "category": "industry",
+      "score": 24.2,
+      "metrics": {
+        "points": 121,
+        "comments": 121
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039208"
+    },
+    {
       "id": "1meejnvzbnp",
       "key": "url:the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
@@ -104,16 +125,23 @@
       "publishedAt": "2026-12-24T12:47:51.000Z",
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "AI 编程"
       ],
-      "score": 31.2,
+      "score": 32.7,
       "metrics": {
-        "points": 305,
-        "comments": 166
+        "points": 345,
+        "comments": 212
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51036911"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
+      "ai": {
+        "title": "OpenAI 已禁止在 Codex 中创作音乐",
+        "summary": "OpenAI 禁止 Codex 通过代码创作音乐。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "3x75e0m6bl",
@@ -231,6 +259,29 @@
       "score": 18
     },
     {
+      "id": "15ptqbv1w8m",
+      "key": "gh:yetone/alma",
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "excerpt": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T12:09:19.000Z",
+      "firstSeenAt": "2026-12-25T03:04:08.900Z",
+      "day": "2026-12-24",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 24.1,
+      "metrics": {
+        "stars": 1809
+      }
+    },
+    {
       "id": "xg2wwa64tu",
       "key": "url:36kr.com/p/4126138710987520",
       "title": "OpenAI，谋划首款硬件设备销售渠道",
@@ -309,10 +360,17 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 774,
-        "comments": 469
+        "points": 1106,
+        "comments": 677
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51036170"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+      "ai": {
+        "title": "黄仁勋称 Nvidia 将成为前沿 AI 模型公司",
+        "summary": "Nvidia 领导层宣布公司将转型为前沿 AI 模型公司。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "1ptgtqvz0wx",
@@ -841,9 +899,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 24.1,
+      "score": 25,
       "metrics": {
-        "stars": 1813
+        "stars": 2096
       },
       "dupOf": "2mw65ulif8"
     },
@@ -948,7 +1006,7 @@
         "AI 编程"
       ],
       "score": 18,
-      "dupOf": "1104jah63kc"
+      "dupOf": "1bvynbg6v8q"
     },
     {
       "id": "3d1hh7vj5w",
@@ -1116,16 +1174,23 @@
       "publishedAt": "2026-12-24T05:23:39.000Z",
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "AI 编程"
       ],
-      "score": 25.8,
+      "score": 26.5,
       "metrics": {
-        "points": 184,
-        "comments": 68
+        "points": 198,
+        "comments": 74
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51033607"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
+      "ai": {
+        "title": "OpenAI 是否刚刚禁止 Codex 通过代码创作音乐？",
+        "summary": "用户讨论 OpenAI 是否禁止 Codex 通过代码创作音乐。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "ejaqhzh1cg",
@@ -1558,25 +1623,8 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 26,
-      "related": [
-        {
-          "id": "1ic6a9wxqj",
-          "sourceId": "qbitai",
-          "sourceName": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519147.html",
-          "title": "Claude Code之父自曝已告别命令行",
-          "publishedAt": "2026-12-24T07:39:15.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "36kr-ai",
-          "qbitai"
-        ],
-        "firstPublishedAt": "2026-12-24T01:45:43.118Z"
-      }
+      "score": 18,
+      "dupOf": "1bvynbg6v8q"
     },
     {
       "id": "2avgjaqbg0j",
@@ -1609,6 +1657,29 @@
       "day": "2026-12-24",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "nn60r7k40w",
+      "key": "gh:adaptyteam/paywall-expert",
+      "title": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "excerpt": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T01:17:11.000Z",
+      "firstSeenAt": "2026-12-25T03:04:08.900Z",
+      "day": "2026-12-24",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 21.1,
+      "metrics": {
+        "stars": 1107
+      }
     },
     {
       "id": "2ao4gs04c34",
@@ -1849,10 +1920,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 28.1,
+      "score": 30.5,
       "metrics": {
-        "upvotes": 136,
-        "comments": 5
+        "upvotes": 200,
+        "comments": 10
+      },
+      "ai": {
+        "title": "WebsiteBench：AI 代理人能否通过浏览器探索重建网站？",
+        "summary": "提出 WebsiteBench 基准测试，评估 AI 代理人重建网站的能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
       }
     },
     {
@@ -1870,10 +1948,10 @@
       "day": "2026-12-24",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.3,
+      "score": 22.5,
       "metrics": {
-        "upvotes": 61,
-        "comments": 3
+        "upvotes": 63,
+        "comments": 4
       }
     },
     {
@@ -1891,10 +1969,10 @@
       "day": "2026-12-24",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.9,
+      "score": 25,
       "metrics": {
-        "upvotes": 91,
-        "comments": 1
+        "upvotes": 92,
+        "comments": 2
       }
     },
     {
@@ -1915,10 +1993,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21,
+      "score": 21.5,
       "metrics": {
-        "upvotes": 51,
-        "comments": 1
+        "upvotes": 54,
+        "comments": 3
       }
     },
     {
@@ -1939,10 +2017,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.5,
+      "score": 30.3,
       "metrics": {
-        "upvotes": 127,
-        "comments": 4
+        "upvotes": 193,
+        "comments": 6
+      },
+      "ai": {
+        "title": "学习记住什么：长期 AI 代理人的专用记忆写入器",
+        "summary": "提出 MemoraX W1 模型，用于为长期 AI 代理人生成结构化记忆。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
       }
     },
     {
@@ -1990,7 +2075,14 @@
         "points": 100,
         "comments": 93
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51028795"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
+      "ai": {
+        "title": "Anthropic 的 AI 代理人‘影子公司’展示了未来的工作方式",
+        "summary": "Anthropic 员工已数月未亲自编写代码，大部分工作由 AI 代理人完成。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "1fjoxu7faki",
@@ -2008,12 +2100,19 @@
       "keywords": [
         "Agent"
       ],
-      "score": 27.1,
+      "score": 27.6,
       "metrics": {
-        "points": 202,
-        "comments": 95
+        "points": 212,
+        "comments": 104
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51028083"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+      "ai": {
+        "title": "Firecracker vs. GVisor 用于 AI 代理人沙箱",
+        "summary": "比较 Firecracker 和 GVisor 在 AI 代理人沙箱中的应用。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "gkk0zig82a",
@@ -2029,12 +2128,46 @@
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 34.9,
+      "score": 35,
       "metrics": {
-        "points": 553,
-        "comments": 220
+        "points": 563,
+        "comments": 230
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51027707"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
+      "ai": {
+        "title": "告诉 HN：OpenAI 也在削弱他们的模型，即使有 Daybreak",
+        "summary": "用户测试发现，即使启用 Daybreak，模型仍存在限制。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
+    },
+    {
+      "id": "6llk1imiq5",
+      "key": "url:semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "firstSeenAt": "2026-12-25T03:04:08.900Z",
+      "day": "2026-12-24",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 1119,
+        "comments": 389
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027595",
+      "ai": {
+        "title": "开源 AI 支持者正在组织华盛顿方面的行动",
+        "summary": "开源 AI 领域正在为在华盛顿的游说活动做准备。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "1qr1y97nyie",
@@ -2103,13 +2236,20 @@
       "publishedAt": "2026-12-23T17:46:50.000Z",
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
-      "category": "opensource",
-      "score": 34.9,
+      "category": "agent",
+      "score": 35.1,
       "metrics": {
-        "points": 478,
-        "comments": 226
+        "points": 487,
+        "comments": 241
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51026332"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
+      "ai": {
+        "title": "展示 HN：追踪 HN 上 AI 实验室及其模型的情感",
+        "summary": "展示项目旨在追踪 HN 上关于 AI 实验室和模型的讨论情感。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "11eidc8oduq",
@@ -2124,10 +2264,10 @@
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 21,
+      "score": 21.1,
       "metrics": {
-        "points": 114,
-        "comments": 15
+        "points": 115,
+        "comments": 16
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51025904"
     },
@@ -2168,12 +2308,19 @@
       "firstSeenAt": "2026-12-24T03:14:43.275Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 31.7,
+      "score": 31.8,
       "metrics": {
-        "points": 258,
-        "comments": 359
+        "points": 260,
+        "comments": 362
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51025030"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
+      "ai": {
+        "title": "告诉 HN：Anthropic 不需要你永远",
+        "summary": "Anthropic 限制新模型预训练使用案例，引发用户不满。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-25T03:04:45.074Z"
+      }
     },
     {
       "id": "19ocfxxydx4",
