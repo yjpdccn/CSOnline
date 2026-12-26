@@ -2,6 +2,27 @@
   "day": "2026-12-25",
   "items": [
     {
+      "id": "5n21vmg6ya",
+      "key": "hn:51050528",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "excerpt": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)Section 2 says: ...to train and improve Anthropic AI models, unless you opt out…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "firstSeenAt": "2026-12-26T02:58:40.404Z",
+      "day": "2026-12-25",
+      "category": "industry",
+      "score": 30.1,
+      "metrics": {
+        "points": 260,
+        "comments": 175
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050528"
+    },
+    {
       "id": "1ydchs2hjf8",
       "key": "url:the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
       "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
@@ -246,7 +267,7 @@
         ],
         "firstPublishedAt": "2026-12-24T11:33:09.000Z",
         "metrics": {
-          "points": 1257,
+          "points": 1270,
           "comments": 748
         }
       },
@@ -1843,10 +1864,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 24.9,
+      "score": 27,
       "metrics": {
-        "upvotes": 91,
-        "comments": 1
+        "upvotes": 120,
+        "comments": 2
       },
       "ai": {
         "title": "3DGameAgentBench：评估动态需求下的编码 Agent",
@@ -1874,10 +1895,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.7,
+      "score": 24,
       "metrics": {
-        "upvotes": 77,
-        "comments": 1
+        "upvotes": 79,
+        "comments": 2
       },
       "ai": {
         "title": "组织 AGI：从自主 Agent 到自我演化组织",
@@ -1902,10 +1923,10 @@
       "day": "2026-12-25",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.2,
+      "score": 23.3,
       "metrics": {
-        "upvotes": 71,
-        "comments": 1
+        "upvotes": 72,
+        "comments": 2
       },
       "ai": {
         "title": "ReSink：保留循环状态以解决混合 LLM 注意力陷阱",
@@ -1913,6 +1934,30 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-25T17:45:34.403Z"
+      }
+    },
+    {
+      "id": "2c2dx80afra",
+      "key": "arxiv:2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "excerpt": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "firstSeenAt": "2026-12-26T02:58:40.404Z",
+      "day": "2026-12-25",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 25.7,
+      "metrics": {
+        "upvotes": 101,
+        "comments": 2
       }
     },
     {
@@ -1954,10 +1999,10 @@
       "firstSeenAt": "2026-12-25T17:41:36.097Z",
       "day": "2026-12-25",
       "category": "industry",
-      "score": 21.7,
+      "score": 21.8,
       "metrics": {
-        "points": 112,
-        "comments": 35
+        "points": 113,
+        "comments": 36
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
       "ai": {
@@ -1986,8 +2031,8 @@
       ],
       "score": 35,
       "metrics": {
-        "points": 505,
-        "comments": 228
+        "points": 518,
+        "comments": 231
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
       "ai": {
@@ -2041,7 +2086,7 @@
       "categoryLocked": true,
       "score": 29.8,
       "metrics": {
-        "stars": 10010,
+        "stars": 10247,
         "starsToday": 882
       },
       "ai": {
@@ -2131,8 +2176,8 @@
       ],
       "score": 21.3,
       "metrics": {
-        "stars": 65994,
-        "starsToday": 267
+        "stars": 66077,
+        "starsToday": 271
       },
       "ai": {
         "title": "BerriAI/litellm：支持 100+ LLM API 的快速网关",
@@ -2162,7 +2207,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 111925,
+        "stars": 112369,
         "starsToday": 1283
       },
       "dupOf": "m9burh6mfv"
@@ -2182,10 +2227,10 @@
       "day": "2026-12-25",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.6,
+      "score": 21.9,
       "metrics": {
-        "stars": 10127,
-        "starsToday": 281
+        "stars": 10255,
+        "starsToday": 294
       },
       "ai": {
         "title": "pydantic/monty：用于 AI 生成代码的 Rust 安全沙箱",

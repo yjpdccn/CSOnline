@@ -1,10 +1,5 @@
 {
   "sent": {
-    "alert:policy:xk9g2tyfev": {
-      "hash": "policy:xk9g2tyfev",
-      "label": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
-      "kind": "event"
-    },
     "alert:stop:paused:019172": {
       "hash": "stop:paused:019172",
       "label": "摩根纳斯达克100指数(QDII)人民币A（019172）暂停申购",
@@ -35,6 +30,11 @@
       "label": "A组 · 国泰黄金ETF联接E（022502）",
       "kind": "suggestion"
     },
+    "alert:replace:021277:270023": {
+      "hash": "replace:021277:270023",
+      "label": "B组 · 广发全球精选股票(QDII)人民币C（021277）",
+      "kind": "suggestion"
+    },
     "alert:replace:000218:008701": {
       "hash": "replace:000218:008701",
       "label": "B组 · 国泰黄金ETF联接A（000218）",
@@ -43,6 +43,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-23T03:19:26.711Z",
-  "held": "2026-12-25T17:41:36.097Z"
+  "lastSentAt": "2026-12-26T02:58:40.404Z"
 }
