@@ -15,9 +15,9 @@
       "firstSeenAt": "2026-12-25T03:04:08.900Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 24.9,
+      "score": 25.1,
       "metrics": {
-        "points": 133,
+        "points": 136,
         "comments": 130
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
@@ -136,10 +136,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 33,
+      "score": 33.1,
       "metrics": {
-        "points": 354,
-        "comments": 222
+        "points": 359,
+        "comments": 224
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
       "ai": {
@@ -285,7 +285,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5071
+        "stars": 6043
       },
       "ai": {
         "title": "yetone/alma：AI Agent 框架及 GUI 客户端",
@@ -374,8 +374,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1270,
-        "comments": 748
+        "points": 1278,
+        "comments": 751
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
       "ai": {
@@ -793,6 +793,26 @@
       "score": 18
     },
     {
+      "id": "24502ihapuh",
+      "key": "gh:arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "excerpt": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T08:52:02.000Z",
+      "firstSeenAt": "2026-12-26T16:50:46.685Z",
+      "day": "2026-12-24",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 23.5,
+      "metrics": {
+        "stars": 1651
+      }
+    },
+    {
       "id": "133908o9tv",
       "key": "url:the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
       "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
@@ -1147,6 +1167,28 @@
       "score": 28
     },
     {
+      "id": "20cjsjbazwt",
+      "key": "hf:inclusionai/ling-3.3-flash",
+      "title": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "excerpt": "Hugging Face 趋势榜第 11 名 · 图文理解 · 306 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T06:30:25.000Z",
+      "firstSeenAt": "2026-12-26T16:50:46.685Z",
+      "day": "2026-12-24",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 26.1,
+      "metrics": {
+        "likes": 306
+      },
+      "skipLlm": true,
+      "dupOf": "mmxnq1ebx3"
+    },
+    {
       "id": "1rrrdz2etpe",
       "key": "url:jiqizhixin.com/articles/2026-12-24-3",
       "title": "跨维物理AI引擎抹平大模型性能代差，国产开源轻量模型比肩GPT-6 Astra",
@@ -1193,10 +1235,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 26.6,
+      "score": 26.7,
       "metrics": {
-        "points": 200,
-        "comments": 76
+        "points": 201,
+        "comments": 77
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
       "ai": {
@@ -1716,9 +1758,9 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 21.6,
+      "score": 27.9,
       "metrics": {
-        "stars": 1203
+        "stars": 1212
       },
       "ai": {
         "title": "adaptyteam/paywall-expert：Claude Code 技能",
@@ -1726,6 +1768,28 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-25T17:45:34.403Z"
+      },
+      "related": [
+        {
+          "id": "2erkdjugvij",
+          "sourceId": "github-trending",
+          "sourceName": "GitHub Trending",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "title": "sergebulaev/linkedin-skills",
+          "publishedAt": "2026-12-26T16:50:52.571Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "github-new",
+          "github-trending"
+        ],
+        "firstPublishedAt": "2026-12-24T01:17:11.000Z",
+        "metrics": {
+          "stars": 7061,
+          "starsToday": 214
+        }
       }
     },
     {
@@ -1969,7 +2033,7 @@
       ],
       "score": 30.6,
       "metrics": {
-        "upvotes": 224,
+        "upvotes": 231,
         "comments": 11
       },
       "ai": {
@@ -2054,9 +2118,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.7,
+      "score": 21.9,
       "metrics": {
-        "upvotes": 56,
+        "upvotes": 58,
         "comments": 3
       },
       "ai": {
@@ -2087,7 +2151,7 @@
       ],
       "score": 30.4,
       "metrics": {
-        "upvotes": 214,
+        "upvotes": 216,
         "comments": 7
       },
       "ai": {

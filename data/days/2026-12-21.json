@@ -753,7 +753,7 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 43,
+      "score": 51.4,
       "ai": {
         "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
         "category": "model",
@@ -768,17 +768,26 @@
           "url": "https://huggingface.co/tencent/Hy4.1-flash",
           "title": "tencent/Hy4.1-flash",
           "publishedAt": "2026-12-22T12:27:47.000Z"
+        },
+        {
+          "id": "i0shbdwt5y",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "publishedAt": "2026-12-26T09:48:43.000Z"
         }
       ],
       "story": {
-        "reports": 2,
+        "reports": 3,
         "sources": [
           "36kr-flash",
-          "hf-models"
+          "hf-models",
+          "the-decoder"
         ],
         "firstPublishedAt": "2026-12-21T11:27:56.000Z",
         "metrics": {
-          "likes": 360
+          "likes": 385
         }
       }
     },
@@ -1265,6 +1274,29 @@
       "category": "industry",
       "score": 18,
       "dupOf": "1b3d9hpbm36"
+    },
+    {
+      "id": "1polat2fwa0",
+      "key": "gh:pingdotgg/t3os",
+      "title": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "excerpt": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-21T09:14:37.000Z",
+      "firstSeenAt": "2026-12-26T16:50:46.685Z",
+      "day": "2026-12-21",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21.7,
+      "metrics": {
+        "stars": 1215
+      }
     },
     {
       "id": "182pbzf4lxf",
@@ -3400,9 +3432,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 21.4,
+      "score": 21.7,
       "metrics": {
-        "stars": 1160
+        "stars": 1216
       }
     },
     {
