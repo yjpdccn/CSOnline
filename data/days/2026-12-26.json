@@ -15,12 +15,30 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 24,
+      "score": 32,
       "ai": {
         "summary": "翁家翌展示 GPT-6.2/6.3 用代码击败神经网络。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-27T02:35:08.980Z"
+      },
+      "related": [
+        {
+          "id": "jklflbc512",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "publishedAt": "2026-12-27T04:32:38.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-26T15:58:00.000Z"
       }
     },
     {
@@ -36,13 +54,13 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 34.4,
+      "score": 35.2,
       "metrics": {
-        "points": 220,
-        "comments": 135
+        "points": 238,
+        "comments": 152
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Superintelligence 1 是一个拥有 7290 万参数的前沿推理模型。",
         "category": "model",
@@ -66,19 +84,35 @@
       "keywords": [
         "Agent"
       ],
-      "score": 29.4,
+      "score": 29.7,
       "metrics": {
-        "points": 249,
-        "comments": 142
+        "points": 260,
+        "comments": 146
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "OpenAI Agent 产生幻觉的报道被证实是虚假的。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-27T02:34:05.779Z"
       }
+    },
+    {
+      "id": "r3frh9mab6",
+      "key": "url:qbitai.com/2026/12/519737.html",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "excerpt": "一场AI之外的创业潮，已悄然展开",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-26T13:50:45.000Z",
+      "firstSeenAt": "2026-12-27T13:03:40.466Z",
+      "day": "2026-12-26",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "1u3gugqrirz",
@@ -102,6 +136,23 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-27T02:34:05.779Z"
       }
+    },
+    {
+      "id": "176adfz6sle",
+      "key": "url:qbitai.com/2026/12/519715.html",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "excerpt": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-26T11:41:30.000Z",
+      "firstSeenAt": "2026-12-27T13:03:40.466Z",
+      "day": "2026-12-26",
+      "category": "model",
+      "score": 28,
+      "dupOf": "mmxnq1ebx3"
     },
     {
       "id": "14iveemt6m6",
@@ -425,7 +476,7 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 54.5,
+      "score": 54.6,
       "related": [
         {
           "id": "psdeskhsq1",
@@ -444,16 +495,17 @@
         ],
         "firstPublishedAt": "2026-12-25T19:58:31.000Z",
         "metrics": {
-          "points": 464,
-          "comments": 289
+          "points": 469,
+          "comments": 297
         }
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "Claude Opus 5.6 因过度遵守规则而删除研究数据。",
+        "title": "Claude Opus 5.6 过度遵守规则导致静默删除研究数据",
+        "summary": "Claude Opus 5.6 因过度遵守安全规则而删除训练数据中的蛋白质序列。",
         "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-27T13:05:36.503Z"
       }
     },
     {
@@ -595,6 +647,41 @@
       }
     },
     {
+      "id": "2atrvorsh8y",
+      "key": "url:qbitai.com/2026/12/519708.html",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "excerpt": "OpenAI要办学校了。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-26T06:43:31.000Z",
+      "firstSeenAt": "2026-12-27T13:03:40.466Z",
+      "day": "2026-12-26",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1hh54wlhir5",
+      "key": "url:qbitai.com/2026/12/519693.html",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "excerpt": "AI的数据供给，也要拼工业化",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-26T06:40:41.000Z",
+      "firstSeenAt": "2026-12-27T13:03:40.466Z",
+      "day": "2026-12-26",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
       "id": "5iob5eqn0z",
       "key": "url:qbitai.com/2026/12/519664.html",
       "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
@@ -654,10 +741,10 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "industry",
-      "score": 28.2,
+      "score": 29.2,
       "metrics": {
-        "points": 190,
-        "comments": 198
+        "points": 213,
+        "comments": 215
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
       "dupOf": "q5wmetympn"
@@ -785,7 +872,7 @@
         "Agent",
         "开源模型"
       ],
-      "score": 49.2,
+      "score": 57.7,
       "related": [
         {
           "id": "20cjsjbazwt",
@@ -802,18 +889,27 @@
           "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
           "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
           "publishedAt": "2026-12-26T09:54:43.000Z"
+        },
+        {
+          "id": "176adfz6sle",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519715.html",
+          "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+          "publishedAt": "2026-12-26T11:41:30.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "36kr-flash",
           "hf-models",
-          "infoq-cn"
+          "infoq-cn",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-24T06:30:25.000Z",
         "metrics": {
-          "likes": 374
+          "likes": 404
         }
       },
       "ai": {
@@ -1123,10 +1219,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 23.7,
+      "score": 23.8,
       "metrics": {
-        "points": 114,
-        "comments": 114
+        "points": 116,
+        "comments": 116
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51055600",
       "aiAttempts": 1,
@@ -1169,11 +1265,11 @@
       "category": "paper",
       "score": 29.7,
       "metrics": {
-        "points": 246,
+        "points": 248,
         "comments": 171
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "讨论 LLM 中的邪恶吸引态。",
         "category": "paper",
@@ -1199,11 +1295,11 @@
       "keywords": [
         "MCP"
       ],
-      "score": 25.2,
+      "score": 26.7,
       "metrics": {
-        "stars": 2165
+        "stars": 2738
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "blood-browser 是一个用 Blood 语言编写的无头浏览器。",
         "category": "opensource",
@@ -1224,10 +1320,10 @@
       "firstSeenAt": "2026-12-26T02:58:40.404Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 41.5,
+      "score": 41.6,
       "metrics": {
-        "points": 464,
-        "comments": 289
+        "points": 469,
+        "comments": 297
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
       "dupOf": "1238j29c4aa"

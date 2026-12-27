@@ -234,7 +234,25 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "zxu3v225t0",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
+          "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+          "publishedAt": "2026-12-27T12:21:43.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-24T12:35:06.241Z"
+      }
     },
     {
       "id": "74t2h476jf",
@@ -288,7 +306,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 6186
+        "stars": 6537
       },
       "ai": {
         "title": "yetone/alma：AI Agent 框架及 GUI 客户端",
@@ -816,9 +834,9 @@
       "day": "2026-12-24",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 25.1,
+      "score": 26.4,
       "metrics": {
-        "stars": 2147
+        "stars": 2604
       },
       "aiAttempts": 1
     },
@@ -1192,9 +1210,9 @@
       "day": "2026-12-24",
       "category": "model",
       "categoryLocked": true,
-      "score": 27.2,
+      "score": 27.7,
       "metrics": {
-        "likes": 374
+        "likes": 404
       },
       "skipLlm": true,
       "dupOf": "mmxnq1ebx3"
@@ -1769,9 +1787,9 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 27.9,
+      "score": 35.8,
       "metrics": {
-        "stars": 1221
+        "stars": 1227
       },
       "ai": {
         "title": "adaptyteam/paywall-expert：Claude Code 技能",
@@ -1798,8 +1816,8 @@
         ],
         "firstPublishedAt": "2026-12-24T01:17:11.000Z",
         "metrics": {
-          "stars": 7325,
-          "starsToday": 214
+          "stars": 7610,
+          "starsToday": 679
         }
       }
     },
@@ -2044,7 +2062,7 @@
       ],
       "score": 30.6,
       "metrics": {
-        "upvotes": 232,
+        "upvotes": 233,
         "comments": 12
       },
       "ai": {
@@ -2209,6 +2227,26 @@
       "day": "2026-12-24",
       "category": "industry",
       "score": 15
+    },
+    {
+      "id": "yyoryyjtsi",
+      "key": "gh:zeeekh35k/deepseek-pojia",
+      "title": "zeeekh35k/deepseek-pojia",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "excerpt": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-23T22:15:33.000Z",
+      "firstSeenAt": "2026-12-27T13:03:40.466Z",
+      "day": "2026-12-24",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 18.6,
+      "metrics": {
+        "stars": 690
+      }
     },
     {
       "id": "19ybtahp0rh",
