@@ -17,7 +17,7 @@
       "category": "industry",
       "score": 25.1,
       "metrics": {
-        "points": 136,
+        "points": 137,
         "comments": 130
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
@@ -46,7 +46,8 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "mp2esyigvq",
@@ -62,7 +63,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "ayq5tdubzs",
@@ -118,7 +120,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "1g4h8o6topm",
@@ -138,7 +141,7 @@
       ],
       "score": 33.1,
       "metrics": {
-        "points": 359,
+        "points": 360,
         "comments": 224
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
@@ -285,7 +288,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 6043
+        "stars": 6186
       },
       "ai": {
         "title": "yetone/alma：AI Agent 框架及 GUI 客户端",
@@ -341,7 +344,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "gk8k4pjayw",
@@ -357,7 +361,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "1t8z9yr5pvm",
@@ -374,8 +379,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1278,
-        "comments": 751
+        "points": 1281,
+        "comments": 755
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
       "ai": {
@@ -433,7 +438,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "1m3kzk9e2ea",
@@ -531,7 +537,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "17hr763onro",
@@ -644,7 +651,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "123we5wsfqw",
@@ -676,7 +684,8 @@
       "firstSeenAt": "2026-12-24T17:41:52.326Z",
       "day": "2026-12-24",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "1vwajewz13d",
@@ -807,10 +816,11 @@
       "day": "2026-12-24",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 23.5,
+      "score": 25.1,
       "metrics": {
-        "stars": 1651
-      }
+        "stars": 2147
+      },
+      "aiAttempts": 1
     },
     {
       "id": "133908o9tv",
@@ -830,7 +840,8 @@
         "AI 编程",
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1
     },
     {
       "id": "1yeg6gx99hu",
@@ -1181,9 +1192,9 @@
       "day": "2026-12-24",
       "category": "model",
       "categoryLocked": true,
-      "score": 26.1,
+      "score": 27.2,
       "metrics": {
-        "likes": 306
+        "likes": 374
       },
       "skipLlm": true,
       "dupOf": "mmxnq1ebx3"
@@ -1760,7 +1771,7 @@
       ],
       "score": 27.9,
       "metrics": {
-        "stars": 1212
+        "stars": 1221
       },
       "ai": {
         "title": "adaptyteam/paywall-expert：Claude Code 技能",
@@ -1787,7 +1798,7 @@
         ],
         "firstPublishedAt": "2026-12-24T01:17:11.000Z",
         "metrics": {
-          "stars": 7061,
+          "stars": 7325,
           "starsToday": 214
         }
       }
@@ -2033,8 +2044,8 @@
       ],
       "score": 30.6,
       "metrics": {
-        "upvotes": 231,
-        "comments": 11
+        "upvotes": 232,
+        "comments": 12
       },
       "ai": {
         "title": "WebsiteBench：AI 代理人能否通过浏览器探索重建网站？",
@@ -2149,10 +2160,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 30.4,
+      "score": 30.5,
       "metrics": {
         "upvotes": 216,
-        "comments": 7
+        "comments": 9
       },
       "ai": {
         "title": "学习记住什么：长期 AI 代理人的专用记忆写入器",
@@ -2160,6 +2171,27 @@
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2026-12-25T03:04:45.074Z"
+      }
+    },
+    {
+      "id": "z2okbbbe8l",
+      "key": "arxiv:2612.36232",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "excerpt": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-27T02:33:30.117Z",
+      "day": "2026-12-24",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 21.4,
+      "metrics": {
+        "upvotes": 54,
+        "comments": 2
       }
     },
     {

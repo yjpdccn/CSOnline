@@ -753,7 +753,7 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 51.4,
+      "score": 51.9,
       "ai": {
         "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
         "category": "model",
@@ -787,7 +787,7 @@
         ],
         "firstPublishedAt": "2026-12-21T11:27:56.000Z",
         "metrics": {
-          "likes": 385
+          "likes": 420
         }
       }
     },
@@ -1293,9 +1293,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21.7,
+      "score": 22.3,
       "metrics": {
-        "stars": 1215
+        "stars": 1361
       }
     },
     {
@@ -1465,7 +1465,7 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 52,
+      "score": 60,
       "related": [
         {
           "id": "1wv2w2yg37k",
@@ -1474,6 +1474,14 @@
           "url": "https://github.com/MengTo/Skills",
           "title": "MengTo/Skills",
           "publishedAt": "2026-12-21T20:12:02.440Z"
+        },
+        {
+          "id": "1qjrt37svog",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/gwevans/skills",
+          "title": "gwevans/skills",
+          "publishedAt": "2026-12-22T23:08:52.000Z"
         },
         {
           "id": "3bg4gxsvfv",
@@ -1485,10 +1493,11 @@
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "qbitai",
-          "github-trending"
+          "github-trending",
+          "github-new"
         ],
         "firstPublishedAt": "2026-12-21T08:12:50.000Z",
         "metrics": {
@@ -3432,9 +3441,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 21.7,
+      "score": 21.8,
       "metrics": {
-        "stars": 1216
+        "stars": 1230
       }
     },
     {
