@@ -15,7 +15,14 @@
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
       "category": "model",
-      "score": 21
+      "score": 21,
+      "ai": {
+        "title": "GPT-6.2 Astra 在漫画比赛输给人类",
+        "summary": "GPT-6.2 Astra 在漫画比赛输给人类，AI 模型在原创性上有优势但缺乏简洁性。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "rgp2tnk298",
@@ -29,11 +36,11 @@
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
-      "category": "industry",
-      "score": 63.5,
+      "category": "model",
+      "score": 78.1,
       "metrics": {
-        "points": 171,
-        "comments": 200
+        "points": 183,
+        "comments": 216
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
       "alsoOn": [
@@ -51,20 +58,45 @@
           "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
           "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
           "publishedAt": "2026-12-27T18:35:03.000Z"
+        },
+        {
+          "id": "lelkltgkni",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-28",
+          "title": "突发！谷歌发出警告，禁止用Gemini破解密码系统",
+          "publishedAt": "2026-12-28T00:55:00.000Z"
+        },
+        {
+          "id": "2tly00gakm",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4131087253333762",
+          "title": "谷歌全面封杀Gemini破解密码，P=NP不让证了？",
+          "publishedAt": "2026-12-28T01:01:16.281Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 5,
         "sources": [
           "deepmind",
           "hackernews",
-          "the-decoder"
+          "the-decoder",
+          "jiqizhixin",
+          "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-27T14:50:31.000Z",
         "metrics": {
-          "points": 171,
-          "comments": 200
+          "points": 183,
+          "comments": 216
         }
+      },
+      "ai": {
+        "title": "Google DeepMind 为 Gemini 增加专用密码分析防护",
+        "summary": "Google DeepMind 为 Gemini 增加专用密码分析防护。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:10.668Z"
       }
     },
     {
@@ -80,8 +112,16 @@
       "publishedAt": "2026-12-27T14:19:17.000Z",
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
-      "category": "agent",
-      "score": 15
+      "category": "paper",
+      "score": 15,
+      "ai": {
+        "title": "无需修改训练数据即可植入后门",
+        "summary": "研究显示可通过微调提示词植入后门，无需触碰训练数据。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      },
+      "dupOf": "949qnsw57d"
     },
     {
       "id": "18jvlurlg6k",
@@ -96,12 +136,19 @@
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 33.8,
+      "score": 35.5,
       "metrics": {
-        "points": 362,
-        "comments": 289
+        "points": 431,
+        "comments": 339
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
+      "ai": {
+        "title": "Nvidia AI 芯片占全球 EUV 产能 6-9%，较 2023 年的 1…",
+        "summary": "Nvidia AI 芯片占全球 EUV 产能 6-9%，较 2023 年的 1% 大幅提升。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:10.668Z"
+      }
     },
     {
       "id": "12nnhtpkh6i",
@@ -123,15 +170,16 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 126978,
-        "starsToday": 1925
+        "stars": 128508,
+        "starsToday": 2228
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "Agent-Reach 让 AI Agent 能通过 CLI 无需 API 费用浏览全网。",
+        "title": "Agent-Reach：让 AI Agent 拥有全网视野",
+        "summary": "Agent-Reach 允许 AI Agent 通过 CLI 无需 API 费用读取全网内容。",
         "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T13:05:36.503Z"
+        "at": "2026-12-28T21:31:15.652Z"
       }
     },
     {
@@ -157,7 +205,7 @@
         "stars": 116379,
         "starsToday": 249
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "openai/whisper 是基于大规模弱监督的鲁棒语音识别模型。",
         "category": "opensource",
@@ -183,17 +231,18 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 20.3,
+      "score": 27.8,
       "metrics": {
-        "stars": 8139,
-        "starsToday": 230
+        "stars": 8633,
+        "starsToday": 680
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "NVIDIA/warp 是用于 GPU 加速模拟、机器学习和机器人的 Python 框架。",
+        "title": "NVIDIA Warp：GPU 加速模拟框架",
+        "summary": "NVIDIA Warp 是一个用于 GPU 加速模拟、机器学习和机器人的 Python 框架。",
         "category": "opensource",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T13:05:36.503Z"
+        "at": "2026-12-28T21:31:15.652Z"
       }
     },
     {
@@ -210,7 +259,24 @@
       "firstSeenAt": "2026-12-27T13:03:40.466Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "related": [
+        {
+          "id": "1w4517rn5ib",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2026-12-28-5",
+          "title": "2027 AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新小镇",
+          "publishedAt": "2026-12-28T03:25:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin"
+        ],
+        "firstPublishedAt": "2026-12-27T12:58:00.000Z"
+      }
     },
     {
       "id": "omr8pgfls8",
@@ -250,6 +316,68 @@
       "dupOf": "i7x7f95fs8"
     },
     {
+      "id": "14tp75oy8tk",
+      "key": "url:qbitai.com/2026/12/519851.html",
+      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+      "url": "https://www.qbitai.com/2026/12/519851.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-27T11:16:52.000Z",
+      "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1diahqz265h",
+      "key": "url:qbitai.com/2026/12/519825.html",
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+      "url": "https://www.qbitai.com/2026/12/519825.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-27T11:06:33.000Z",
+      "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "ire29byak8",
+      "key": "url:qbitai.com/2026/12/519838.html",
+      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+      "url": "https://www.qbitai.com/2026/12/519838.html",
+      "excerpt": "7款在研，1款上市，搭建肾病新药矩阵",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-27T11:05:09.000Z",
+      "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "nayvgqgw37",
+      "key": "url:qbitai.com/2026/12/519809.html",
+      "title": "刚刚，AI解决马桶水溅屁股难题",
+      "url": "https://www.qbitai.com/2026/12/519809.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-27T10:55:06.000Z",
+      "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "ykz6926rsd"
+    },
+    {
       "id": "8hrcjffaj2",
       "key": "url:the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -262,8 +390,16 @@
       "publishedAt": "2026-12-27T10:45:24.000Z",
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
-      "category": "industry",
-      "score": 15
+      "category": "model",
+      "score": 21,
+      "ai": {
+        "title": "OpenAI AI 解决千禧年难题更强版",
+        "summary": "OpenAI AI 在六天内证明 Birch 和 Swinnerton-Dyer 猜想，展现递归自我改进迹象。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      },
+      "dupOf": "1kdkt48ij0x"
     },
     {
       "id": "qodqbyfzky",
@@ -283,7 +419,14 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "腾讯 Hy World 3 将文本图像转为可编辑 3D 世界",
+        "summary": "腾讯 Hy World 3 将文本图像转为可编辑 3D 世界，在对比中击败竞争对手。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "1ledoavi3de",
@@ -302,7 +445,14 @@
       "keywords": [
         "语音"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Pangram AI 检测器可信度存疑",
+        "summary": "测试显示 Pangram AI 检测器误报率高，甚至将人工编辑文本判为 AI 生成。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "at19hsrjjc",
@@ -317,18 +467,19 @@
       "firstSeenAt": "2026-12-27T13:03:40.466Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 35.2,
+      "score": 35.4,
       "metrics": {
-        "points": 526,
-        "comments": 258
+        "points": 567,
+        "comments": 276
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
       "aiAttempts": 1,
       "ai": {
-        "summary": "日本年度词汇为“gyurareru”，指被 AI 取代工作。",
+        "title": "日本年度热词：因 AI 而失业",
+        "summary": "日本将“gyurareru”选为年度热词，指因 AI 导致失业。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T13:05:36.503Z"
+        "at": "2026-12-28T21:31:15.652Z"
       }
     },
     {
@@ -364,7 +515,25 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "nayvgqgw37",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/519809.html",
+          "title": "刚刚，AI解决马桶水溅屁股难题",
+          "publishedAt": "2026-12-27T10:55:06.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-27T08:40:46.000Z"
+      }
     },
     {
       "id": "6t4mqye7bc",
@@ -734,12 +903,19 @@
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 24.2,
+      "score": 24.6,
       "metrics": {
-        "points": 143,
-        "comments": 70
+        "points": 147,
+        "comments": 80
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51070459"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
+      "ai": {
+        "title": "Intel GPU D270：软件支持 AI 模型演进",
+        "summary": "Intel 宣布 GPU D270 的软件已准备好支持不断演进的 AI 模型。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:15.652Z"
+      }
     },
     {
       "id": "nyoe83x9g8",
@@ -762,7 +938,14 @@
         "points": 110,
         "comments": 10
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51070392"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070392",
+      "ai": {
+        "title": "WorldFlow：大规模文本转视频生成",
+        "summary": "WorldFlow 在表示空间中实现大规模文本转视频生成。",
+        "category": "multimodal",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "ndda18ypm4",
@@ -1122,16 +1305,18 @@
       "score": 24,
       "metrics": {
         "points": 136,
-        "comments": 73
+        "comments": 76
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
       "aiAttempts": 1,
       "ai": {
-        "summary": "美国拟立法要求下载特定 AI 模型需进行身份验证。",
+        "title": "美国拟要求下载 AI 模型需身份验证",
+        "summary": "美国拟通过法案，要求下载特定 AI 模型时进行身份验证。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T13:05:36.503Z"
-      }
+        "at": "2026-12-28T21:31:15.652Z"
+      },
+      "dupOf": "949qnsw57d"
     },
     {
       "id": "v15jie3gwo",
@@ -1221,7 +1406,7 @@
       "firstSeenAt": "2026-12-27T02:33:30.117Z",
       "day": "2026-12-27",
       "category": "paper",
-      "score": 42.4,
+      "score": 42.5,
       "related": [
         {
           "id": "1bfh1t875gv",
@@ -1240,8 +1425,8 @@
         ],
         "firstPublishedAt": "2026-12-26T06:21:09.000Z",
         "metrics": {
-          "points": 216,
-          "comments": 229
+          "points": 218,
+          "comments": 232
         }
       },
       "aiAttempts": 2,
@@ -1266,10 +1451,10 @@
       "firstSeenAt": "2026-12-27T02:33:30.117Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 30.5,
+      "score": 30.9,
       "metrics": {
-        "points": 217,
-        "comments": 356
+        "points": 230,
+        "comments": 381
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
       "aiAttempts": 2,
@@ -1356,10 +1541,10 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 27.8,
+      "score": 30,
       "metrics": {
-        "stars": 8152,
-        "starsToday": 679
+        "stars": 8845,
+        "starsToday": 911
       },
       "dupOf": "nn60r7k40w"
     },
@@ -1383,8 +1568,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 87324,
-        "starsToday": 963
+        "stars": 88206,
+        "starsToday": 1076
       },
       "aiAttempts": 2,
       "ai": {
@@ -1409,8 +1594,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1171,
-        "comments": 465
+        "points": 1196,
+        "comments": 474
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
       "aiAttempts": 2,

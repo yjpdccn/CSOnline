@@ -54,10 +54,10 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 35.5,
+      "score": 35.7,
       "metrics": {
-        "points": 247,
-        "comments": 159
+        "points": 251,
+        "comments": 160
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
       "aiAttempts": 2,
@@ -86,7 +86,7 @@
       ],
       "score": 30.2,
       "metrics": {
-        "points": 275,
+        "points": 278,
         "comments": 147
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
@@ -127,14 +127,15 @@
       "publishedAt": "2026-12-26T13:36:24.000Z",
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
-      "category": "paper",
+      "category": "industry",
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "研究警告不要过度追问 ChatGPT 等机器人的医疗建议。",
-        "category": "paper",
+        "title": "不要过度依赖 ChatGPT 等医疗建议",
+        "summary": "研究警告不要过度依赖聊天机器人提供医疗建议，患者反驳时模型易退缩。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-28T21:31:31.304Z"
       }
     },
     {
@@ -167,14 +168,15 @@
       "publishedAt": "2026-12-26T11:32:50.000Z",
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
-      "category": "paper",
+      "category": "industry",
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "研究指出 AI 生成了大量虚假引用，且同行评审未能发现。",
-        "category": "paper",
+        "title": "AI 生成虚假引用，同行评审漏检近半",
+        "summary": "研究显示 AI 生成大量虚假引用，同行评审漏检近半。",
+        "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-28T21:31:31.304Z"
       }
     },
     {
@@ -529,10 +531,11 @@
       "score": 21,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Mistral 5 Nano 在 Vibe 更新后编码能力提升。",
+        "title": "Mistral 5 Nano 在编码测试中提升 11 分",
+        "summary": "Vibe 更新后 Mistral 5 Nano 在编码测试中得分提升。",
         "category": "model",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-28T21:31:31.304Z"
       }
     },
     {
@@ -578,7 +581,14 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "AI Agent 无源码克隆开源软件",
+        "summary": "AI 模型在无源码情况下成功克隆开源软件，成本各异。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "1qkbf5altnj",
@@ -597,10 +607,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "研究显示从 Qwen 模型中移除 97% 的神经元后推理核心仍保留。",
+        "title": "阿里巴巴 Qwen 模型 97% 神经元移除后推理核心仍存",
+        "summary": "研究移除 Qwen 97% 神经元后，模型推理核心仍保持功能。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-28T21:31:31.304Z"
       }
     },
     {
@@ -660,7 +671,25 @@
       "firstSeenAt": "2026-12-27T13:03:40.466Z",
       "day": "2026-12-26",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "1yjzfjtyp5i",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4128509677922056",
+          "title": "OpenAI要办学校了，年薪270万招六边形校长",
+          "publishedAt": "2026-12-28T04:49:24.028Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-26T06:43:31.000Z"
+      }
     },
     {
       "id": "1hh54wlhir5",
@@ -741,10 +770,10 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "industry",
-      "score": 29.4,
+      "score": 29.5,
       "metrics": {
-        "points": 216,
-        "comments": 229
+        "points": 218,
+        "comments": 232
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
       "dupOf": "q5wmetympn"
@@ -828,9 +857,16 @@
       "publishedAt": "2026-12-26T05:10:47.000Z",
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
-      "category": "industry",
-      "score": 14,
-      "aiAttempts": 1
+      "category": "model",
+      "score": 20,
+      "aiAttempts": 1,
+      "ai": {
+        "title": "Anthropic 5.6 模型过于死板",
+        "summary": "Anthropic 5.6 模型过于关注规则和护栏，影响内部生产力。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "38lbfy0jj3",
@@ -872,7 +908,7 @@
         "Agent",
         "开源模型"
       ],
-      "score": 58.3,
+      "score": 58.8,
       "related": [
         {
           "id": "20cjsjbazwt",
@@ -909,7 +945,7 @@
         ],
         "firstPublishedAt": "2026-12-24T06:30:25.000Z",
         "metrics": {
-          "likes": 452
+          "likes": 493
         }
       },
       "ai": {
@@ -1214,7 +1250,7 @@
       "publishedAt": "2026-12-26T00:25:10.000Z",
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
-      "category": "paper",
+      "category": "agent",
       "keywords": [
         "Agent",
         "AI 编程"
@@ -1227,10 +1263,11 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=51055600",
       "aiAttempts": 1,
       "ai": {
-        "summary": "文章认为 Bash 是编码 Agent 所需的唯一工具。",
-        "category": "paper",
+        "title": "Bash 是编码 Agent 唯一需要的工具",
+        "summary": "文章探讨为何 Bash 是编码 Agent 的核心工具。",
+        "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-27T02:34:05.779Z"
+        "at": "2026-12-28T21:31:31.304Z"
       }
     },
     {
@@ -1248,7 +1285,14 @@
       "day": "2026-12-26",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "2026 年 AI 研究者出现节奏性退出",
+        "summary": "AI 研究者因发展速度过快而出现节奏性退出，推动监管。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-28T21:31:31.304Z"
+      }
     },
     {
       "id": "jt35ybav4s",
@@ -1297,7 +1341,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 3374
+        "stars": 4192
       },
       "aiAttempts": 2,
       "ai": {

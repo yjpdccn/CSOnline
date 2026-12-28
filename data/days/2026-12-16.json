@@ -3179,34 +3179,12 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "model",
-      "score": 48.5,
+      "score": 40.5,
       "metrics": {
         "points": 614,
         "comments": 184
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=50911482",
-      "related": [
-        {
-          "id": "2dqso2bohy9",
-          "sourceId": "deepmind",
-          "sourceName": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "publishedAt": "2026-12-15T09:55:26.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "hackernews",
-          "deepmind"
-        ],
-        "firstPublishedAt": "2026-12-15T09:55:26.000Z",
-        "metrics": {
-          "points": 614,
-          "comments": 184
-        }
-      },
       "aiAttempts": 2,
       "ai": {
         "summary": "Gemini Decision 2 评测结果。",
@@ -3780,16 +3758,8 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-16",
       "category": "model",
-      "score": 60,
+      "score": 52,
       "related": [
-        {
-          "id": "d7mh4lv9cd",
-          "sourceId": "the-decoder",
-          "sourceName": "The Decoder",
-          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-          "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-          "publishedAt": "2026-12-14T18:52:49.000Z"
-        },
         {
           "id": "vqwr3cd1tk",
           "sourceId": "deepmind",
@@ -3808,14 +3778,13 @@
         }
       ],
       "story": {
-        "reports": 4,
+        "reports": 3,
         "sources": [
           "google-ai",
-          "the-decoder",
           "deepmind",
           "jiqizhixin"
         ],
-        "firstPublishedAt": "2026-12-14T18:52:49.000Z"
+        "firstPublishedAt": "2026-12-15T17:30:00.000Z"
       },
       "ai": {
         "title": "Gemini 4 助力科学家加速研究",
