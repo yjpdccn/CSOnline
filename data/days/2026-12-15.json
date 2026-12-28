@@ -571,7 +571,7 @@
       "day": "2026-12-15",
       "category": "industry",
       "score": 18,
-      "dupOf": "20cbn4w7qoq"
+      "dupOf": "1cq7ddzfyty"
     },
     {
       "id": "vrvwuhpzpt",
@@ -1664,29 +1664,7 @@
       "firstSeenAt": "2026-12-16T05:00:53.489Z",
       "day": "2026-12-15",
       "category": "model",
-      "score": 47.8,
-      "related": [
-        {
-          "id": "u3bcao4uk",
-          "sourceId": "hf-papers",
-          "sourceName": "HF 每日论文",
-          "url": "https://huggingface.co/papers/2612.18627",
-          "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-          "publishedAt": "2026-12-14T00:00:00.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "qbitai",
-          "hf-papers"
-        ],
-        "firstPublishedAt": "2026-12-14T00:00:00.000Z",
-        "metrics": {
-          "upvotes": 57,
-          "comments": 2
-        }
-      }
+      "score": 28
     },
     {
       "id": "27r3t9x993i",
@@ -2515,7 +2493,7 @@
       "day": "2026-12-15",
       "category": "model",
       "score": 24,
-      "dupOf": "20cbn4w7qoq"
+      "dupOf": "1cq7ddzfyty"
     },
     {
       "id": "x3ltuoy9yd",
@@ -2642,7 +2620,31 @@
         "视频生成"
       ],
       "score": 18,
-      "dupOf": "20cbn4w7qoq"
+      "related": [
+        {
+          "id": "259f095mj8c",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4112906624321026",
+          "title": "GPT-6.3「看笔杆猜字」全网玩疯，实测后我不敢随便录视频了",
+          "publishedAt": "2026-12-15T03:16:08.368Z"
+        },
+        {
+          "id": "e7t3ejb6ii",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4113315275396997",
+          "title": "别再震惊瘫坐了，GPT6.3已经能替我每月省下3000块了",
+          "publishedAt": "2026-12-15T12:02:41.349Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-15T02:31:59.010Z"
+      }
     },
     {
       "id": "d70r84swfl",

@@ -2,6 +2,108 @@
   "day": "2026-12-27",
   "items": [
     {
+      "id": "va00ydlwnl",
+      "key": "url:the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "excerpt": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, thoug…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-27T15:09:44.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "model",
+      "score": 21
+    },
+    {
+      "id": "rgp2tnk298",
+      "key": "url:deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "lang": "en",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 63.5,
+      "metrics": {
+        "points": 171,
+        "comments": 200
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51074534"
+        }
+      ],
+      "related": [
+        {
+          "id": "jrwr4cc51o",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "publishedAt": "2026-12-27T18:35:03.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "deepmind",
+          "hackernews",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-27T14:50:31.000Z",
+        "metrics": {
+          "points": 171,
+          "comments": 200
+        }
+      }
+    },
+    {
+      "id": "1tsmtvf6v2q",
+      "key": "url:the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "excerpt": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-27T14:19:17.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "agent",
+      "score": 15
+    },
+    {
+      "id": "18jvlurlg6k",
+      "key": "url:epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 33.8,
+      "metrics": {
+        "points": 362,
+        "comments": 289
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51073598"
+    },
+    {
       "id": "12nnhtpkh6i",
       "key": "gh:panniantong/agent-reach",
       "title": "Panniantong/Agent-Reach",
@@ -21,7 +123,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 125858,
+        "stars": 126978,
         "starsToday": 1925
       },
       "aiAttempts": 1,
@@ -52,7 +154,7 @@
       ],
       "score": 20.8,
       "metrics": {
-        "stars": 115932,
+        "stars": 116379,
         "starsToday": 249
       },
       "aiAttempts": 1,
@@ -81,10 +183,10 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 19.7,
+      "score": 20.3,
       "metrics": {
-        "stars": 7797,
-        "starsToday": 208
+        "stars": 8139,
+        "starsToday": 230
       },
       "aiAttempts": 1,
       "ai": {
@@ -148,6 +250,61 @@
       "dupOf": "i7x7f95fs8"
     },
     {
+      "id": "8hrcjffaj2",
+      "key": "url:the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement,…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-27T10:45:24.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "qodqbyfzky",
+      "key": "url:the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "excerpt": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's ow…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-27T09:54:10.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "multimodal",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 15
+    },
+    {
+      "id": "1ledoavi3de",
+      "key": "url:the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outl…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2026-12-27T09:50:42.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "keywords": [
+        "语音"
+      ],
+      "score": 15
+    },
+    {
       "id": "at19hsrjjc",
       "key": "url:nippon.com/en/articles/-/58275",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -160,10 +317,10 @@
       "firstSeenAt": "2026-12-27T13:03:40.466Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 26.4,
+      "score": 35.2,
       "metrics": {
-        "points": 172,
-        "comments": 116
+        "points": 526,
+        "comments": 258
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
       "aiAttempts": 1,
@@ -258,7 +415,25 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 28
+      "score": 36,
+      "related": [
+        {
+          "id": "4tstxp4xjc",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4130130948417287",
+          "title": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "publishedAt": "2026-12-28T01:52:23.659Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-27T07:59:00.000Z"
+      }
     },
     {
       "id": "237hrmyufd0",
@@ -341,7 +516,25 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 24
+      "score": 32,
+      "related": [
+        {
+          "id": "1mzuldthl1a",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4129979734156803",
+          "title": "通用杀死具身？看看Pi创始人怎么说",
+          "publishedAt": "2026-12-28T02:06:49.220Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-27T07:01:00.000Z"
+      }
     },
     {
       "id": "9tr1to7g9c",
@@ -529,6 +722,49 @@
       "score": 18
     },
     {
+      "id": "1n9baqilkih",
+      "key": "url:intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "industry",
+      "score": 24.2,
+      "metrics": {
+        "points": 143,
+        "comments": 70
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070459"
+    },
+    {
+      "id": "nyoe83x9g8",
+      "key": "url:tianxingwu.github.io/pages/WorldFlow",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-27T04:36:46.000Z",
+      "firstSeenAt": "2026-12-28T02:52:25.689Z",
+      "day": "2026-12-27",
+      "category": "multimodal",
+      "keywords": [
+        "视频生成"
+      ],
+      "score": 20.6,
+      "metrics": {
+        "points": 110,
+        "comments": 10
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070392"
+    },
+    {
       "id": "ndda18ypm4",
       "key": "url:qbitai.com/2026/12/519794.html",
       "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
@@ -663,10 +899,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 19.4,
+      "score": 19.5,
       "metrics": {
-        "stars": 9436,
-        "starsToday": 196
+        "stars": 9570,
+        "starsToday": 200
       },
       "aiAttempts": 2,
       "ai": {
@@ -883,10 +1119,10 @@
       "firstSeenAt": "2026-12-27T13:03:40.466Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 23.4,
+      "score": 24,
       "metrics": {
-        "points": 128,
-        "comments": 67
+        "points": 136,
+        "comments": 73
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
       "aiAttempts": 1,
@@ -959,9 +1195,9 @@
       "day": "2026-12-27",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 25.2,
+      "score": 26.4,
       "metrics": {
-        "stars": 2157
+        "stars": 2614
       },
       "aiAttempts": 2,
       "ai": {
@@ -985,7 +1221,7 @@
       "firstSeenAt": "2026-12-27T02:33:30.117Z",
       "day": "2026-12-27",
       "category": "paper",
-      "score": 42.2,
+      "score": 42.4,
       "related": [
         {
           "id": "1bfh1t875gv",
@@ -1004,8 +1240,8 @@
         ],
         "firstPublishedAt": "2026-12-26T06:21:09.000Z",
         "metrics": {
-          "points": 213,
-          "comments": 215
+          "points": 216,
+          "comments": 229
         }
       },
       "aiAttempts": 2,
@@ -1030,10 +1266,10 @@
       "firstSeenAt": "2026-12-27T02:33:30.117Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 29.3,
+      "score": 30.5,
       "metrics": {
-        "points": 195,
-        "comments": 288
+        "points": 217,
+        "comments": 356
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
       "aiAttempts": 2,
@@ -1122,7 +1358,7 @@
       ],
       "score": 27.8,
       "metrics": {
-        "stars": 7610,
+        "stars": 8152,
         "starsToday": 679
       },
       "dupOf": "nn60r7k40w"
@@ -1147,8 +1383,8 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 86773,
-        "starsToday": 962
+        "stars": 87324,
+        "starsToday": 963
       },
       "aiAttempts": 2,
       "ai": {
@@ -1173,8 +1409,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1083,
-        "comments": 425
+        "points": 1171,
+        "comments": 465
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
       "aiAttempts": 2,

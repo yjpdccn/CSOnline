@@ -753,7 +753,7 @@
       "firstSeenAt": "2026-12-21T20:11:57.334Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 52,
+      "score": 52.7,
       "ai": {
         "summary": "腾讯混元Hy4.1 flash开放公测，成本降低且性能提升。",
         "category": "model",
@@ -787,7 +787,7 @@
         ],
         "firstPublishedAt": "2026-12-21T11:27:56.000Z",
         "metrics": {
-          "likes": 431
+          "likes": 479
         }
       }
     },
@@ -1293,9 +1293,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23,
+      "score": 23.5,
       "metrics": {
-        "stars": 1520
+        "stars": 1640
       }
     },
     {
@@ -2907,45 +2907,8 @@
       "firstSeenAt": "2026-12-22T03:55:41.828Z",
       "day": "2026-12-21",
       "category": "model",
-      "score": 86,
+      "score": 60,
       "related": [
-        {
-          "id": "54n0isj4nz",
-          "sourceId": "simonw",
-          "sourceName": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "publishedAt": "2026-12-13T22:16:51.000Z"
-        },
-        {
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50899404"
-        },
-        {
-          "id": "1cq7ddzfyty",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4112814259312518",
-          "title": "当 GPT-6.3 开始做视频，Seedance怎么办？",
-          "publishedAt": "2026-12-15T02:31:59.010Z"
-        },
-        {
-          "id": "259f095mj8c",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4112906624321026",
-          "title": "GPT-6.3「看笔杆猜字」全网玩疯，实测后我不敢随便录视频了",
-          "publishedAt": "2026-12-15T03:16:08.368Z"
-        },
-        {
-          "id": "e7t3ejb6ii",
-          "sourceId": "36kr-ai",
-          "sourceName": "36氪 AI",
-          "url": "https://36kr.com/p/4113315275396997",
-          "title": "别再震惊瘫坐了，GPT6.3已经能替我每月省下3000块了",
-          "publishedAt": "2026-12-15T12:02:41.349Z"
-        },
         {
           "id": "gvj5lyayhl",
           "sourceId": "36kr-ai",
@@ -3100,11 +3063,9 @@
         }
       ],
       "story": {
-        "reports": 25,
+        "reports": 20,
         "sources": [
           "openai",
-          "simonw",
-          "hackernews",
           "36kr-ai",
           "leiphone",
           "the-decoder",
@@ -3113,11 +3074,7 @@
           "qbitai",
           "36kr-flash"
         ],
-        "firstPublishedAt": "2026-12-13T22:16:51.000Z",
-        "metrics": {
-          "points": 944,
-          "comments": 456
-        }
+        "firstPublishedAt": "2026-12-15T12:07:52.173Z"
       },
       "ai": {
         "title": "GPT-6.3 帮助 Hebbia 快速获取答案",
