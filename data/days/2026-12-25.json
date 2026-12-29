@@ -41,9 +41,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18.5,
+      "score": 20.2,
       "metrics": {
-        "stars": 680
+        "stars": 938
       }
     },
     {
@@ -1940,7 +1940,7 @@
       ],
       "score": 30.4,
       "metrics": {
-        "upvotes": 241,
+        "upvotes": 252,
         "comments": 8
       },
       "ai": {
@@ -1997,9 +1997,9 @@
       "day": "2026-12-25",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.1,
+      "score": 24.5,
       "metrics": {
-        "upvotes": 81,
+        "upvotes": 85,
         "comments": 2
       },
       "ai": {
@@ -2030,7 +2030,7 @@
       ],
       "score": 30.6,
       "metrics": {
-        "upvotes": 193,
+        "upvotes": 200,
         "comments": 11
       },
       "aiAttempts": 1
@@ -2053,12 +2053,33 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.3,
+      "score": 23.7,
       "metrics": {
-        "upvotes": 71,
+        "upvotes": 75,
         "comments": 3
       },
       "aiAttempts": 1
+    },
+    {
+      "id": "9zgpi93x43",
+      "key": "arxiv:2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "excerpt": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Ga…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "firstSeenAt": "2026-12-29T18:46:07.574Z",
+      "day": "2026-12-25",
+      "category": "paper",
+      "categoryLocked": true,
+      "score": 21,
+      "metrics": {
+        "upvotes": 50,
+        "comments": 2
+      }
     },
     {
       "id": "7kw7omymen",

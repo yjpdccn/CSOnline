@@ -243,10 +243,10 @@
       "keywords": [
         "MCP"
       ],
-      "score": 25.9,
+      "score": 26.6,
       "metrics": {
-        "points": 202,
-        "comments": 45
+        "points": 221,
+        "comments": 48
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086720",
       "ai": {
@@ -270,10 +270,10 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "agent",
-      "score": 33.1,
+      "score": 33.3,
       "metrics": {
-        "points": 385,
-        "comments": 176
+        "points": 394,
+        "comments": 181
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
       "ai": {
@@ -299,8 +299,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1915,
-        "comments": 554
+        "points": 2029,
+        "comments": 588
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
       "ai": {
@@ -455,6 +455,22 @@
       "sourceGroup": "media-zh",
       "publishedAt": "2026-12-28T11:55:35.715Z",
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "ehny5jjtzr",
+      "key": "url:qbitai.com/2026/12/519965.html",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "excerpt": "在慢行业里做确定的事",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T11:49:55.000Z",
+      "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-28",
       "category": "industry",
       "score": 18
@@ -737,6 +753,21 @@
       }
     },
     {
+      "id": "2g8uvp33j6l",
+      "key": "url:qbitai.com/2026/12/519961.html",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T09:56:53.000Z",
+      "firstSeenAt": "2026-12-29T18:46:07.574Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "score": 22
+    },
+    {
       "id": "27lp8rb2ctj",
       "key": "url:36kr.com/p/4131608779695877",
       "title": "大学新生面对的最难问题：4年后，我的专业还能找到工作吗？",
@@ -828,6 +859,22 @@
       "sourceGroup": "media-zh",
       "publishedAt": "2026-12-28T09:03:54.232Z",
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2dpq7ql2imu",
+      "key": "url:qbitai.com/2026/12/519952.html",
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "url": "https://www.qbitai.com/2026/12/519952.html",
+      "excerpt": "工业仿真迎来Scaling新维度",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T09:03:02.000Z",
+      "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-28",
       "category": "industry",
       "score": 18
@@ -1268,7 +1315,7 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "model",
-      "score": 73.5,
+      "score": 74,
       "related": [
         {
           "id": "h9qnjr1y5h",
@@ -1309,21 +1356,43 @@
           "url": "https://news.ycombinator.com/item?id=51093851",
           "title": "检查 Claude 恶意软件是否在设备上运行",
           "publishedAt": "2026-12-28T20:36:56.000Z"
+        },
+        {
+          "id": "1qgstq9wguk",
+          "sourceId": "verge-ai",
+          "sourceName": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "publishedAt": "2026-12-29T11:11:29.000Z"
+        },
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51101985"
+        },
+        {
+          "id": "1s0vy9fptdy",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "publishedAt": "2026-12-29T14:02:07.000Z"
         }
       ],
       "story": {
-        "reports": 6,
+        "reports": 9,
         "sources": [
           "36kr-ai",
           "hackernews",
           "the-decoder",
           "techcrunch-ai",
-          "qbitai"
+          "qbitai",
+          "verge-ai"
         ],
         "firstPublishedAt": "2026-12-26T23:38:35.000Z",
         "metrics": {
-          "points": 789,
-          "comments": 283
+          "points": 1109,
+          "comments": 373
         }
       },
       "ai": {
@@ -1591,10 +1660,10 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "industry",
-      "score": 31,
+      "score": 31.3,
       "metrics": {
-        "points": 335,
-        "comments": 107
+        "points": 343,
+        "comments": 114
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
       "ai": {
@@ -1620,8 +1689,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 2966,
-        "comments": 779
+        "points": 3052,
+        "comments": 807
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
       "ai": {
@@ -2003,7 +2072,7 @@
       "category": "industry",
       "score": 22.9,
       "metrics": {
-        "points": 159,
+        "points": 160,
         "comments": 9
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
@@ -2251,10 +2320,10 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "industry",
-      "score": 27.3,
+      "score": 27.5,
       "metrics": {
-        "points": 182,
-        "comments": 153
+        "points": 186,
+        "comments": 156
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
       "ai": {
@@ -2399,9 +2468,9 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "agent",
-      "score": 22.4,
+      "score": 22.5,
       "metrics": {
-        "points": 155,
+        "points": 156,
         "comments": 4
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
@@ -2428,9 +2497,9 @@
       "day": "2026-12-28",
       "category": "paper",
       "categoryLocked": true,
-      "score": 24.7,
+      "score": 25.4,
       "metrics": {
-        "upvotes": 87,
+        "upvotes": 96,
         "comments": 3
       },
       "ai": {
@@ -2456,9 +2525,9 @@
       "day": "2026-12-28",
       "category": "paper",
       "categoryLocked": true,
-      "score": 21.6,
+      "score": 22.1,
       "metrics": {
-        "upvotes": 55,
+        "upvotes": 60,
         "comments": 2
       },
       "ai": {
@@ -2484,8 +2553,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 602,
-        "comments": 427
+        "points": 625,
+        "comments": 444
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
       "related": [
@@ -2505,8 +2574,8 @@
         ],
         "firstPublishedAt": "2026-12-27T23:05:55.000Z",
         "metrics": {
-          "points": 602,
-          "comments": 427
+          "points": 625,
+          "comments": 444
         }
       },
       "ai": {
@@ -2559,6 +2628,33 @@
       }
     },
     {
+      "id": "1q37xfd2nhl",
+      "key": "gh:eddizege/nobody",
+      "title": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "excerpt": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-27T20:51:38.000Z",
+      "firstSeenAt": "2026-12-29T18:46:07.574Z",
+      "day": "2026-12-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 19.9,
+      "metrics": {
+        "stars": 888
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "EddizEge/nobody 是一个无需图片文件的实时交互式 3D 网页项目。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-29T18:46:39.848Z"
+      }
+    },
+    {
       "id": "1g0teubl13c",
       "key": "url:techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -2597,7 +2693,7 @@
       "category": "industry",
       "score": 29.3,
       "metrics": {
-        "points": 236,
+        "points": 237,
         "comments": 166
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51077249",

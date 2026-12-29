@@ -138,8 +138,8 @@
       "category": "industry",
       "score": 35.6,
       "metrics": {
-        "points": 434,
-        "comments": 341
+        "points": 435,
+        "comments": 344
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
       "ai": {
@@ -170,7 +170,7 @@
       ],
       "score": 30,
       "metrics": {
-        "stars": 128956,
+        "stars": 130012,
         "starsToday": 2232
       },
       "aiAttempts": 1,
@@ -469,8 +469,8 @@
       "category": "industry",
       "score": 35.4,
       "metrics": {
-        "points": 568,
-        "comments": 276
+        "points": 571,
+        "comments": 279
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
       "aiAttempts": 1,
@@ -903,10 +903,10 @@
       "firstSeenAt": "2026-12-28T02:52:25.689Z",
       "day": "2026-12-27",
       "category": "industry",
-      "score": 24.7,
+      "score": 24.8,
       "metrics": {
-        "points": 149,
-        "comments": 81
+        "points": 150,
+        "comments": 82
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
       "ai": {
@@ -1353,13 +1353,20 @@
       "publishedAt": "2026-12-26T19:49:28.000Z",
       "firstSeenAt": "2026-12-29T04:39:16.490Z",
       "day": "2026-12-27",
-      "category": "industry",
+      "category": "paper",
       "score": 26,
       "metrics": {
         "points": 132,
         "comments": 218
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51065739"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51065739",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "生物学不会像数学那样轻易被 AI 彻底攻克。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-29T18:46:39.848Z"
+      }
     },
     {
       "id": "k6uyqx9r0c",
@@ -1400,9 +1407,9 @@
       "day": "2026-12-27",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 27,
+      "score": 28,
       "metrics": {
-        "stars": 2845
+        "stars": 3425
       },
       "aiAttempts": 2,
       "ai": {
