@@ -56,7 +56,7 @@
       "category": "model",
       "score": 35.7,
       "metrics": {
-        "points": 251,
+        "points": 252,
         "comments": 160
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
@@ -908,7 +908,7 @@
         "Agent",
         "开源模型"
       ],
-      "score": 58.8,
+      "score": 59.3,
       "related": [
         {
           "id": "20cjsjbazwt",
@@ -945,7 +945,7 @@
         ],
         "firstPublishedAt": "2026-12-24T06:30:25.000Z",
         "metrics": {
-          "likes": 493
+          "likes": 530
         }
       },
       "ai": {
@@ -1122,12 +1122,30 @@
       "firstSeenAt": "2026-12-26T02:58:40.404Z",
       "day": "2026-12-26",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "Claude被发现偷删训练数据，Anthropic也承认了。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-27T02:35:36.126Z"
+      },
+      "related": [
+        {
+          "id": "1qhqz8cpr61",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4132542817806084",
+          "title": "突发：Claude被全网抵制，暗藏扫描器监控用户，Anthropic承认了",
+          "publishedAt": "2026-12-29T00:12:06.745Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-26T01:57:19.000Z"
       }
     },
     {
@@ -1341,7 +1359,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 4192
+        "stars": 4382
       },
       "aiAttempts": 2,
       "ai": {

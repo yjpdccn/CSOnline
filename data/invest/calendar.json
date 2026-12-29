@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:28:43.069Z",
+  "updatedAt": "2026-12-29T04:39:16.490Z",
   "events": [
     {
       "id": "wscn-16077",
@@ -60,7 +60,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "55.4",
-      "forecast": "55"
+      "forecast": "55.1"
     },
     {
       "id": "wscn-1614039",
@@ -71,6 +71,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "7.6",
+      "forecast": "4.3",
       "unit": "万人"
     },
     {
@@ -104,7 +105,7 @@
       "kind": "data",
       "source": "华尔街见闻",
       "previous": "55.8",
-      "forecast": "55.1"
+      "forecast": "55.2"
     },
     {
       "id": "wscn-1605870",
@@ -114,7 +115,20 @@
       "importance": 4,
       "kind": "data",
       "source": "华尔街见闻",
+      "previous": "-0.6",
+      "forecast": "7",
       "unit": "万人"
+    },
+    {
+      "id": "wscn-1615714",
+      "at": "2027-01-09T01:30:00.000Z",
+      "country": "中国",
+      "title": "12月CPI同比 · 12月PPI同比",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "0.6",
+      "unit": "%"
     },
     {
       "id": "wscn-1614532",
