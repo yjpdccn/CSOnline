@@ -86,9 +86,9 @@
         "视频生成",
         "开源模型"
       ],
-      "score": 18.6,
+      "score": 19.1,
       "metrics": {
-        "stars": 688
+        "stars": 761
       },
       "ai": {
         "title": "SandAI-org/MAGI-2：开源音视频生成模型",
@@ -274,10 +274,10 @@
       "keywords": [
         "MCP"
       ],
-      "score": 26.7,
+      "score": 27,
       "metrics": {
-        "points": 225,
-        "comments": 49
+        "points": 232,
+        "comments": 51
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086720",
       "ai": {
@@ -301,10 +301,10 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "agent",
-      "score": 33.4,
+      "score": 33.5,
       "metrics": {
-        "points": 398,
-        "comments": 181
+        "points": 401,
+        "comments": 182
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
       "ai": {
@@ -330,8 +330,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 2047,
-        "comments": 592
+        "points": 2064,
+        "comments": 594
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
       "ai": {
@@ -417,7 +417,8 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "dupOf": "1sx3hc38imr"
     },
     {
       "id": "yha3owz1ll",
@@ -449,7 +450,25 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "28h0eivt01l",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520043.html",
+          "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+          "publishedAt": "2026-12-29T07:58:20.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2026-12-28T12:21:26.565Z"
+      }
     },
     {
       "id": "16idprfwl2r",
@@ -663,6 +682,25 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-28",
       "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1p5wisy8be4",
+      "key": "url:geekpark.net/news/376052",
+      "title": "自变量，要给造机器人的同行卖「大脑」了",
+      "url": "http://www.geekpark.net/news/376052",
+      "excerpt": "具身智能，开始走大语言模型走过的路。 作者｜Li Yuan 编辑｜郑玄 今天，如果一家创业公司想做一款 AI 应用，大概不会先去训练一个 GPT。它可以调用现成的大模型 API，把精力花在自己最擅长的产品和业务上。 但如果一家创业公司想做一款能够动手干活的机器人，情况就复杂得多。除了设计机械结构、选择电机和传感器，它可能还得组建一支算法团队，采集大量操作数据，训练模型，再反复上机调试。 过去两年，越来越多机器人公司开始意识到自己需要一颗聪明的「大脑」。但一个值得讨论的问题是，每家公司都需要自己造一颗吗？ 今年以来，具身智能行业里，一个颇有意思的变化正在…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T10:43:24.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
       "score": 18
     },
     {
@@ -1027,6 +1065,65 @@
       "dupOf": "28rffwa1v0j"
     },
     {
+      "id": "23zxzizlac3",
+      "key": "url:geekpark.net/news/376029",
+      "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
+      "url": "http://www.geekpark.net/news/376029",
+      "excerpt": "作者｜Moonshot 编辑｜郑玄 今年 12 月，OpenAI 和 Anthropic 在发布新一代大语言模型时，不约而同地用视频制作展示了 AI 的编程能力。 OpenAI 让 GPT-6.3 Astra 参与制作了自己的发布视频。界面动画用 Python 编写，三维模型在 Blender 里搭建，几乎整支视频都在同一个 Codex 对话里完成。Anthropic 则让 Claude Opus 5.6 从零编写了一套流体模拟器和光照渲染器，用来制作一支 20 秒的商业广告。 过去两年，从 Sora 到 Seedance，AI 视频行业的技术竞争主要…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T08:08:10.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-28",
+      "category": "model",
+      "keywords": [
+        "AI 编程",
+        "视频生成"
+      ],
+      "score": 70,
+      "related": [
+        {
+          "id": "psdeskhsq1",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51053188",
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "publishedAt": "2026-12-25T19:58:31.000Z"
+        },
+        {
+          "id": "1238j29c4aa",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+          "title": "Claude Opus 5.6 过度遵守规则导致静默删除研究数据",
+          "publishedAt": "2026-12-26T09:34:32.000Z"
+        },
+        {
+          "id": "n1ypgckeny",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51114459",
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "publishedAt": "2026-12-30T04:39:27.000Z"
+        }
+      ],
+      "story": {
+        "reports": 4,
+        "sources": [
+          "geekpark",
+          "hackernews",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-25T19:58:31.000Z",
+        "metrics": {
+          "points": 1215,
+          "comments": 521
+        }
+      }
+    },
+    {
       "id": "12k74u9iixk",
       "key": "url:36kr.com/p/4131532305704707",
       "title": "2027年，大模型公司将上演生死时速",
@@ -1060,6 +1157,27 @@
       "dupOf": "949qnsw57d"
     },
     {
+      "id": "xjcj2q3dhp",
+      "key": "hf:openbmb/minicpm-o-5_5",
+      "title": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "excerpt": "Hugging Face 趋势榜第 4 名 · 全模态 · 653 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-28",
+      "category": "multimodal",
+      "categoryLocked": true,
+      "score": 24.6,
+      "metrics": {
+        "likes": 653
+      },
+      "skipLlm": true
+    },
+    {
       "id": "1pilqb7jic",
       "key": "gh:farrashaykar/not-just-x",
       "title": "farrashaykar/not-just-x",
@@ -1079,7 +1197,7 @@
       ],
       "score": 18.4,
       "metrics": {
-        "stars": 662
+        "stars": 664
       },
       "ai": {
         "title": "not-just-x：反机器生成与人性化写作技能",
@@ -1101,6 +1219,41 @@
       "sourceGroup": "media-zh",
       "publishedAt": "2026-12-28T07:02:16.000Z",
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "ig6wivqaax",
+      "key": "url:geekpark.net/news/376028",
+      "title": "吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台",
+      "url": "http://www.geekpark.net/news/376028",
+      "excerpt": "2026 年底，消费级具身智能机器人开始从展台往客厅搬了。 12 月 26 日，厦门，吴晓波「AI 闪耀中国 2026」年终大秀开场时，台上并排站了两个「吴晓波」。小的那个身高 88 厘米，套着缩小版西装，说话的声线和停顿节奏跟吴晓波本人如出一辙。 这台机器是上纬新材旗下消费级具身智能品牌「启元机器人」推出的启元 Q1。前几天，吴晓波频道还发过一条短片《送给外孙的第一台机器人》，片子里出镜的是启元机器人另一款产品启元 T1，文案里写了一句「一个新生儿的第一百天，与一家机器人公司的第一万台」。 过去两年，机器人领域的新闻实在太多了。跳舞、跑马拉松、叠衣服…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T06:51:56.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-28",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "1uop5nvvhaa",
+      "key": "url:geekpark.net/news/376025",
+      "title": "这 101 款 AI 硬件，为什么能成为年度风向标",
+      "url": "http://www.geekpark.net/news/376025",
+      "excerpt": "作者｜李苏 编辑｜郑玄 过去一年，AI 硬件的产品边界明显扩大。手机与眼镜开始承担更多任务，家用设备也在接入模型。行业讨论的重心，也从「模型能力有多强」，转向一个更现实的问题：产品到底能不能完成具体工作？ 对硬件厂商而言，这意味着双重考验：既要证明技术能够切实改善体验，也要找到用户愿意买单的产品形态。 AI 手机的普及过程提供了一个有代表性的例子。厂商几乎把能够接入的 AI 功能都接了一遍，但公开消费者调研显示，AI 功能在 11 项换机动因中排在末位，只有 8% 的消费者将其列为换机理由。模型能力与购买决策之间，并没有直接对应关系。 这种变化让年度总…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T06:40:47.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-28",
       "category": "industry",
       "score": 18
@@ -1488,8 +1641,8 @@
         ],
         "firstPublishedAt": "2026-12-26T23:38:35.000Z",
         "metrics": {
-          "points": 1129,
-          "comments": 384
+          "points": 1145,
+          "comments": 393
         }
       },
       "ai": {
@@ -1595,10 +1748,10 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 26,
+      "score": 26.8,
       "metrics": {
-        "stars": 1809,
-        "starsToday": 532
+        "stars": 2699,
+        "starsToday": 600
       },
       "ai": {
         "title": "Moltskin-Browser：开源反指纹浏览器",
@@ -2244,6 +2397,26 @@
       "score": 18
     },
     {
+      "id": "fczbvzhx65",
+      "key": "url:geekpark.net/news/375977",
+      "title": "抖音将治理「同质化 AI 短剧」；华为高管称下一目标是手机出货 2 亿；智元预热「具身偶像」机器人 NORA",
+      "url": "http://www.geekpark.net/news/375977",
+      "excerpt": "华为何刚谈下一个目标：手机发货量重返 2 亿台 12 月 27 日消息，华为董事、终端 BG CEO 何刚在播客节目《长谈》中透露，自己一直希望华为手机能够重新达到年发货量 2 亿台的水平。 何刚表示，近年来消费者换机周期不断拉长，加上过去一年内存价格上涨，整个手机市场的容量有所下降。在目前的市场环境下，比较现实的目标可能是年发货量达到 1 亿至 2 亿台之间，但他仍希望挑战 2 亿台。 在他看来，达到这一规模意味着华为整个产业链的竞争力重新回到行业领先水平，同时也能支撑鸿蒙走向全球。要实现这一目标，华为还需要进一步完善应用生态，解决海外市场拓展问题。…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T00:57:48.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-28",
+      "category": "multimodal",
+      "keywords": [
+        "AI 短剧",
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
       "id": "lelkltgkni",
       "key": "url:jiqizhixin.com/articles/2026-12-28",
       "title": "突发！谷歌发出警告，禁止用Gemini破解密码系统",
@@ -2594,9 +2767,9 @@
       "day": "2026-12-28",
       "category": "paper",
       "categoryLocked": true,
-      "score": 25.5,
+      "score": 25.7,
       "metrics": {
-        "upvotes": 97,
+        "upvotes": 100,
         "comments": 3
       },
       "ai": {
@@ -2622,9 +2795,9 @@
       "day": "2026-12-28",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.1,
+      "score": 22.2,
       "metrics": {
-        "upvotes": 60,
+        "upvotes": 61,
         "comments": 2
       },
       "ai": {
@@ -2739,9 +2912,9 @@
       "day": "2026-12-28",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.5,
+      "score": 21.2,
       "metrics": {
-        "stars": 991
+        "stars": 1109
       },
       "aiAttempts": 1,
       "ai": {

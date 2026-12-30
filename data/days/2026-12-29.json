@@ -14,10 +14,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "model",
-      "score": 39.5,
+      "score": 40,
       "metrics": {
-        "points": 465,
-        "comments": 120
+        "points": 589,
+        "comments": 150
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
       "ai": {
@@ -82,9 +82,9 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 24.8,
+      "score": 25.8,
       "metrics": {
-        "points": 190,
+        "points": 220,
         "comments": 27
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
@@ -160,10 +160,10 @@
       "keywords": [
         "语音"
       ],
-      "score": 27.1,
+      "score": 28.3,
       "metrics": {
-        "points": 215,
-        "comments": 78
+        "points": 244,
+        "comments": 88
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104266",
       "ai": {
@@ -189,8 +189,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 913,
-        "comments": 410
+        "points": 1002,
+        "comments": 438
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
       "aiAttempts": 2,
@@ -300,6 +300,22 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-30T03:33:09.921Z"
       }
+    },
+    {
+      "id": "19jy5bzt815",
+      "key": "url:geekpark.net/news/376116",
+      "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+      "url": "http://www.geekpark.net/news/376116",
+      "excerpt": "作者｜Cynthia 编辑｜郑玄 资本的嗅觉，总是比大众提前半拍感受到水温的变化。 时间轴拉回过去四年，法律科技曾是大模型商业化浪潮中最具确定性的金矿。行业分析机构 Bot Memo 统计发现，从 2023 年 1 月到 2026 年 9 月，全球法律科技 AI 赛道累计完成了 352 笔融资，吸金总额高达 99 亿美元。其中，仅 2025 年一年，融资就高达 43 亿美元，一举超越此前的历史融资总和，AI+法律的市场情绪瞬间被推向顶点。 但高速增长的故事，到了 2026 年，就被画上了休止符：截至今年前三季度，全球范围内法律 AI 的融资额为 29…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T13:40:14.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "industry",
+      "score": 18
     },
     {
       "id": "y5mk9zvggz",
@@ -634,8 +650,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 699,
-        "comments": 397
+        "points": 717,
+        "comments": 420
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
       "ai": {
@@ -645,6 +661,30 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:31.074Z"
       }
+    },
+    {
+      "id": "fyhdq09age",
+      "key": "gh:colombo-77/trapman",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "excerpt": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.Trapman is a very straight forward honeytrap+tarpit+maze.…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "opensource",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 24.9,
+      "metrics": {
+        "points": 174,
+        "comments": 47
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51102137"
     },
     {
       "id": "63wjpl6vv3",
@@ -726,10 +766,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 48.2,
+      "score": 48.3,
       "metrics": {
-        "points": 630,
-        "comments": 254
+        "points": 659,
+        "comments": 265
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
       "alsoOn": [
@@ -778,10 +818,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 25.6,
+      "score": 25.9,
       "metrics": {
-        "points": 192,
-        "comments": 47
+        "points": 197,
+        "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
       "ai": {
@@ -937,9 +977,9 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 25,
+      "score": 25.1,
       "metrics": {
-        "stars": 2088
+        "stars": 2122
       },
       "ai": {
         "title": "GFlow for AI Agents：开源 Windows 工作室",
@@ -1041,6 +1081,43 @@
       }
     },
     {
+      "id": "5nw4bqg1rn",
+      "key": "url:qbitai.com/2026/12/520070.html",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "excerpt": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T09:43:52.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 30,
+      "related": [
+        {
+          "id": "3ymu38tdk9",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
+          "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
+          "publishedAt": "2026-12-30T10:15:58.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "qbitai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-29T09:43:52.000Z"
+      }
+    },
+    {
       "id": "2cog71g4188",
       "key": "url:the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
       "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
@@ -1088,6 +1165,23 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:58.843Z"
       }
+    },
+    {
+      "id": "bphfbmse5o",
+      "key": "url:qbitai.com/2026/12/520049.html",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "url": "https://www.qbitai.com/2026/12/520049.html",
+      "excerpt": "连夜换上DeepSeek",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T09:20:50.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "opensource",
+      "score": 22,
+      "dupOf": "mj4xuoyn2g"
     },
     {
       "id": "2d9fdidwohm",
@@ -1195,6 +1289,23 @@
       "day": "2026-12-29",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "28h0eivt01l",
+      "key": "url:qbitai.com/2026/12/520043.html",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "url": "https://www.qbitai.com/2026/12/520043.html",
+      "excerpt": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T07:58:20.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "2a0mvva0ayr"
     },
     {
       "id": "1v7i96ie3i9",
@@ -1353,6 +1464,25 @@
       }
     },
     {
+      "id": "ovntklph4w",
+      "key": "url:geekpark.net/news/376088",
+      "title": "企业级 Agent 为什么正在批量死亡？",
+      "url": "http://www.geekpark.net/news/376088",
+      "excerpt": "作者｜Cynthia 编辑｜郑玄 2026 年深秋，网络安全公司 Arrakis Security 发布的一份报告，揭开了企业级 AI 落地的冰山一角。 在对数千个企业生产环境中的 AI Agent 进行了为期 12 周的追踪后，他们发现：76% 的已启用 Agent 已经连续 60 天没有执行过任何任务，44% 的 Agent 已经沉睡了 180 天以上，成为企业 AI 转型路上的墓碑，标记着无数次尝试后的无疾而终。 为什么被寄予厚望的企业级 Agent，落地后的保质期却如此短暂？ 是否具备自进化能力，或许是其中关键。 01 企业级 Agent 为什…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T06:12:41.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
       "id": "ghzaf2y5de",
       "key": "url:jiqizhixin.com/articles/2026-12-29-8",
       "title": "机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半",
@@ -1433,8 +1563,8 @@
       "category": "industry",
       "score": 25,
       "metrics": {
-        "points": 154,
-        "comments": 81
+        "points": 155,
+        "comments": 82
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
       "ai": {
@@ -1542,10 +1672,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 35,
+      "score": 35.1,
       "metrics": {
-        "points": 462,
-        "comments": 234
+        "points": 470,
+        "comments": 239
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
       "aiAttempts": 1,
@@ -1763,7 +1893,7 @@
       "firstSeenAt": "2026-12-29T04:39:16.490Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 26,
+      "score": 34,
       "related": [
         {
           "id": "ows2ch0q51",
@@ -1780,13 +1910,22 @@
           "url": "https://36kr.com/p/4132814464001537",
           "title": "A社无底线，白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
           "publishedAt": "2026-12-29T07:00:59.726Z"
+        },
+        {
+          "id": "bphfbmse5o",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2026/12/520049.html",
+          "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+          "publishedAt": "2026-12-29T09:20:50.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "jiqizhixin",
-          "36kr-ai"
+          "36kr-ai",
+          "qbitai"
         ],
         "firstPublishedAt": "2026-12-29T00:47:36.887Z"
       },
@@ -2121,8 +2260,26 @@
       "firstSeenAt": "2026-12-29T04:39:16.490Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 18,
-      "aiAttempts": 1
+      "score": 26,
+      "aiAttempts": 1,
+      "related": [
+        {
+          "id": "zv6d8hif3",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
+          "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+          "publishedAt": "2026-12-30T10:07:40.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-29T01:32:02.914Z"
+      }
     },
     {
       "id": "b5t2wqgs96",
@@ -2161,8 +2318,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1089,
-        "comments": 762
+        "points": 1112,
+        "comments": 775
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
       "aiAttempts": 2,
@@ -2255,6 +2412,22 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:51.598Z"
       }
+    },
+    {
+      "id": "hgis96slcm",
+      "key": "url:geekpark.net/news/376058",
+      "title": "DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元",
+      "url": "http://www.geekpark.net/news/376058",
+      "excerpt": "DeepSeek 研究员：现在不能「大睡」，今年来了很多华为卡 近日，DeepSeek 算子研发工程师刘胜与发布长文总结 2026 年，其有关 AI 的言论引起关注。他认为 AI 的海啸逐渐吞没越来越多的领域，但自己作为研究员还不能「大睡」。 他预测在 2027 年，AI 会如重卡一样继续碾压一个个行业，RSI（递归自我改进）的飞轮也将继续旋转，逐渐把人类从 AI 进化的链条中摘除。 他还透露，今年 DeepSeek「来了很多华为卡」，团队将相关算子的 MFU（模型浮点运算利用率）优化至 95% 以上。「那时，每当大家报出一个性能数字，所有人就会停下手…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T00:35:50.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "model",
+      "score": 28
     },
     {
       "id": "hy133u2nrb",
@@ -2429,9 +2602,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 22.7,
+      "score": 23.9,
       "metrics": {
-        "upvotes": 66,
+        "upvotes": 79,
         "comments": 1
       },
       "ai": {
@@ -2440,6 +2613,30 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:31.074Z"
+      }
+    },
+    {
+      "id": "1nfsqnas1i4",
+      "key": "arxiv:2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "excerpt": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a cent…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 24.2,
+      "metrics": {
+        "upvotes": 83,
+        "comments": 1
       }
     },
     {
@@ -2485,6 +2682,29 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:51.598Z"
       }
+    },
+    {
+      "id": "d9hsyp7b46",
+      "key": "url:fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act",
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-28T23:38:45.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "model",
+      "keywords": [
+        "开源模型"
+      ],
+      "score": 25.6,
+      "metrics": {
+        "points": 100,
+        "comments": 2
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51096430"
     },
     {
       "id": "2dcg8zttu0p",
@@ -2580,8 +2800,8 @@
       "category": "agent",
       "score": 33.5,
       "metrics": {
-        "points": 528,
-        "comments": 116
+        "points": 534,
+        "comments": 117
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
       "ai": {
@@ -2607,8 +2827,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1129,
-        "comments": 384
+        "points": 1145,
+        "comments": 393
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
       "ai": {
@@ -2658,8 +2878,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 873,
-        "comments": 415
+        "points": 895,
+        "comments": 424
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
       "aiAttempts": 1,
@@ -2685,10 +2905,10 @@
       "firstSeenAt": "2026-12-28T21:28:43.069Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 32.2,
+      "score": 32.4,
       "metrics": {
-        "points": 302,
-        "comments": 262
+        "points": 308,
+        "comments": 268
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51092820",
       "ai": {
@@ -2797,8 +3017,8 @@
       ],
       "score": 33.5,
       "metrics": {
-        "points": 327,
-        "comments": 398
+        "points": 329,
+        "comments": 403
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51090253",
       "ai": {
@@ -2807,6 +3027,40 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-28T21:30:19.938Z"
+      }
+    },
+    {
+      "id": "1sx3hc38imr",
+      "key": "url:geekpark.net/news/376057",
+      "title": "把用户当贼防的 Claude，开始偷偷对你的电脑「搜身」",
+      "url": "http://www.geekpark.net/news/376057",
+      "excerpt": "虽然经过最近一系列闹剧，大家对「A 畜」Anthropic 的下限已经有了心理准备，但如果 Claude 本身就是那个间谍软件呢？ 近日，一位国内开发者订了五个月的 Claude Ultra 会员，12 月 16 日晚改代码时账户突然被冻结，申诉无门；次日重开 Pro 账号只活了三天又被封，走谷歌申请退款也被拒。 这名开发者干脆把 Claude Desktop 客户端拆开逆向，写出开源反检测框架 LiteLoaderCC，顺带在 GitHub 上把桌面端、命令行和安卓端的三端风控机制完整摊开。 12 月 27 日中午，博主将这份技术拆解整理发上 X 平…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-28T16:34:27.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-29",
+      "category": "opensource",
+      "score": 26,
+      "related": [
+        {
+          "id": "2hqx1c6ycd",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4131726235182595",
+          "title": "把用户当贼防的Claude，开始偷偷对你的电脑「搜身」",
+          "publishedAt": "2026-12-28T12:22:26.423Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "geekpark",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-28T12:22:26.423Z"
       }
     },
     {

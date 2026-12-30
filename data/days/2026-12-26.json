@@ -495,29 +495,7 @@
       "firstSeenAt": "2026-12-26T16:50:46.685Z",
       "day": "2026-12-26",
       "category": "model",
-      "score": 54.6,
-      "related": [
-        {
-          "id": "psdeskhsq1",
-          "sourceId": "hackernews",
-          "sourceName": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51053188",
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "publishedAt": "2026-12-25T19:58:31.000Z"
-        }
-      ],
-      "story": {
-        "reports": 2,
-        "sources": [
-          "the-decoder",
-          "hackernews"
-        ],
-        "firstPublishedAt": "2026-12-25T19:58:31.000Z",
-        "metrics": {
-          "points": 478,
-          "comments": 300
-        }
-      },
+      "score": 21,
       "aiAttempts": 1,
       "ai": {
         "title": "Claude Opus 5.6 过度遵守规则导致静默删除研究数据",
@@ -525,7 +503,8 @@
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-27T13:05:36.503Z"
-      }
+      },
+      "dupOf": "23zxzizlac3"
     },
     {
       "id": "25g4ewckpuc",
@@ -925,7 +904,7 @@
         "Agent",
         "开源模型"
       ],
-      "score": 60,
+      "score": 60.2,
       "related": [
         {
           "id": "20cjsjbazwt",
@@ -962,7 +941,7 @@
         ],
         "firstPublishedAt": "2026-12-24T06:30:25.000Z",
         "metrics": {
-          "likes": 597
+          "likes": 614
         }
       },
       "ai": {
@@ -1274,6 +1253,25 @@
       "dupOf": "19wlad0b74b"
     },
     {
+      "id": "1y9s8catwy2",
+      "key": "url:geekpark.net/news/375958",
+      "title": "雷军回应：目前没有造火箭的计划；iPhone 20 Pro 四曲面玻璃盖板曝光；京东上线「语音支付」功能",
+      "url": "http://www.geekpark.net/news/375958",
+      "excerpt": "雷军直播回应新品计划：目前没有造火箭的计划 在直播过程中，有弹幕问雷军新品计划，雷军表示，可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但 10 年之内不会造摩托车，目前也没有造火箭的计划。（来源：21 财经） 黄仁勋放话：英伟达将成为一家前沿 AI 模型公司 当地时间 22 日，英伟达 CEO 黄仁勋在参加《No Priors》播客节目中透露，英伟达将成为一家前沿 AI 模型公司，其业务将会拓展至语言模型以外的领域，涵盖物理 AI、机器人技术、生物学和交通运输。 他列出了英伟达的五条开放模型产品线：语言模型 Nemotron、物理 AI…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-26T00:58:42.000Z",
+      "firstSeenAt": "2026-12-30T18:25:32.988Z",
+      "day": "2026-12-26",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22
+    },
+    {
       "id": "2dd4d5x7oh9",
       "key": "url:ytimesy.com/blog/bash-only",
       "title": "Bash is the only tool a coding agent needs",
@@ -1376,7 +1374,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5007
+        "stars": 5414
       },
       "aiAttempts": 2,
       "ai": {
@@ -1405,7 +1403,7 @@
         "comments": 300
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
-      "dupOf": "1238j29c4aa"
+      "dupOf": "23zxzizlac3"
     },
     {
       "id": "1xchwfl0rwi",
@@ -1465,9 +1463,9 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18.7,
+      "score": 18.8,
       "metrics": {
-        "stars": 698
+        "stars": 712
       }
     }
   ]
