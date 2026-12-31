@@ -16,8 +16,8 @@
       "category": "model",
       "score": 40.2,
       "metrics": {
-        "points": 596,
-        "comments": 161
+        "points": 599,
+        "comments": 166
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
       "ai": {
@@ -98,10 +98,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 26.9,
+      "score": 27.3,
       "metrics": {
-        "points": 252,
-        "comments": 29
+        "points": 265,
+        "comments": 31
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
       "aiAttempts": 1,
@@ -176,10 +176,10 @@
       "keywords": [
         "语音"
       ],
-      "score": 28.4,
+      "score": 28.6,
       "metrics": {
-        "points": 247,
-        "comments": 88
+        "points": 252,
+        "comments": 91
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104266",
       "ai": {
@@ -205,8 +205,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1028,
-        "comments": 449
+        "points": 1040,
+        "comments": 452
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
       "aiAttempts": 2,
@@ -675,7 +675,7 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 722,
+        "points": 725,
         "comments": 423
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
@@ -704,11 +704,11 @@
       "keywords": [
         "Agent"
       ],
-      "score": 43.6,
+      "score": 45.8,
       "metrics": {
-        "points": 190,
-        "comments": 52,
-        "stars": 893
+        "points": 199,
+        "comments": 55,
+        "stars": 1225
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
       "alsoOn": [
@@ -911,12 +911,30 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "Claude Code创始人试图用AI解决祖传代码维护难题，但现实挑战巨大。",
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:58.843Z"
+      },
+      "related": [
+        {
+          "id": "pip4lv9fwp",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+          "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+          "publishedAt": "2026-12-31T14:53:46.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "infoq-cn"
+        ],
+        "firstPublishedAt": "2026-12-29T10:36:02.941Z"
       }
     },
     {
@@ -1017,9 +1035,9 @@
         "MCP",
         "AI 编程"
       ],
-      "score": 25.1,
+      "score": 25.2,
       "metrics": {
-        "stars": 2128
+        "stars": 2154
       },
       "ai": {
         "title": "GFlow for AI Agents：开源 Windows 工作室",
@@ -2693,7 +2711,7 @@
       ],
       "score": 30.1,
       "metrics": {
-        "upvotes": 214,
+        "upvotes": 341,
         "comments": 2
       },
       "ai": {
