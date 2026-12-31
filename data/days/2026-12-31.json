@@ -2,6 +2,661 @@
   "day": "2026-12-31",
   "items": [
     {
+      "id": "tbyl0nll6w",
+      "key": "url:36kr.com/newsflashes/4135583619130883",
+      "title": "A股三大指数午间休盘集体上涨，网络安全概念爆发",
+      "url": "https://36kr.com/newsflashes/4135583619130883",
+      "excerpt": "36氪获悉，A股三大指数午间休盘集体上涨，沪指涨0.15%，深成指涨0.96%，创业板指涨0.47%；网络安全概念爆发，奇安信、格尔软件、中新赛克等多股涨停；AI短剧概念走强，奥飞娱乐、慈文传媒涨停；银行、油气板块跌幅居前，交通银行、农业银行跌超3%；个股涨多跌少，全市场超4500股飘红。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:33:12.378Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "multimodal",
+      "keywords": [
+        "AI 短剧"
+      ],
+      "score": 18
+    },
+    {
+      "id": "2duuvo7nxsv",
+      "key": "url:jiqizhixin.com/articles/2026-12-31-4",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-4",
+      "excerpt": "近日，Manifold AI流形空间宣布完成超 3 亿元 A1轮融资。新股东包括中关村科学城基金、北京市信息产业基金、北京市人工智能基金、某上市公司等，英诺基金、锦秋基金、同创伟业、达泰资本等老股东超额追加。累计融资超 10 亿元，估值超10 亿美金。本轮资金将用于物理智能模型的Scaling...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:33:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "Manifold AI 完成超 3 亿元 A1 融资，用于物理智能模型的 Scaling。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "1eu11o2wlg3",
+      "key": "url:jiqizhixin.com/articles/2026-12-31-3",
+      "title": "不止「最牛风投城市」，2026 年合肥的科技产业发生了哪些变化？",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-3",
+      "excerpt": "编辑｜Isa在全球科技创新的版图上，合肥的位置又往前挪了几位。今年 9 月，世界知识产权组织（WIPO）发布 2026 年全球百强创新集群排名，合肥位列第 32 位，较上一年提升 7 位。11 月发布的《2026 自然指数—科研城市》榜单中，合肥位列全球第 11 位，并在自然科学领域进入全球十...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:23:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "2026 年合肥在科技创新领域排名显著提升，成为全球百强创新集群之一。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "2c3sez0zr5u",
+      "key": "url:infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz",
+      "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
+      "url": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:22:11.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1ga7a9olj69",
+      "key": "url:jiqizhixin.com/articles/2026-12-31-2",
+      "title": "直播预约 | 新起点——国产算力爆发前夜，AI研究将如何改变？",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31-2",
+      "excerpt": "随着国产 AI 芯片、超节点架构和高速互联技术持续演进，配套软件生态日益完善，国产算力正迎来规模化应用的重要窗口期。华为以高速互联支撑昇腾超节点内的多芯片协同计算，DeepSeek 针对昇腾平台优化了推理框架 DeepInfer，MiniMax 与昇腾团队则联合优化了 M4 的稀疏注意力机制和...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:20:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "直播探讨国产算力爆发前夜，AI 研究将如何改变。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "1nn772w0kix",
+      "key": "url:qbitai.com/2026/12/520260.html",
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "excerpt": "让前沿模型真正服务于生产",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:16:53.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "keywords": [
+        "本地部署"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "威云创达支持 Sand.ai 新一代模型 MAGI-2 本地部署，加速 AI 视频创作。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "1awxtyr3ych",
+      "key": "url:jiqizhixin.com/articles/2026-12-31",
+      "title": "开源第一！清华Nature封面团队发布XeeAGI时空稀疏视觉大模型",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-31",
+      "excerpt": "编辑｜杜伟整个 12 月，OpenAI 接连展示了 AI 看世界的两项新本领。GPT 6.3 Astra 仅凭一段由 AI 生成的单视角网球视频，结合球拍击球的声音、球员和网球的运动信息，就能估计网球的三维飞行轨迹。接下来推出的 Skydive 让 AI 可以像人一样，盯着屏幕变化实时做出反应...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:15:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "model",
+      "score": 28,
+      "ai": {
+        "summary": "清华团队发布 XeeAGI 时空稀疏视觉大模型，具备实时反应能力。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "w6ixldsj88",
+      "key": "url:36kr.com/p/4135536093980165",
+      "title": "Anthropic岁末大乱斗：Amodei年终宣言“废如话”，开发者困境明年继续",
+      "url": "https://36kr.com/p/4135536093980165",
+      "excerpt": "今年最后一天，头条依然属于“乱如麻”的 Anthropic。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:10:47.092Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic 年终宣言引发争议，开发者困境预计明年持续。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "2ksufuo1r7",
+      "key": "url:36kr.com/p/4135540196861441",
+      "title": "田渊栋年终总结：创业、做RSI、AI和数学的感悟",
+      "url": "https://36kr.com/p/4135540196861441",
+      "excerpt": "田渊栋：这一年走了很多弯路，未来AI人才将只剩三类人。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:09:41.693Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "田渊栋总结创业与 AI 的感悟，认为未来 AI 人才将只剩三类人。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "1b4j333fonl",
+      "key": "url:36kr.com/p/4135540366370306",
+      "title": "0.08元1张图，国产大模型杀到全球第二，改上百轮不崩，简直动画神器",
+      "url": "https://36kr.com/p/4135540366370306",
+      "excerpt": "连改500次不变脸、透明图直接出。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:09:11.630Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "model",
+      "score": 24,
+      "ai": {
+        "summary": "国产大模型以低价和稳定性著称，改上百轮不崩，堪称动画神器。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "s0dwzi236f",
+      "key": "url:36kr.com/p/4134730557580802",
+      "title": "MiniMax，没有奇迹的日子",
+      "url": "https://36kr.com/p/4134730557580802",
+      "excerpt": "热身结束",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:07:11.457Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "MiniMax 在 2026 年经历了没有奇迹的日子。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "5h7wyz7594",
+      "key": "url:36kr.com/p/4135521755801346",
+      "title": "加速的、失重的，追赶AI的这一年",
+      "url": "https://36kr.com/p/4135521755801346",
+      "excerpt": "2026，从狂热到迷茫",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:00:00.074Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "2026 年，AI 行业从狂热走向迷茫。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "1fbtgppaalm",
+      "key": "url:infoq.cn/article/Sa38hhtJwuwAYudziL4m",
+      "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+      "url": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T03:00:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "opensource",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 22,
+      "ai": {
+        "summary": "Storybook 11 发布，新增智能体能力、CSF 4 Factory API 与无界面 CLI。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "m7cgrwjxki",
+      "key": "url:infoq.cn/article/EKrP3lY7L47yR1dtyWE4",
+      "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+      "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T02:40:21.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "model",
+      "score": 24,
+      "dupOf": "20jatdo4rh1"
+    },
+    {
+      "id": "14ijd4rbz8o",
+      "key": "url:36kr.com/newsflashes/4135523608946180",
+      "title": "“影身智能”连续完成三轮融资",
+      "url": "https://36kr.com/newsflashes/4135523608946180",
+      "excerpt": "36氪获悉，具身智能企业“影身智能”（ShadowAI）近期连续完成三轮融资，合计金额数亿元，分别由晓池资本、稳致资本、水木创投领投，跟投方包括晓池基金管理合伙人尹洁、为晟太初基金、杭州高投一期基金、锦聚投资和微铭盛科技。资金将主要用于机器人量产与交付、扩大4D基座模型的训练算力，以及扩充技术和交付团队。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T02:32:09.647Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "24fkjzv3mm1",
+      "key": "url:36kr.com/p/4134766638834181",
+      "title": "具身智能的本质是娱乐业",
+      "url": "https://36kr.com/p/4134766638834181",
+      "excerpt": "服务生产力。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T02:21:02.022Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "具身智能的本质是服务生产力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "9sj880i5vh",
+      "key": "url:36kr.com/p/4135376728237568",
+      "title": "告别2026，2027十大产业将重新洗牌",
+      "url": "https://36kr.com/p/4135376728237568",
+      "excerpt": "2026，它本来就不该被当作一个“好年份”来庆祝；它更像一个清算前的审计年——把伪需求、伪路径、伪闭环一笔一笔勾出来。 2027 年的机会，属于那些在审计表上还能站着的人。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:54:54.242Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "2027 年，十大产业将重新洗牌，属于那些在审计表上还能站着的人。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
+    },
+    {
+      "id": "rxhk577jnl",
+      "key": "url:36kr.com/newsflashes/4135485042992896",
+      "title": "吉利将成立能源、电子、智能体三大产业军团，坚定投入AI科技公司转型",
+      "url": "https://36kr.com/newsflashes/4135485042992896",
+      "excerpt": "36氪获悉，据内部人士透露，吉利汽车集团昨日召开内部战略解析会，计划成立能源、电子、智能体三大产业军团，均为事业群级别。吉利汽车集团CEO淦家阅在会上提出，吉利要从智能制造型企业进一步向AI科技型企业转变，AI定义汽车，企业使命升级为“造每个人的AI智能精品车”。围绕此次转型，吉利将构建“1+3+N”AI科技生态。其中，能源、电子和智能体三大产业将成为接下来吉利研发投入和技术突破的重点方向。此外，吉利还计划围绕超级Eva布局智能汽车及具身机器人业务。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:52:55.768Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "agent",
+      "keywords": [
+        "Agent",
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "286agowml3u",
+      "key": "url:36kr.com/p/4135464432854533",
+      "title": "OpenAI，不排除自建晶圆厂",
+      "url": "https://36kr.com/p/4135464432854533",
+      "excerpt": "半导体行业观察：OpenAI正在把自己的芯片版图越做越大。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:37:13.973Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1in7qp2v6p1",
+      "key": "url:36kr.com/p/4132952452146689",
+      "title": "头部关节模组厂商获近10亿元融资，产品加速规模化量产｜硬氪首发",
+      "url": "https://36kr.com/p/4132952452146689",
+      "excerpt": "钛虎机器人已实现关节模组核心部件全栈自研自产。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:30:00.337Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1uxybglja2r",
+      "key": "url:36kr.com/p/4134692658783747",
+      "title": "DeepSeek和豆包，悄悄改了营业执照",
+      "url": "https://36kr.com/p/4134692658783747",
+      "excerpt": "它们想领一张电信业的证，“增值电信业务”开始装下AI生态",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:28:41.229Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "w0jx96l80i",
+      "key": "url:36kr.com/newsflashes/4135455983281925",
+      "title": "恒指开盘跌0.66%，恒生科技指数跌0.91%",
+      "url": "https://36kr.com/newsflashes/4135455983281925",
+      "excerpt": "36氪获悉，恒指开盘跌0.66%，恒生科技指数跌0.91%；汽车、科技板块领跌，理想汽车跌超3%，小鹏集团跌超2%，阿里巴巴、京东集团跌超1%；GEO概念走强，智谱涨超3%，MINIMAX-W涨超2%。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:23:22.104Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "24eo91fbpqw",
+      "key": "url:reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-31T01:14:32.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 24.1,
+      "metrics": {
+        "points": 165,
+        "comments": 34
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
+      "aiAttempts": 1
+    },
+    {
+      "id": "1fh2r3uhva9",
+      "key": "url:36kr.com/newsflashes/4135419008427522",
+      "title": "中信证券：建议重点关注AI应用产品迭代及商业化提速带来的价值重估机会",
+      "url": "https://36kr.com/newsflashes/4135419008427522",
+      "excerpt": "36氪获悉，中信证券研报称，展望2027年，利率环境、宏观经济、AI应用的商业化以及国模国芯的进展都将是影响互联网板块的核心变量。在高利率环境下，建议关注股东回报高、估值低位、业绩能见度高的相关公司。AI产业链角度，短期海外算力供给受限，关注国产芯片量产与集群交付节奏，以及算法创新与国模国芯协同带来的推理效率提升；在利率改善背景下，建议重点关注AI应用产品迭代及商业化提速带来的价值重估机会。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T01:05:28.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2bn0j34dszx",
+      "key": "url:36kr.com/newsflashes/4135413291165193",
+      "title": "中信证券：建议关注AI硬件创新带动的端侧芯片需求增长",
+      "url": "https://36kr.com/newsflashes/4135413291165193",
+      "excerpt": "36氪获悉，中信证券研报称，近期，OpenAI的首款消费级硬件产品“甜甜圈”持续被曝光，引起市场高度关注。根据彭博社，预计“甜甜圈”将于2027年发布并上市。中信证券认为，“甜甜圈”对OpenAI的战略价值高于短期财务贡献。若凭借实时多模态交互及智能体主动服务能力实现破圈，OpenAI有望提升C端硬件入口掌控力，降低对第三方平台的依赖，同时验证其庞大用户群体的商业化潜力，为后续硬件产品扩张及IPO融资提供支撑。投资层面，建议关注AI硬件创新带动的端侧芯片需求增长，以及OpenAI融资压力缓解后相关云厂商的估值修复机会。",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T00:55:51.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 18
+    },
+    {
+      "id": "3vkh99qt75",
+      "key": "url:geekpark.net/news/376183",
+      "title": "传 Grok「蒸馏」Claude，马斯克炮轰媒体；MiniMax 披露内部 AI 攻防实践，推网络安全解决方案；《变形金刚 8》2027 年开拍",
+      "url": "http://www.geekpark.net/news/376183",
+      "excerpt": "Grok「蒸馏」Claude 引争议，马斯克炮轰《纽约时报》 12 月 31 日，《纽约时报》报道称，SpaceX 工程师曾使用 Anthropic 的模型训练 Grok。马斯克随后在 X 上抨击该报，称近期是他下令暂停 SpaceX 和特斯拉使用 Anthropic 的服务，起因是双方对经过 AI 工具处理的数据如何使用存在分歧。 《纽约时报》援引知情人士称，SpaceX 团队原计划收集 100 万个由 Claude 分步骤完成编程任务的样例，用来训练 Grok 的编程模型，最终在收集约 10 万个后停止。这种利用一个模型的输出来训练另一个模型的做法…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T00:49:46.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "94vtt64pq3",
+      "key": "url:36kr.com/p/4135300505495040",
+      "title": "10万美元订Claude被拒答？OpenAI 7小时后私信抢人",
+      "url": "https://36kr.com/p/4135300505495040",
+      "excerpt": "开发者十万订Claude遭拦，OpenAI下场抢人引行业反思",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T00:16:24.772Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "5oryxxh1x8",
+      "key": "url:36kr.com/p/4135325302023938",
+      "title": "Claude被曝暗藏185种「木马」，暗藏两套「间谍软件」狂扫78项隐私",
+      "url": "https://36kr.com/p/4135325302023938",
+      "excerpt": "Anthropic被曝暗藏多套深度隐私采集间谍组件遭追责",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-31T00:15:15.381Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "417f5u2bvj",
+      "key": "url:36kr.com/p/4135327430092294",
+      "title": "AI学术打假时代来了，连诺奖得主都被公开处刑",
+      "url": "https://36kr.com/p/4135327430092294",
+      "excerpt": "AI 现在就像是一个童言无忌、不懂人情世故的小孩，不断地指出这个世界上裸奔的皇帝。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-30T23:51:56.928Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "dyx8pyaa05",
+      "key": "url:36kr.com/p/4135338285884931",
+      "title": "马斯克回应蒸馏Claude：那点数据算什么",
+      "url": "https://36kr.com/p/4135338285884931",
+      "excerpt": "就在上周，特斯拉又和Anthropic签了一份长期使用协议。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-30T23:50:57.736Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "otgs5vw4ei",
+      "key": "url:36kr.com/p/4134725522187783",
+      "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+      "url": "https://36kr.com/p/4134725522187783",
+      "excerpt": "OpenAI 想让每个人都变成全栈开发者。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-30T23:45:32.195Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1m6lwmozo2b"
+    },
+    {
+      "id": "2f6jww5fbsf",
+      "key": "url:natesilver.net/p/nobody-asked-for-this-ai-future",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-30T20:14:05.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 27.8,
+      "metrics": {
+        "points": 181,
+        "comments": 196
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
+      "aiAttempts": 1
+    },
+    {
+      "id": "vy0zh29cdz",
+      "key": "url:imgur.com/a/3YQon9a",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "excerpt": "One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I've been playing around with these to investigate my ancestors and learn more about my heritage.To no one's surprise, the new \"safeguards\" have…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-30T19:13:52.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "model",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 29.2,
+      "metrics": {
+        "points": 114,
+        "comments": 87
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
+      "ai": {
+        "title": "Claude 5.6 禁止基因研究？",
+        "summary": "Claude 5.6 新增安全限制，可能影响基因谱系研究。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
+    },
+    {
       "id": "1a7p5bpqpmi",
       "key": "gh:coreyhaines31/marketingskills",
       "title": "coreyhaines31/marketingskills",
@@ -22,10 +677,17 @@
       ],
       "score": 24.1,
       "metrics": {
-        "stars": 69790,
+        "stars": 70042,
         "starsToday": 409
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "marketingskills：Claude Code 营销技能库",
+        "summary": "marketingskills 提供 CRO、SEO 等营销技能，适配 Claude Code。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
     },
     {
       "id": "1h61vgwij6s",
@@ -42,7 +704,42 @@
       "day": "2026-12-31",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "NEJM AI 将 AI 检查纳入同行评审",
+        "summary": "NEJM AI 从 2027 年起要求 AI 辅助编辑检查，缓解审稿人短缺。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
+    },
+    {
+      "id": "12cxqxpre4u",
+      "key": "url:nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "excerpt": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...https://www.reuters.com/business/media-telecom/spacex-covert...",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-31",
+      "category": "industry",
+      "score": 36,
+      "metrics": {
+        "points": 471,
+        "comments": 393
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
+      "ai": {
+        "title": "SpaceX 用 Anthropic AI 训练 Grok",
+        "summary": "SpaceX 秘密使用 Anthropic 模型训练 Grok，引发隐私与合规争议。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
     },
     {
       "id": "1kvqdeld590",
@@ -59,7 +756,14 @@
       "day": "2026-12-31",
       "category": "industry",
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "SpaceXSI 用 Claude 回答训练 Grok",
+        "summary": "SpaceX 长期使用 Claude 回答训练 Grok，违反 Anthropic 政策。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
     },
     {
       "id": "1zjqz885thq",
@@ -79,11 +783,18 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19.8,
+      "score": 25.7,
       "metrics": {
-        "stars": 870
+        "stars": 2331
       },
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "wet-pixels：动态光照的像素艺术工具",
+        "summary": "wet-pixels 提供实时 3D 光照和天气效果，支持多种游戏引擎。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
     },
     {
       "id": "1m6lwmozo2b",
@@ -99,7 +810,31 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 18
+      "score": 26,
+      "related": [
+        {
+          "id": "otgs5vw4ei",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4134725522187783",
+          "title": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店",
+          "publishedAt": "2026-12-30T23:45:32.195Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "geekpark",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2026-12-30T16:40:55.000Z"
+      },
+      "ai": {
+        "summary": "OpenAI 希望通过 AI 生成 App 的方式，让用户告别传统应用商店。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
     },
     {
       "id": "u2jmi8igsw",
@@ -119,7 +854,14 @@
         "Agent"
       ],
       "score": 15,
-      "aiAttempts": 1
+      "aiAttempts": 1,
+      "ai": {
+        "title": "韩国允许挂断 AI 电话",
+        "summary": "韩国政府发布指南，允许员工挂断 AI 电话，应对激增的骚扰。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:43:44.456Z"
+      }
     },
     {
       "id": "odzcom7z97",
@@ -134,13 +876,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 24.9,
+      "score": 34.3,
       "metrics": {
-        "points": 195,
-        "comments": 25
+        "points": 811,
+        "comments": 175
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
-      "aiAttempts": 1
+      "aiAttempts": 2
     }
   ]
 }

@@ -14,10 +14,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "model",
-      "score": 40,
+      "score": 40.2,
       "metrics": {
-        "points": 589,
-        "comments": 150
+        "points": 596,
+        "comments": 161
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
       "ai": {
@@ -53,6 +53,22 @@
       }
     },
     {
+      "id": "13ebtgawz7i",
+      "key": "url:jiqizhixin.com/articles/2026-12-29-13",
+      "title": "2026腾讯科技Hi TechDay：沸腾之下，AI向善，人类如何跟上AI的速度？",
+      "url": "https://www.jiqizhixin.com/articles/2026-12-29-13",
+      "excerpt": "12月29日，由腾讯新闻、腾讯SSV联合主办的2026腾讯科技Hi TechDay在北京举办。今年大会的主题是“沸腾之下，AI向善”，大会邀请知名科学家、企业家、投资人、人文社科学者，围绕AI带来的组织变革、科学发现、产业机遇与社会挑战，展开思辨与对话。在大会开场，腾讯新闻负责人何毅进发表《沸...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-29",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "1fx5thqp52b",
       "key": "url:jiqizhixin.com/articles/2026-12-29-12",
       "title": "365字节代码！OpenAI翁家翌用6.3 Astra搞定机器人转笔",
@@ -82,10 +98,10 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 25.8,
+      "score": 26.9,
       "metrics": {
-        "points": 220,
-        "comments": 27
+        "points": 252,
+        "comments": 29
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
       "aiAttempts": 1,
@@ -160,9 +176,9 @@
       "keywords": [
         "语音"
       ],
-      "score": 28.3,
+      "score": 28.4,
       "metrics": {
-        "points": 244,
+        "points": 247,
         "comments": 88
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104266",
@@ -189,8 +205,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1002,
-        "comments": 438
+        "points": 1028,
+        "comments": 449
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
       "aiAttempts": 2,
@@ -214,7 +230,7 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 52,
+      "score": 60,
       "metrics": {
         "points": 980,
         "comments": 547
@@ -244,14 +260,23 @@
           "url": "https://www.jiqizhixin.com/articles/2026-12-30",
           "title": "突发！谷歌两款Gemini 4模型代码遭黑客窃取，权重去向成谜",
           "publishedAt": "2026-12-30T02:29:00.000Z"
+        },
+        {
+          "id": "m7cgrwjxki",
+          "sourceId": "infoq-cn",
+          "sourceName": "InfoQ 中文",
+          "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
+          "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
+          "publishedAt": "2026-12-31T02:40:21.000Z"
         }
       ],
       "story": {
-        "reports": 3,
+        "reports": 4,
         "sources": [
           "hackernews",
           "36kr-ai",
-          "jiqizhixin"
+          "jiqizhixin",
+          "infoq-cn"
         ],
         "firstPublishedAt": "2026-12-29T14:16:35.000Z",
         "metrics": {
@@ -650,8 +675,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 717,
-        "comments": 420
+        "points": 722,
+        "comments": 423
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
       "ai": {
@@ -675,16 +700,31 @@
       "publishedAt": "2026-12-29T11:30:35.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-29",
-      "category": "opensource",
+      "category": "agent",
       "keywords": [
         "Agent"
       ],
-      "score": 24.9,
+      "score": 43.6,
       "metrics": {
-        "points": 174,
-        "comments": 47
+        "points": 190,
+        "comments": 52,
+        "stars": 893
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51102137"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
+      "alsoOn": [
+        {
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/colombo-77/Trapman"
+        }
+      ],
+      "ai": {
+        "title": "Trapman：用于 AI 攻击 Agent 的蜜罐迷宫",
+        "summary": "Trapman 是一个蜜罐、陷阱和迷宫结合的工具，用于消耗攻击者的 Token。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
     },
     {
       "id": "63wjpl6vv3",
@@ -768,7 +808,7 @@
       "category": "industry",
       "score": 48.3,
       "metrics": {
-        "points": 659,
+        "points": 661,
         "comments": 265
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
@@ -818,9 +858,9 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 25.9,
+      "score": 26,
       "metrics": {
-        "points": 197,
+        "points": 199,
         "comments": 52
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
@@ -979,7 +1019,7 @@
       ],
       "score": 25.1,
       "metrics": {
-        "stars": 2122
+        "stars": 2128
       },
       "ai": {
         "title": "GFlow for AI Agents：开源 Windows 工作室",
@@ -1561,9 +1601,9 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 25,
+      "score": 25.1,
       "metrics": {
-        "points": 155,
+        "points": 156,
         "comments": 82
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
@@ -1674,8 +1714,8 @@
       "category": "industry",
       "score": 35.1,
       "metrics": {
-        "points": 470,
-        "comments": 239
+        "points": 474,
+        "comments": 244
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
       "aiAttempts": 1,
@@ -2204,12 +2244,30 @@
       "firstSeenAt": "2026-12-29T18:46:07.574Z",
       "day": "2026-12-29",
       "category": "model",
-      "score": 40,
+      "score": 48,
       "ai": {
         "summary": "SeedWorld 发布领先的世界模拟能力，可精准控制空间、运动与事件。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:39.848Z"
+      },
+      "related": [
+        {
+          "id": "gqoyr6xe0i",
+          "sourceId": "the-decoder",
+          "sourceName": "The Decoder",
+          "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+          "title": "ByteDance 推出 SeedWorld 可编程世界模型",
+          "publishedAt": "2026-12-30T14:46:24.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "seed",
+          "the-decoder"
+        ],
+        "firstPublishedAt": "2026-12-29T02:00:00.000Z"
       }
     },
     {
@@ -2318,8 +2376,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1112,
-        "comments": 775
+        "points": 1126,
+        "comments": 785
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
       "aiAttempts": 2,
@@ -2602,10 +2660,10 @@
       "keywords": [
         "语音"
       ],
-      "score": 23.9,
+      "score": 24,
       "metrics": {
         "upvotes": 79,
-        "comments": 1
+        "comments": 2
       },
       "ai": {
         "title": "LLaDA3.0-Live：实时全双工语音模型",
@@ -2633,10 +2691,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24.2,
+      "score": 30.1,
       "metrics": {
-        "upvotes": 83,
-        "comments": 1
+        "upvotes": 214,
+        "comments": 2
+      },
+      "ai": {
+        "title": "GWM-Elysium-v1：面向实时全流交互的 Agent 驱动世界模型",
+        "summary": "GWM-Elysium-v1 旨在实现实时交互的世界建模，连接智能规划与连续生成。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
       }
     },
     {
@@ -2695,16 +2760,23 @@
       "publishedAt": "2026-12-28T23:38:45.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-29",
-      "category": "model",
+      "category": "industry",
       "keywords": [
         "开源模型"
       ],
-      "score": 25.6,
+      "score": 19.7,
       "metrics": {
-        "points": 100,
+        "points": 101,
         "comments": 2
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51096430"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51096430",
+      "ai": {
+        "title": "美国公司必须保护开源权重 AI 以防监管俘获",
+        "summary": "文章呼吁美国公司保护开源权重 AI 模型，防止被监管机构俘获。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
     },
     {
       "id": "2dcg8zttu0p",
@@ -2800,8 +2872,8 @@
       "category": "agent",
       "score": 33.5,
       "metrics": {
-        "points": 534,
-        "comments": 117
+        "points": 535,
+        "comments": 119
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
       "ai": {
@@ -2827,8 +2899,8 @@
       "category": "agent",
       "score": 36,
       "metrics": {
-        "points": 1145,
-        "comments": 393
+        "points": 1151,
+        "comments": 395
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
       "ai": {
@@ -2878,8 +2950,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 895,
-        "comments": 424
+        "points": 901,
+        "comments": 430
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
       "aiAttempts": 1,

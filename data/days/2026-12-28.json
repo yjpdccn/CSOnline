@@ -86,9 +86,9 @@
         "视频生成",
         "开源模型"
       ],
-      "score": 19.1,
+      "score": 19.2,
       "metrics": {
-        "stars": 761
+        "stars": 774
       },
       "ai": {
         "title": "SandAI-org/MAGI-2：开源音视频生成模型",
@@ -1118,8 +1118,8 @@
         ],
         "firstPublishedAt": "2026-12-25T19:58:31.000Z",
         "metrics": {
-          "points": 1215,
-          "comments": 521
+          "points": 1377,
+          "comments": 587
         }
       }
     },
@@ -1138,6 +1138,37 @@
       "day": "2026-12-28",
       "category": "industry",
       "score": 18
+    },
+    {
+      "id": "2apttavpklq",
+      "key": "gh:kevinzhow/mili-tts",
+      "title": "kevinzhow/mili-tts",
+      "url": "https://github.com/kevinzhow/mili-tts",
+      "excerpt": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-28T07:32:55.000Z",
+      "firstSeenAt": "2026-12-31T03:42:18.546Z",
+      "day": "2026-12-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "语音",
+        "开源模型"
+      ],
+      "score": 17.7,
+      "metrics": {
+        "stars": 575
+      },
+      "ai": {
+        "title": "kevinzhow/mili-tts：纯 Rust 实现的中文神经语音合成器",
+        "summary": "mili-tts 是一个纯 Rust 实现的中文神经语音合成器，支持 24 kHz 音频。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2026-12-31T03:44:20.525Z"
+      }
     },
     {
       "id": "1h12e1dd49a",
@@ -1171,9 +1202,9 @@
       "day": "2026-12-28",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 24.6,
+      "score": 25.6,
       "metrics": {
-        "likes": 653
+        "likes": 769
       },
       "skipLlm": true
     },
@@ -1197,7 +1228,7 @@
       ],
       "score": 18.4,
       "metrics": {
-        "stars": 664
+        "stars": 666
       },
       "ai": {
         "title": "not-just-x：反机器生成与人性化写作技能",
@@ -1641,8 +1672,8 @@
         ],
         "firstPublishedAt": "2026-12-26T23:38:35.000Z",
         "metrics": {
-          "points": 1145,
-          "comments": 393
+          "points": 1151,
+          "comments": 395
         }
       },
       "ai": {
@@ -1750,7 +1781,7 @@
       ],
       "score": 26.8,
       "metrics": {
-        "stars": 2699,
+        "stars": 2874,
         "starsToday": 600
       },
       "ai": {
@@ -2912,9 +2943,9 @@
       "day": "2026-12-28",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.2,
+      "score": 21.4,
       "metrics": {
-        "stars": 1109
+        "stars": 1155
       },
       "aiAttempts": 1,
       "ai": {

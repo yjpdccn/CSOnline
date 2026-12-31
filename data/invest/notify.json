@@ -1,5 +1,10 @@
 {
   "sent": {
+    "alert:policy:1xrfqokwyad": {
+      "hash": "policy:1xrfqokwyad",
+      "label": "美国将从2027年1月1日起对精炼铜征收15%关税",
+      "kind": "event"
+    },
     "alert:policy:2dbg7n12p4c": {
       "hash": "policy:2dbg7n12p4c",
       "label": "国家发展改革委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
@@ -13,6 +18,11 @@
     "alert:stop:paused:019172": {
       "hash": "stop:paused:019172",
       "label": "摩根纳斯达克100指数(QDII)人民币A（019172）暂停申购",
+      "kind": "suggestion"
+    },
+    "alert:stop:limit:limit-down:016452:2026-12-30T18:25:32.988Z": {
+      "hash": "stop:limit:limit-down:016452:2026-12-30T18:25:32.988Z",
+      "label": "南方纳斯达克100指数发起(QDII)A（016452）日限额下调",
       "kind": "suggestion"
     },
     "alert:replace:008702:008701": {
@@ -53,6 +63,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-30T03:31:24.657Z",
-  "held": "2026-12-30T18:25:32.988Z"
+  "lastSentAt": "2026-12-31T03:42:18.546Z"
 }
