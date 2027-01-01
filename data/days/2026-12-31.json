@@ -14,10 +14,10 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 30.9,
+      "score": 31.3,
       "metrics": {
-        "points": 255,
-        "comments": 263
+        "points": 264,
+        "comments": 270
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
       "aiAttempts": 1,
@@ -44,8 +44,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1346,
-        "comments": 475
+        "points": 1454,
+        "comments": 735
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
       "aiAttempts": 1,
@@ -113,10 +113,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 22.1,
+      "score": 22.4,
       "metrics": {
-        "points": 122,
-        "comments": 32
+        "points": 127,
+        "comments": 33
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51132673"
     },
@@ -156,9 +156,9 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 23.9,
+      "score": 24.1,
       "metrics": {
-        "points": 139,
+        "points": 145,
         "comments": 63
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51132311",
@@ -341,10 +341,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 23,
+      "score": 23.3,
       "metrics": {
-        "points": 102,
-        "comments": 111
+        "points": 105,
+        "comments": 117
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51131794"
     },
@@ -975,8 +975,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 501,
-        "comments": 512
+        "points": 527,
+        "comments": 543
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
       "aiAttempts": 1,
@@ -1137,8 +1137,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1345,
-        "comments": 545
+        "points": 1360,
+        "comments": 616
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
       "aiAttempts": 1,
@@ -1294,10 +1294,10 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 26.7,
+      "score": 26.9,
       "metrics": {
-        "points": 190,
-        "comments": 99
+        "points": 194,
+        "comments": 102
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
       "aiAttempts": 1,
@@ -1448,6 +1448,27 @@
       }
     },
     {
+      "id": "28oc0lxe1ty",
+      "key": "gh:yasirnoori/unslop-dashboard",
+      "title": "yasirnoori/unslop-dashboard",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "excerpt": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-31T07:01:02.000Z",
+      "firstSeenAt": "2027-01-01T18:50:51.724Z",
+      "day": "2026-12-31",
+      "category": "opensource",
+      "categoryLocked": true,
+      "score": 20.2,
+      "metrics": {
+        "stars": 936
+      },
+      "dupOf": "nn60r7k40w"
+    },
+    {
       "id": "1lps2szj8rr",
       "key": "url:infoq.cn/article/Mp45OWoI4KeVqE0EyLcg",
       "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
@@ -1549,9 +1570,9 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 26,
+      "score": 26.1,
       "metrics": {
-        "points": 205,
+        "points": 206,
         "comments": 48
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
@@ -1736,7 +1757,7 @@
       "category": "industry",
       "score": 28.3,
       "metrics": {
-        "points": 284,
+        "points": 286,
         "comments": 45
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
@@ -2106,6 +2127,28 @@
       }
     },
     {
+      "id": "6exfrrktm",
+      "key": "hf:riverai-org/river-1-base",
+      "title": "riverai-org/River-1-Base",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "excerpt": "Hugging Face 趋势榜第 12 名 · 文本生成 · 357 个赞",
+      "lang": "zh",
+      "sourceId": "hf-models",
+      "sourceName": "HF 热门模型",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-31T02:52:44.000Z",
+      "firstSeenAt": "2027-01-01T18:50:51.724Z",
+      "day": "2026-12-31",
+      "category": "model",
+      "categoryLocked": true,
+      "score": 27,
+      "metrics": {
+        "likes": 357
+      },
+      "skipLlm": true,
+      "dupOf": "25byvtjxrrz"
+    },
+    {
       "id": "m7cgrwjxki",
       "key": "url:infoq.cn/article/EKrP3lY7L47yR1dtyWE4",
       "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
@@ -2320,10 +2363,10 @@
       "firstSeenAt": "2026-12-31T03:42:18.546Z",
       "day": "2026-12-31",
       "category": "agent",
-      "score": 34.1,
+      "score": 34.2,
       "metrics": {
-        "points": 604,
-        "comments": 160
+        "points": 618,
+        "comments": 161
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
       "aiAttempts": 2,
@@ -2462,9 +2505,9 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 26.2,
+      "score": 26.4,
       "metrics": {
-        "upvotes": 108,
+        "upvotes": 111,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2494,9 +2537,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 25.2,
+      "score": 25.3,
       "metrics": {
-        "upvotes": 94,
+        "upvotes": 96,
         "comments": 2
       },
       "aiAttempts": 1,
@@ -2522,9 +2565,9 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 22.8,
+      "score": 23.2,
       "metrics": {
-        "upvotes": 67,
+        "upvotes": 71,
         "comments": 2
       },
       "aiAttempts": 1,
@@ -2584,10 +2627,33 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21,
+      "score": 39.5,
       "metrics": {
-        "upvotes": 50,
+        "upvotes": 61,
         "comments": 2
+      },
+      "related": [
+        {
+          "id": "29uvne3fw1z",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/Accio-org/SkyCUA",
+          "title": "Accio-org/SkyCUA",
+          "publishedAt": "2026-12-30T15:14:54.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "hf-papers",
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-30T15:14:54.000Z",
+        "metrics": {
+          "upvotes": 61,
+          "comments": 2,
+          "stars": 784
+        }
       }
     },
     {
@@ -2666,7 +2732,7 @@
       "category": "industry",
       "score": 28.9,
       "metrics": {
-        "points": 200,
+        "points": 201,
         "comments": 227
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
@@ -2697,7 +2763,7 @@
       ],
       "score": 29.8,
       "metrics": {
-        "points": 124,
+        "points": 125,
         "comments": 91
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
@@ -2782,8 +2848,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 561,
-        "comments": 445
+        "points": 569,
+        "comments": 447
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
       "ai": {
@@ -2838,7 +2904,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 4059
+        "stars": 5021
       },
       "aiAttempts": 1,
       "ai": {
@@ -2931,8 +2997,8 @@
       "category": "industry",
       "score": 35.1,
       "metrics": {
-        "points": 1128,
-        "comments": 242
+        "points": 1144,
+        "comments": 245
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
       "aiAttempts": 2

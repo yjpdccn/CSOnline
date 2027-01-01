@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T03:48:18.645Z",
+  "generatedAt": "2027-01-01T18:50:51.724Z",
   "since": "2026-10-31T06:03:03.162Z",
   "page": "https://yjpdccn.github.io/CSOnline/invest/",
   "ok": true,
@@ -8,7 +8,7 @@
     "indices": {
       "label": "指数行情",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "ndx",
@@ -71,7 +71,7 @@
     "gold": {
       "label": "黄金",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "gold",
@@ -84,7 +84,7 @@
         {
           "key": "xau",
           "name": "现货黄金",
-          "latest": "2026-12-31",
+          "latest": "2027-01-01",
           "expected": "2026-12-31",
           "refreshed": true,
           "stale": false
@@ -102,7 +102,7 @@
     "macro": {
       "label": "利率与汇率",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "cnbond",
@@ -115,7 +115,7 @@
         {
           "key": "dxy",
           "name": "美元指数",
-          "latest": "2026-12-31",
+          "latest": "2027-01-01",
           "expected": "2026-12-31",
           "refreshed": true,
           "stale": false
@@ -123,7 +123,7 @@
         {
           "key": "us10y",
           "name": "美债10年期收益率",
-          "latest": "2026-12-31",
+          "latest": "2027-01-01",
           "expected": "2026-12-31",
           "refreshed": true,
           "stale": false
@@ -139,7 +139,7 @@
         {
           "key": "usdcnh",
           "name": "美元/离岸人民币",
-          "latest": "2026-12-31",
+          "latest": "2027-01-01",
           "expected": "2026-12-31",
           "refreshed": true,
           "stale": false
@@ -149,7 +149,7 @@
     "etf": {
       "label": "场内价格",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "price:510300",
@@ -212,7 +212,7 @@
     "nav": {
       "label": "基金净值",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "nav:019172",
@@ -403,166 +403,166 @@
     "fundInfo": {
       "label": "申购状态与费率",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "info:019172",
           "name": "019172 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:016452",
           "name": "016452 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:096001",
           "name": "096001 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:008701",
           "name": "008701 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:008702",
           "name": "008702 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022459",
           "name": "022459 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022434",
           "name": "022434 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:110020",
           "name": "110020 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:007466",
           "name": "007466 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:110051",
           "name": "110051 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:050025",
           "name": "050025 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:510300",
           "name": "510300 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:512890",
           "name": "512890 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:518850",
           "name": "518850 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:518880",
           "name": "518880 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:513500",
           "name": "513500 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:513100",
           "name": "513100 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:006672",
           "name": "006672 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:501060",
           "name": "501060 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:022502",
           "name": "022502 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:015530",
           "name": "015530 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:021277",
           "name": "021277 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "info:000218",
           "name": "000218 申购状态与费率",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         }
@@ -571,7 +571,7 @@
     "valuation": {
       "label": "估值",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "valuation:ndx",
@@ -626,7 +626,7 @@
     "news": {
       "label": "新闻",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "source:wscn-global",
@@ -729,7 +729,7 @@
     "calendar": {
       "label": "财经日历",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "source:wscn-calendar",
@@ -748,7 +748,7 @@
     "strategy": {
       "label": "同类基金比较与公告",
       "ok": true,
-      "lastSuccess": "2027-01-01T03:48:18.645Z",
+      "lastSuccess": "2027-01-01T18:50:51.724Z",
       "items": [
         {
           "key": "peers",
@@ -760,14 +760,14 @@
         {
           "key": "notices",
           "name": "基金公告",
-          "latest": "2027-01-01T03:48:18.645Z",
+          "latest": "2027-01-01T18:50:51.724Z",
           "refreshed": true,
           "stale": false
         },
         {
           "key": "peer-status",
           "name": "同类 QDII 基金申购状态",
-          "latest": "2027-01-01T03:49:43.285Z",
+          "latest": "2027-01-01T18:51:32.225Z",
           "refreshed": true,
           "stale": false
         }
@@ -777,6 +777,16 @@
   "dataIssues": [],
   "alerts": [
     {
+      "key": "policy:1etpceasoyy",
+      "kind": "event",
+      "severity": "info",
+      "title": "特朗普计划将加拿大汽车及零部件关税提高至35%",
+      "detail": "华尔街见闻 等 4 家来源报道",
+      "at": "2026-12-31T21:17:55.000Z",
+      "url": "https://wallstreetcn.com/livenews/3224526",
+      "firstSeen": "2026-12-31T21:17:55.000Z"
+    },
+    {
       "key": "policy:1xrfqokwyad",
       "kind": "event",
       "severity": "info",
@@ -785,16 +795,6 @@
       "at": "2026-12-31T02:41:15.000Z",
       "url": "https://wallstreetcn.com/livenews/3223885",
       "firstSeen": "2026-12-31T02:41:15.000Z"
-    },
-    {
-      "key": "policy:2dbg7n12p4c",
-      "kind": "event",
-      "severity": "info",
-      "title": "国家发展改革委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
-      "detail": "新浪财经 等 4 家来源报道",
-      "at": "2026-12-29T10:45:00.000Z",
-      "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvace5608694.d.html",
-      "firstSeen": "2026-12-29T10:45:00.000Z"
     },
     {
       "key": "limit-down:096001:2026-12-31T18:39:40.675Z",
@@ -903,7 +903,7 @@
       "severity": "warn",
       "code": "022502",
       "title": "国泰黄金ETF联接E（022502） 是收销售服务费的份额",
-      "detail": "每年另收销售服务费 0.30%，长期持有时比 A 类多付这部分费用。",
+      "detail": "C/E 类份额每年另收销售服务费，长期持有时比 A 类多付这部分费用。",
       "firstSeen": "2026-10-31T06:03:03.162Z"
     },
     {
@@ -1023,13 +1023,13 @@
       "action": "replace",
       "severity": "warn",
       "title": "A组 · 国泰黄金ETF联接E（022502）",
-      "detail": "可以考虑换成华夏黄金ETF联接A（008701），同样投资黄金（跟踪上金所 Au99.99），每年费用 0.20%，比现在的 0.90%（含销售服务费 0.30%）低 0.70%；日限额 7500 万元，规模 86.8 亿元，成立 6 年。已持有的份额卖出前留意赎回费。仅供参考，不构成投资建议。",
+      "detail": "可以考虑换成华夏黄金ETF联接A（008701），同样投资黄金（跟踪上金所 Au99.99），每年费用 0.20%，比现在的 0.60% 低 0.40%；日限额 7500 万元，规模 86.8 亿元，成立 6 年。已持有的份额卖出前留意赎回费。仅供参考，不构成投资建议。",
       "code": "022502",
       "target": {
         "code": "008701",
         "name": "华夏黄金ETF联接A"
       },
-      "saving": 0.7,
+      "saving": 0.4,
       "firstSeen": "2026-10-31T10:39:25.583Z"
     },
     {
@@ -1054,13 +1054,14 @@
   },
   "run": {
     "trigger": "schedule",
-    "startedAt": "2027-01-01T03:48:18.646Z",
-    "scheduledFor": "2026-12-31T23:13:00.000Z",
-    "delayMinutes": 275
+    "startedAt": "2027-01-01T18:50:51.725Z",
+    "scheduledFor": "2027-01-01T11:13:00.000Z",
+    "delayMinutes": 458
   },
   "notifications": {
     "channel": "serverchan",
     "lastSentAt": "2027-01-01T03:48:18.645Z",
-    "issueUrl": "https://github.com/yjpdccn/CSOnline/issues/1"
+    "issueUrl": "https://github.com/yjpdccn/CSOnline/issues/1",
+    "heldSince": "2027-01-01T18:50:51.724Z"
   }
 }

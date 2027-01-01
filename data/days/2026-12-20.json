@@ -947,8 +947,34 @@
       "firstSeenAt": "2026-12-20T13:04:05.224Z",
       "day": "2026-12-20",
       "category": "model",
-      "score": 24,
-      "dupOf": "20cbn4w7qoq"
+      "score": 40,
+      "related": [
+        {
+          "id": "b71eo8f0v",
+          "sourceId": "leiphone",
+          "sourceName": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+          "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+          "publishedAt": "2026-12-21T09:08:00.000Z"
+        },
+        {
+          "id": "2e34ivzkkzq",
+          "sourceId": "36kr-flash",
+          "sourceName": "36氪快讯",
+          "url": "https://36kr.com/newsflashes/4121894738317320",
+          "title": "OpenAI高管否认GPT-6.3 Astra被“降智”",
+          "publishedAt": "2026-12-21T11:45:02.000Z"
+        }
+      ],
+      "story": {
+        "reports": 3,
+        "sources": [
+          "36kr-ai",
+          "leiphone",
+          "36kr-flash"
+        ],
+        "firstPublishedAt": "2026-12-20T05:00:00.000Z"
+      }
     },
     {
       "id": "s9l8z9kchf",
