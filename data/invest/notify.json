@@ -10,10 +10,10 @@
       "label": "国家发展改革委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
       "kind": "event"
     },
-    "alert:policy:1ri51rvw62k": {
-      "hash": "policy:1ri51rvw62k",
-      "label": "明年起我国将调整部分商品关税税率税目",
-      "kind": "event"
+    "alert:monthly:2027-01": {
+      "hash": "monthly:2027-01",
+      "label": "1月定投扣款核对",
+      "kind": "reminder"
     },
     "alert:stop:paused:019172": {
       "hash": "stop:paused:019172",
@@ -25,9 +25,9 @@
       "label": "南方纳斯达克100指数发起(QDII)A（016452）日限额下调",
       "kind": "suggestion"
     },
-    "alert:replace:008702:008701": {
-      "hash": "replace:008702:008701",
-      "label": "华夏黄金ETF联接C（008702）",
+    "alert:stop:limit:limit-down:096001:2026-12-31T18:39:40.675Z": {
+      "hash": "stop:limit:limit-down:096001:2026-12-31T18:39:40.675Z",
+      "label": "大成标普500等权重指数(QDII)A人民币（096001）日限额下调",
       "kind": "suggestion"
     },
     "alert:replace:007466:020602": {
@@ -50,11 +50,6 @@
       "label": "A组 · 国泰黄金ETF联接E（022502）",
       "kind": "suggestion"
     },
-    "alert:replace:021277:270023": {
-      "hash": "replace:021277:270023",
-      "label": "B组 · 广发全球精选股票(QDII)人民币C（021277）",
-      "kind": "suggestion"
-    },
     "alert:replace:000218:008701": {
       "hash": "replace:000218:008701",
       "label": "B组 · 国泰黄金ETF联接A（000218）",
@@ -63,6 +58,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2026-12-31T03:42:18.546Z",
-  "held": "2026-12-31T18:39:40.675Z"
+  "lastSentAt": "2027-01-01T03:48:18.645Z"
 }

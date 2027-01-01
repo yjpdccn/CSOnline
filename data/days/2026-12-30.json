@@ -16,9 +16,9 @@
       "day": "2026-12-30",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.7,
+      "score": 21,
       "metrics": {
-        "stars": 1014
+        "stars": 1086
       },
       "aiAttempts": 1,
       "ai": {
@@ -1308,8 +1308,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1415,
-        "comments": 605
+        "points": 1428,
+        "comments": 606
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
       "dupOf": "23zxzizlac3"
@@ -1955,6 +1955,30 @@
       }
     },
     {
+      "id": "1da9xec7dxx",
+      "key": "gh:luismdev/game-mechanics-skill",
+      "title": "luisMDev/game-mechanics-skill",
+      "url": "https://github.com/luisMDev/game-mechanics-skill",
+      "excerpt": "Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-30T01:21:27.000Z",
+      "firstSeenAt": "2027-01-01T03:48:18.645Z",
+      "day": "2026-12-30",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18.2,
+      "metrics": {
+        "stars": 639
+      },
+      "dupOf": "nn60r7k40w"
+    },
+    {
       "id": "19uicrshvrb",
       "key": "url:schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "title": "ChatGPT is not your friend",
@@ -1970,7 +1994,7 @@
       "score": 31.6,
       "metrics": {
         "points": 263,
-        "comments": 312
+        "comments": 316
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
       "aiAttempts": 2
@@ -2351,9 +2375,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 21,
+      "score": 21.1,
       "metrics": {
-        "upvotes": 50,
+        "upvotes": 51,
         "comments": 3
       },
       "ai": {
@@ -2363,6 +2387,25 @@
         "model": "glm-4.7-flash",
         "at": "2026-12-31T18:41:42.616Z"
       }
+    },
+    {
+      "id": "265t1kojfdy",
+      "key": "url:huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "lang": "en",
+      "sourceId": "hf-blog",
+      "sourceName": "Hugging Face 博客",
+      "sourceGroup": "official",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "dateOnly": true,
+      "firstSeenAt": "2027-01-01T03:48:18.645Z",
+      "day": "2026-12-30",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 30
     },
     {
       "id": "vqhgkiznjj",
@@ -2505,10 +2548,10 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 21.3,
+      "score": 21.4,
       "metrics": {
         "points": 109,
-        "comments": 29
+        "comments": 30
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51109718",
       "aiAttempts": 2
@@ -2581,7 +2624,7 @@
       "categoryLocked": true,
       "score": 24.4,
       "metrics": {
-        "stars": 9293,
+        "stars": 9690,
         "starsToday": 430
       },
       "ai": {
@@ -2639,7 +2682,7 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 788,
+        "points": 793,
         "comments": 370
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51107845",

@@ -1,28 +1,6 @@
 {
-  "updatedAt": "2026-12-31T18:39:40.675Z",
+  "updatedAt": "2027-01-01T03:48:18.645Z",
   "events": [
-    {
-      "id": "wscn-1605714",
-      "at": "2026-12-31T13:30:00.000Z",
-      "country": "美国",
-      "title": "12月26日当周首次申请失业救济人数(万人)",
-      "importance": 3,
-      "kind": "data",
-      "source": "华尔街见闻",
-      "previous": "18.1",
-      "forecast": "19",
-      "actual": "18.8",
-      "unit": "万人"
-    },
-    {
-      "id": "wscn-16100",
-      "at": "2026-12-31T16:00:00.000Z",
-      "country": "美国",
-      "title": "跨年休市：A股1月1日至3日休市、港股、美日韩1月1日休市",
-      "importance": 4,
-      "kind": "event",
-      "source": "华尔街见闻"
-    },
     {
       "id": "wscn-1605791",
       "at": "2027-01-04T01:45:00.000Z",
@@ -155,6 +133,17 @@
       "kind": "data",
       "source": "华尔街见闻",
       "unit": "万人"
+    },
+    {
+      "id": "wscn-1605887",
+      "at": "2027-01-15T13:30:00.000Z",
+      "country": "美国",
+      "title": "12月零售销售环比",
+      "importance": 3,
+      "kind": "data",
+      "source": "华尔街见闻",
+      "previous": "0",
+      "unit": "%"
     }
   ],
   "fomc": [
