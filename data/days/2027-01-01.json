@@ -15,7 +15,13 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "合肥公司出售量子实验室关键部件，清华、西湖大学采购。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "27u0iw4hoxd",
@@ -34,7 +40,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "微软提出SMAT，让Agent在协作中自主组织团队。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "q9f7ip77sb",
@@ -49,8 +61,14 @@
       "publishedAt": "2027-01-01T15:48:00.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "opensource",
-      "score": 22
+      "category": "industry",
+      "score": 22,
+      "ai": {
+        "summary": "Anthropic 管理严格，Karpathy 被曝不敢聊开源。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "xowdpeoshj",
@@ -64,13 +82,20 @@
       "publishedAt": "2027-01-01T15:42:20.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "opensource",
-      "score": 26.1,
+      "category": "industry",
+      "score": 31.8,
       "metrics": {
-        "points": 166,
-        "comments": 116
+        "points": 314,
+        "comments": 195
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51147905"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 时代 Show HN 的挫败感。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "1umrbr1lsco",
@@ -85,8 +110,14 @@
       "publishedAt": "2027-01-01T15:42:00.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "multimodal",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "英伟达等机构利用仿真数据训练AI物理世界理解能力。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "2a0ixb5bab1",
@@ -123,6 +154,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2027-01-01T09:38:59.000Z"
+      },
+      "ai": {
+        "summary": "OpenAI、Anthropic 隐私问题暴雷，Tibo 道歉。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
       }
     },
     {
@@ -138,8 +175,14 @@
       "publishedAt": "2027-01-01T15:31:00.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "industry",
-      "score": 22
+      "category": "paper",
+      "score": 22,
+      "ai": {
+        "summary": "清华、北邮团队发布 40 城蜂窝网络数据集。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "20bmxr9tbrx",
@@ -173,6 +216,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2027-01-01T05:42:07.364Z"
+      },
+      "ai": {
+        "summary": "OpenAI 连发 55 篇论文，挑战霍金赌局。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
       }
     },
     {
@@ -188,13 +237,19 @@
       "publishedAt": "2027-01-01T15:23:00.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "model",
+      "category": "opensource",
       "keywords": [
         "Agent",
         "语音",
         "具身智能"
       ],
-      "score": 28
+      "score": 22,
+      "ai": {
+        "summary": "开源 9B 完整 Robot-Use Agent 方案，回应 OpenAI Skydive。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "uvhfw87g27",
@@ -210,7 +265,13 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 28
+      "score": 28,
+      "ai": {
+        "summary": "马斯克发布 Grok 5，用 22 万张 GPU 训练 11 天。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "18pxd3n7g9b",
@@ -225,12 +286,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 32.9,
+      "score": 35.7,
       "metrics": {
-        "points": 334,
-        "comments": 257
+        "points": 436,
+        "comments": 390
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51147543"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "硅谷对 AI 的痴迷像宗教。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "25byvtjxrrz",
@@ -245,8 +313,8 @@
       "publishedAt": "2027-01-01T14:58:32.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "industry",
-      "score": 67.2,
+      "category": "model",
+      "score": 74.2,
       "related": [
         {
           "id": "6exfrrktm",
@@ -274,10 +342,49 @@
         ],
         "firstPublishedAt": "2026-12-31T02:52:44.000Z",
         "metrics": {
-          "likes": 357,
-          "points": 1028,
-          "comments": 259
+          "likes": 424,
+          "points": 1088,
+          "comments": 264
         }
+      },
+      "ai": {
+        "title": "River AI 推出 River-1 模型",
+        "summary": "River-1 在测试中击败所有开源模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "12m5yd1try5",
+      "key": "hn:51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a s…",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-01",
+      "category": "industry",
+      "keywords": [
+        "Agent",
+        "AI 编程"
+      ],
+      "score": 33.6,
+      "metrics": {
+        "points": 341,
+        "comments": 320
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "讨论如何避免 AI 锁定。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
       }
     },
     {
@@ -293,8 +400,14 @@
       "publishedAt": "2027-01-01T14:06:00.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
-      "category": "multimodal",
-      "score": 22
+      "category": "model",
+      "score": 28,
+      "ai": {
+        "summary": "爱思科技发布 Agnes 3.1 系列大模型。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "2azoqe1hz8p",
@@ -310,12 +423,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 25.9,
+      "score": 35.7,
       "metrics": {
-        "points": 122,
-        "comments": 259
+        "points": 435,
+        "comments": 924
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51146328"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "讨论 AI 取代开发者后的职业选择。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "ld184cv1z9",
@@ -331,7 +451,14 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "2027 年的新技术法律",
+        "summary": "新法律旨在限制 AI 和社交媒体对用户心理健康及能源的负面影响。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "r56esjjo2w",
@@ -347,12 +474,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 33.7,
+      "score": 34.9,
       "metrics": {
-        "points": 381,
-        "comments": 241
+        "points": 420,
+        "comments": 282
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51145835"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Anthropic 账号无法更改关联邮箱。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "1upavwqlmjo",
@@ -388,7 +522,14 @@
       "keywords": [
         "AI 编程"
       ],
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "OpenAI 桌面应用在隐私设置下仍上传本地代码",
+        "summary": "OpenAI 桌面应用在用户关闭分析功能后仍上传本地代码。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "1cc5auu5y1z",
@@ -404,7 +545,14 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "ai": {
+        "title": "Anthropic 披露涉及 Sift 的第二起 Claude 数据泄露事件",
+        "summary": "Anthropic 披露涉及 Sift 的第二起 Claude 数据泄露事件。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "tggj1xjh3y",
@@ -420,7 +568,13 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "蚂蚁集团孵化出估值60亿元的超级独角兽。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "1ajkv42pzb3",
@@ -453,7 +607,13 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "HBM4E量产竞赛开启，观察行业新博弈。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "rn537q20nv",
@@ -469,7 +629,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic首席技术官就隐私事件道歉，承诺整改。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "279e0zjuamn",
@@ -504,7 +670,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Strands Evals优化治理框架，提升智能体成功率。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "23e24qdruce",
@@ -520,12 +692,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 24.8,
+      "score": 25,
       "metrics": {
-        "points": 153,
-        "comments": 76
+        "points": 157,
+        "comments": 78
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51142125"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51142125",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "用户因 ChatGPT 产生幻觉而卸载，对编程感到绝望。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "11doygbuow4",
@@ -541,7 +720,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "机器人公司股东结构变化，客户成为重要股东。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "kromlbxcy2",
@@ -560,7 +745,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Grok利用2.9万个Agent造出曼哈顿，重回第一梯队。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "hy7tm6960q",
@@ -576,7 +767,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "华为乾崑智驾云端智算规模占全国2%。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "1mb2acjxvyf",
@@ -592,7 +789,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 24
+      "score": 24,
+      "ai": {
+        "summary": "马斯克用 22 万张 GPU 训练出 Grok 5，终结硅谷格局。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "1e4vqp67f81",
@@ -611,7 +814,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "假肢公司布局机器人灵巧手，抢占具身智能赛道。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "q9vkvgrbjx",
@@ -626,10 +835,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 25.3,
+      "score": 25.7,
       "metrics": {
-        "points": 186,
-        "comments": 46
+        "points": 194,
+        "comments": 49
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51141318",
       "ai": {
@@ -654,7 +863,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic股价跌超5%，美股科技股多数下跌。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "itzi7eh5hb",
@@ -670,7 +885,13 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 28
+      "score": 28,
+      "ai": {
+        "summary": "SpaceX 推出 Grok 5 测试版，回复速度提升约六成。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
     },
     {
       "id": "oq0pdh4qsk",
@@ -686,12 +907,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 25.8,
+      "score": 26.2,
       "metrics": {
-        "points": 149,
-        "comments": 140
+        "points": 156,
+        "comments": 144
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51140488"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Anthropic 近期一系列不受欢迎的决策。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "1ai7ic1dn9h",
@@ -738,8 +966,8 @@
         ],
         "firstPublishedAt": "2026-12-31T20:43:39.000Z",
         "metrics": {
-          "points": 1180,
-          "comments": 826
+          "points": 1207,
+          "comments": 843
         }
       },
       "ai": {
@@ -763,10 +991,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 28.5,
+      "score": 28.7,
       "metrics": {
-        "points": 208,
-        "comments": 169
+        "points": 212,
+        "comments": 178
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
       "ai": {
@@ -791,10 +1019,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 35.8,
+      "score": 36,
       "metrics": {
-        "points": 518,
-        "comments": 328
+        "points": 536,
+        "comments": 350
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
       "ai": {
@@ -818,10 +1046,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 39.3,
+      "score": 39.4,
       "metrics": {
-        "points": 405,
-        "comments": 162
+        "points": 410,
+        "comments": 164
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
       "ai": {
@@ -854,7 +1082,7 @@
       "metrics": {
         "stars": 995
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "该项目提供免费 AI 图像和真实视频生成工具的推荐。",
         "category": "opensource",
@@ -884,7 +1112,7 @@
       "metrics": {
         "stars": 864
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "该项目用于对比 Wan 2.2 文生视频和图生视频的成本。",
         "category": "opensource",
@@ -907,8 +1135,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1180,
-        "comments": 826
+        "points": 1207,
+        "comments": 843
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
       "dupOf": "1ai7ic1dn9h"
@@ -949,12 +1177,19 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 21.2,
+      "score": 21.4,
       "metrics": {
-        "points": 102,
-        "comments": 36
+        "points": 105,
+        "comments": 37
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51137617"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51137617",
+      "ai": {
+        "title": "Google 在 AI 竞赛中视用户同意为障碍，导致 10 亿美元误判",
+        "summary": "Google 在 AI 竞赛中忽视用户同意，面临 10 亿美元罚款。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "lpmni41sp0",
@@ -969,9 +1204,9 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 32,
+      "score": 32.1,
       "metrics": {
-        "points": 334,
+        "points": 339,
         "comments": 177
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
@@ -1003,7 +1238,7 @@
       ],
       "score": 22.3,
       "metrics": {
-        "stars": 9043,
+        "stars": 9178,
         "starsToday": 313
       },
       "aiAttempts": 2,
@@ -1032,8 +1267,8 @@
       ],
       "score": 35.3,
       "metrics": {
-        "points": 1028,
-        "comments": 259
+        "points": 1088,
+        "comments": 264
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51136885",
       "ai": {
@@ -1101,6 +1336,12 @@
           "36kr-ai"
         ],
         "firstPublishedAt": "2026-12-31T16:12:00.000Z"
+      },
+      "ai": {
+        "summary": "2027 年第一天，全球 AI 大佬立下开年 Flag。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
       }
     }
   ]

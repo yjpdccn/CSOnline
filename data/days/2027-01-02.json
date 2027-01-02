@@ -2,6 +2,290 @@
   "day": "2027-01-02",
   "items": [
     {
+      "id": "2ao64ccmt33",
+      "key": "url:36kr.com/newsflashes/4138344593188616",
+      "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+      "url": "https://36kr.com/newsflashes/4138344593188616",
+      "excerpt": "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称，团队已确认Codex Desktop存在数据收集漏洞。由于应用中负责在每轮任务结束后处理Git代码差异的程序采用了不同于其他分析功能的代码路径，遗漏了对用户隐私设置的检查，导致该应用自2026年6月起，即使用户关闭分析功能，仍会向OpenAI服务器上传本地代码变更内容。 索蒂奥表示，上传至服务器的数据未经处理，也未被使用。对于已关闭模型训练功能的用户，OpenAI确认相关数据未用于模型训练，且…",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T03:00:37.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI 承认 Codex Desktop 违规上传代码，关闭功能后仍收集数据。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "2sg3uic4tf",
+      "key": "url:infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "title": "AI 系统测试：新场景下的同源技术",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T03:00:00.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "AI 系统测试：新场景下的同源技术。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "ty4x8m5poy",
+      "key": "url:36kr.com/p/4138269689128707",
+      "title": "美国最聪明的一批人，开始「抢着」来中国了",
+      "url": "https://36kr.com/p/4138269689128707",
+      "excerpt": "追求确定性",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T02:30:16.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "美国 AI 人才开始涌入中国，寻求确定性。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "1d374sho47p",
+      "key": "url:36kr.com/p/4138331240392196",
+      "title": "连韦神都被 AI 逼急了，8 年心血 422 页论文紧急交卷，只因有人靠 AI 抢跑",
+      "url": "https://36kr.com/p/4138331240392196",
+      "excerpt": "AI 越会做数学，数学家越焦虑了",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T02:13:59.518Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "韦神因 AI 抢跑，紧急交出 8 年心血的 422 页论文。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "13s47g06tg",
+      "key": "url:infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "lang": "zh",
+      "sourceId": "infoq-cn",
+      "sourceName": "InfoQ 中文",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T02:00:00.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "opensource",
+      "score": 18,
+      "ai": {
+        "summary": "Exact：面向 AI 原生的语言与框架，用于构建跨平台应用。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "1h92fjr09ld",
+      "key": "url:36kr.com/newsflashes/4138271014577664",
+      "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
+      "url": "https://36kr.com/newsflashes/4138271014577664",
+      "excerpt": "马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指令，协调人形机器人的各项动作。杨立昆此前质疑以大语言模型为核心的机器人技术路线，认为世界模型、JEPA及规划技术更适合机器人。（财联社）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T01:20:48.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18,
+      "ai": {
+        "summary": "马斯克指出机器人 AI 难题在于海量视觉信息的实时处理。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "1jun10bkwu6",
+      "key": "url:36kr.com/p/4138259945448967",
+      "title": "突发，Anthropic新规：今日起未满18岁禁用Claude",
+      "url": "https://36kr.com/p/4138259945448967",
+      "excerpt": "和Claude聊天，得先自证成年",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T01:00:23.149Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic 新规：未满 18 岁用户禁用 Claude。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "1nvddobot56",
+      "key": "url:36kr.com/p/4137839154292482",
+      "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+      "url": "https://36kr.com/p/4137839154292482",
+      "excerpt": "白领的复购率和忠诚率最高",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T01:00:00.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18,
+      "ai": {
+        "summary": "AI 按摩机器人已能赚钱，白领复购率高。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "4r4mnjve1k",
+      "key": "url:geekpark.net/news/376246",
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+      "url": "http://www.geekpark.net/news/376246",
+      "excerpt": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 · 马斯克（Elon Musk）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条「通往第一的清晰路径」。 昨日，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型，目前已经向部分企业团队开放 API 调用。 SpaceXSI 称，在针对 SpaceX 和特斯拉真实工程任务设计的基准测试中，Grok 5 的表现超过所有公开发布的前沿模型，让 SpaceX 跻身…",
+      "lang": "zh",
+      "sourceId": "geekpark",
+      "sourceName": "极客公园",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T00:15:10.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "score": 18,
+      "ai": {
+        "summary": "马斯克称 Grok 5 正在高速进化，SpaceX 发布测试版。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:44.554Z"
+      }
+    },
+    {
+      "id": "d4ex3be5mf",
+      "key": "url:simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your c…",
+      "lang": "en",
+      "sourceId": "simonw",
+      "sourceName": "Simon Willison",
+      "sourceGroup": "blogger",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 14,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "2026 年是 LLM 工具循环的一年。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "12a0grs0z4u",
+      "key": "url:theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the m…",
+      "lang": "en",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "keywords": [
+        "语音"
+      ],
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Plaud 语音记录器可能遭遇黑客入侵。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "1z6s1omqlbv",
+      "key": "arxiv:2612.49265",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "keywords": [
+        "语音"
+      ],
+      "score": 23.9,
+      "metrics": {
+        "points": 162,
+        "comments": 31
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152038",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "仅用 18 KiB C 代码实现语音检测。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
       "id": "1eh2qrjni4t",
       "key": "gh:t8y2/motty",
       "title": "t8y2/motty",
@@ -21,8 +305,15 @@
       ],
       "score": 18.3,
       "metrics": {
-        "stars": 6806,
+        "stars": 6990,
         "starsToday": 160
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "motty 是集 SSH、AI 助手于一体的桌面应用。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
       }
     },
     {
@@ -46,8 +337,15 @@
       ],
       "score": 20.2,
       "metrics": {
-        "stars": 14622,
+        "stars": 14809,
         "starsToday": 225
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "使用开源模型构建语音代理。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
       }
     },
     {
@@ -68,10 +366,17 @@
       "keywords": [
         "Agent"
       ],
-      "score": 23.5,
+      "score": 23.9,
       "metrics": {
-        "stars": 56448,
-        "starsToday": 374
+        "stars": 56798,
+        "starsToday": 397
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "DavidHDev/react-bits 是最大的 React 组件库。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
       }
     },
     {
@@ -88,7 +393,41 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "文章教你如何重新掌控社交媒体信息流。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "1tlzrw3upwq",
+      "key": "url:twitter.com/Senerman/status/2138786177440219534",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T17:37:41.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 29.4,
+      "metrics": {
+        "points": 283,
+        "comments": 91
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51149357",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "SpaceX 收购了 Grok 的所有输入数据。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "14051qw9f2b",
@@ -103,11 +442,18 @@
       "publishedAt": "2027-01-01T17:12:50.000Z",
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-02",
-      "category": "agent",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "AI 使网络攻击更廉价易自动化。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "cenz0sal4h",
@@ -123,7 +469,68 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-02",
       "category": "industry",
-      "score": 15
+      "score": 15,
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "Anthropic 误将聊天和位置数据发送给第三方。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "1naju79mthv",
+      "key": "url:lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T16:38:30.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "score": 29.3,
+      "metrics": {
+        "points": 274,
+        "comments": 97
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148557",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "新版 Claude 更愿意实施用户追踪。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
+    },
+    {
+      "id": "gej7ut0fus",
+      "key": "url:forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T16:24:32.000Z",
+      "firstSeenAt": "2027-01-02T03:28:39.764Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 23.7,
+      "metrics": {
+        "points": 104,
+        "comments": 145
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148392",
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "讨论《十字军之王 III》与 AI 的使用。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     },
     {
       "id": "1wje6atq2lr",
@@ -139,7 +546,14 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-02",
       "category": "model",
-      "score": 25
+      "score": 25,
+      "ai": {
+        "title": "SpaceXSI 发布 Grok 5 测试版缩小与 OpenAI 差距",
+        "summary": "Grok 5 作为旗舰模型发布，在编码等领域表现提升。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:18.355Z"
+      }
     }
   ]
 }

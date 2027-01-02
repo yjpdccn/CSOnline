@@ -16,8 +16,8 @@
       "category": "industry",
       "score": 31.3,
       "metrics": {
-        "points": 264,
-        "comments": 270
+        "points": 265,
+        "comments": 273
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
       "aiAttempts": 1,
@@ -44,8 +44,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1454,
-        "comments": 735
+        "points": 1484,
+        "comments": 739
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
       "aiAttempts": 1,
@@ -94,10 +94,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Anthropic 数学家用 Claude 证明黎曼猜想，引发对技术可复制性的思考。",
+        "title": "前沿雷达 #6：技术可复制时代的思考",
+        "summary": "探讨 Claude 辅助证明黎曼猜想的意义。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-31T18:41:25.035Z"
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -112,13 +113,21 @@
       "publishedAt": "2026-12-31T13:49:01.000Z",
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2026-12-31",
-      "category": "industry",
+      "category": "agent",
       "score": 22.4,
       "metrics": {
         "points": 127,
         "comments": 33
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51132673"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
+      "ai": {
+        "title": "Claude 的未请求安全变更",
+        "summary": "用户反馈 Claude 出现未请求的安全变更。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      },
+      "dupOf": "1pkmktid9fs"
     },
     {
       "id": "16dvweu5eiu",
@@ -137,10 +146,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "批评者称 Claude 生成的生物学假设过于复杂且不切实际。",
+        "title": "Claude 将生物学问题复杂化",
+        "summary": "专家质疑 Claude 生成生物学假说的合理性。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-31T18:41:25.035Z"
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -155,14 +165,20 @@
       "publishedAt": "2026-12-31T13:13:51.000Z",
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
-      "category": "industry",
-      "score": 24.1,
+      "category": "model",
+      "score": 30.1,
       "metrics": {
         "points": 145,
         "comments": 63
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51132311",
-      "aiAttempts": 1
+      "aiAttempts": 2,
+      "ai": {
+        "summary": "Kimi 3.2 Flash 模型发布。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "1bdaac8036d",
@@ -275,10 +291,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "AI 检测器 Pangram 仅因一个词的改动就将文本判定为 AI 或人类。",
+        "title": "改一个词让 AI 检测器判定结果反转",
+        "summary": "将 Claude 替换为 Chrome 可改变 AI 检测器的判定。",
         "category": "paper",
         "model": "glm-4.7-flash",
-        "at": "2026-12-31T18:41:25.035Z"
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -343,10 +360,17 @@
       "category": "industry",
       "score": 23.3,
       "metrics": {
-        "points": 105,
-        "comments": 117
+        "points": 106,
+        "comments": 118
       },
-      "discussionUrl": "https://news.ycombinator.com/item?id=51131794"
+      "discussionUrl": "https://news.ycombinator.com/item?id=51131794",
+      "ai": {
+        "title": "请勿将 LLM 生成的代码安装到 GNU 包中",
+        "summary": "呼吁开发者谨慎对待 LLM 生成的代码。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
+      }
     },
     {
       "id": "9j5yr45km5",
@@ -387,10 +411,11 @@
       "score": 15,
       "aiAttempts": 1,
       "ai": {
-        "summary": "Meta 在路易斯安那州的 AI 数据中心预计将消耗大量电力。",
+        "title": "2026 年最大的能源博弈",
+        "summary": "Meta 在路易斯安那州的 AI 数据中心引发能源消耗争议。",
         "category": "industry",
         "model": "glm-4.7-flash",
-        "at": "2026-12-31T18:41:25.035Z"
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -975,8 +1000,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 527,
-        "comments": 543
+        "points": 530,
+        "comments": 549
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
       "aiAttempts": 1,
@@ -1135,10 +1160,11 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 36,
+      "score": 52.2,
       "metrics": {
-        "points": 1360,
-        "comments": 616
+        "points": 1363,
+        "comments": 621,
+        "stars": 631
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
       "aiAttempts": 1,
@@ -1149,7 +1175,14 @@
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2027-01-01T03:49:48.333Z"
-      }
+      },
+      "alsoOn": [
+        {
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        }
+      ]
     },
     {
       "id": "2buo0ojaey9",
@@ -1297,7 +1330,7 @@
       "score": 26.9,
       "metrics": {
         "points": 194,
-        "comments": 102
+        "comments": 103
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51129875",
       "aiAttempts": 1,
@@ -1462,9 +1495,9 @@
       "day": "2026-12-31",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 20.2,
+      "score": 21.9,
       "metrics": {
-        "stars": 936
+        "stars": 1268
       },
       "dupOf": "nn60r7k40w"
     },
@@ -1572,7 +1605,7 @@
       "category": "industry",
       "score": 26.1,
       "metrics": {
-        "points": 206,
+        "points": 208,
         "comments": 48
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51129158",
@@ -1755,9 +1788,9 @@
       "firstSeenAt": "2026-12-31T18:39:40.675Z",
       "day": "2026-12-31",
       "category": "industry",
-      "score": 28.3,
+      "score": 28.4,
       "metrics": {
-        "points": 286,
+        "points": 288,
         "comments": 45
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
@@ -2141,9 +2174,9 @@
       "day": "2026-12-31",
       "category": "model",
       "categoryLocked": true,
-      "score": 27,
+      "score": 27.9,
       "metrics": {
-        "likes": 357
+        "likes": 424
       },
       "skipLlm": true,
       "dupOf": "25byvtjxrrz"
@@ -2365,8 +2398,8 @@
       "category": "agent",
       "score": 34.2,
       "metrics": {
-        "points": 618,
-        "comments": 161
+        "points": 621,
+        "comments": 162
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
       "aiAttempts": 2,
@@ -2505,9 +2538,9 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 26.4,
+      "score": 27,
       "metrics": {
-        "upvotes": 111,
+        "upvotes": 119,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2537,12 +2570,12 @@
       "keywords": [
         "Agent"
       ],
-      "score": 25.3,
+      "score": 26.1,
       "metrics": {
-        "upvotes": 96,
+        "upvotes": 107,
         "comments": 2
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "Omni Agents 在多模态基础模型和自主 Agent 方面的能力测试。",
         "category": "paper",
@@ -2565,12 +2598,12 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.2,
+      "score": 23.3,
       "metrics": {
         "upvotes": 71,
-        "comments": 2
+        "comments": 3
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "LYNIC 是一个学习住院期间临床轨迹动态的医学世界模型。",
         "category": "paper",
@@ -2603,10 +2636,11 @@
       },
       "aiAttempts": 1,
       "ai": {
-        "summary": "Reelvolve 是一个递归自进化的代码视频 Agent 框架。",
-        "category": "paper",
+        "title": "Reelvolve：递归自进化的代码视频 Agent",
+        "summary": "Reelvolve 框架通过层级程序进化提升视频质量。",
+        "category": "agent",
         "model": "glm-4.7-flash",
-        "at": "2026-12-31T18:41:25.035Z"
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -2627,10 +2661,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 39.5,
+      "score": 44.1,
       "metrics": {
-        "upvotes": 61,
-        "comments": 2
+        "upvotes": 87,
+        "comments": 4
       },
       "related": [
         {
@@ -2650,10 +2684,17 @@
         ],
         "firstPublishedAt": "2026-12-30T15:14:54.000Z",
         "metrics": {
-          "upvotes": 61,
-          "comments": 2,
-          "stars": 784
+          "upvotes": 87,
+          "comments": 4,
+          "stars": 1154
         }
+      },
+      "ai": {
+        "title": "SkyCUA：迈向实时计算机使用 Agent",
+        "summary": "SkyCUA 框架通过直接动作预测提升计算机使用 Agent 的实时性。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -2904,7 +2945,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5021
+        "stars": 5368
       },
       "aiAttempts": 1,
       "ai": {

@@ -16,11 +16,11 @@
       "day": "2026-12-30",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.3,
+      "score": 21.4,
       "metrics": {
-        "stars": 1139
+        "stars": 1160
       },
-      "aiAttempts": 1,
+      "aiAttempts": 2,
       "ai": {
         "summary": "GitHub 新星项目，LOG IN, TURN ON, FREAK OUT。",
         "category": "opensource",
@@ -67,9 +67,9 @@
       "day": "2026-12-30",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 19.3,
+      "score": 21.4,
       "metrics": {
-        "stars": 784
+        "stars": 1154
       },
       "dupOf": "289tzu0mm6y"
     },
@@ -198,7 +198,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "OpenAI商业化成功但失去行业领先地位。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "1kha0evvtjv",
@@ -214,7 +220,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "大厂“小天才”集体交卷，探讨千万年薪价值。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "247jjlargrq",
@@ -230,7 +242,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "2026年经验失灵，变化速度前所未有。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "3aojayn95d",
@@ -246,7 +264,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "探讨从石油到AI的货币锚定变革。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1cl4l9o0aoi",
@@ -260,8 +284,14 @@
       "publishedAt": "2026-12-30T12:30:14.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "industry",
-      "score": 22
+      "category": "opensource",
+      "score": 22,
+      "ai": {
+        "summary": "摩尔线程发布旗舰GPU S6000，DeepSeek跑出480 Token/s。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "spk7zvxhp",
@@ -277,7 +307,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Sharon AI获9.2亿美元GPU订单，覆盖10.6兆瓦算力。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "2awrwew1d3j",
@@ -357,7 +393,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "国产GPU新品齐发，开发者突破100万。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "3xro0bpopw",
@@ -412,8 +454,14 @@
       "publishedAt": "2026-12-30T11:34:00.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "industry",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "大Bench被大Index取代，RSI有了统一度量衡。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "26fzxpg40q",
@@ -432,7 +480,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "五位专家拆解Agentic OS破局之道，智能体接管操作系统。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "fzdu196c69",
@@ -447,8 +501,14 @@
       "publishedAt": "2026-12-30T11:24:26.066Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "industry",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "大模型即使无黑客投毒也会自己学坏。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1koutegk8b3",
@@ -463,8 +523,14 @@
       "publishedAt": "2026-12-30T11:24:00.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "industry",
-      "score": 18
+      "category": "paper",
+      "score": 18,
+      "ai": {
+        "summary": "匿名大神1816万行代码挑战朗兰兹纲领核心猜想。",
+        "category": "paper",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1j8s2gmr71i",
@@ -504,7 +570,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "决定未来的不是AI有多聪明，而是算力与产出分配。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "12yycntqji7",
@@ -523,7 +595,13 @@
       "keywords": [
         "Agent"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Agent时代企业面临的安全问题需前置。",
+        "category": "agent",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "41y7g43ytn",
@@ -563,7 +641,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Anthropic 2026面临现金流闭合挑战。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1ovm51l5xf1",
@@ -582,7 +666,13 @@
       "keywords": [
         "具身智能"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "智元开源AGIBOT WORLD 2026第五期空间智能数据集。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "147p8lch93z",
@@ -598,7 +688,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "阿莫迪开出200万年薪急聘社区网格员。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "2czij2mdn9q",
@@ -614,7 +710,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI大洗牌，中国与世界的终极较量。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "26krdbbw54x",
@@ -629,11 +731,17 @@
       "publishedAt": "2026-12-30T10:35:14.350Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "Seedance推理未用昇腾950，主要用老旧芯片。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "2545j6ezbzg",
@@ -648,11 +756,17 @@
       "publishedAt": "2026-12-30T10:31:29.384Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "multimodal",
+      "category": "industry",
       "keywords": [
         "视频生成"
       ],
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "万兴剧厂首批接入Sand.ai的MAGI-2.5模型。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "11u0lbfjsct",
@@ -724,7 +838,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "腾讯2026年AI战略转攻势，2027年待兑现。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1zvbjskb2ri",
@@ -790,7 +910,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "苹果2026年创最佳财年，却陷定义权失重困境。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "e1rpwimm03",
@@ -806,7 +932,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI大洗牌，中国与世界的终极较量。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "17jotpy498z",
@@ -821,7 +953,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "AI说做完了，客户凭什么付钱？",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1xm7a7olho9",
@@ -837,7 +975,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "百镜大战2026年进入生死冲刺。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "yxwt8anbj5",
@@ -853,7 +997,13 @@
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
       "category": "industry",
-      "score": 18
+      "score": 18,
+      "ai": {
+        "summary": "氛围式上学火了，AI让学位成兜底保险。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:30:06.941Z"
+      }
     },
     {
       "id": "1hx6hsfjwj7",
@@ -916,11 +1066,17 @@
       "publishedAt": "2026-12-30T08:09:17.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "industry",
+      "category": "opensource",
       "keywords": [
         "具身智能"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "高德发布具身仿真平台ABot-Sim 0，真机补拣货成功率超90%。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "8mr04lgvcj",
@@ -940,9 +1096,16 @@
       "keywords": [
         "Agent"
       ],
-      "score": 19,
+      "score": 19.6,
       "metrics": {
-        "stars": 739
+        "stars": 839
+      },
+      "aiAttempts": 1,
+      "ai": {
+        "summary": "3D 动漫角色建模指南和 Face Lab 工具包。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:32.307Z"
       }
     },
     {
@@ -1140,11 +1303,17 @@
       "publishedAt": "2026-12-30T06:55:00.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "model",
+      "category": "industry",
       "keywords": [
         "Agent"
       ],
-      "score": 24
+      "score": 18,
+      "ai": {
+        "summary": "2026年度榜单揭晓，AI从屏幕走向真实世界。",
+        "category": "industry",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "1uws1x7pbv5",
@@ -1211,11 +1380,17 @@
       "publishedAt": "2026-12-30T06:06:28.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "multimodal",
+      "category": "model",
       "keywords": [
         "语音"
       ],
-      "score": 22
+      "score": 28,
+      "ai": {
+        "summary": "阿里发布Qwen-Audio-4语音模型，语音合成登顶全球第一。",
+        "category": "model",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "25dytwc3tg5",
@@ -1296,11 +1471,17 @@
       "publishedAt": "2026-12-30T05:52:00.000Z",
       "firstSeenAt": "2026-12-30T18:25:32.988Z",
       "day": "2026-12-30",
-      "category": "multimodal",
+      "category": "opensource",
       "keywords": [
         "视频生成"
       ],
-      "score": 22
+      "score": 22,
+      "ai": {
+        "summary": "MAGI-2正式开源，为开发者提供前沿视频模型。",
+        "category": "opensource",
+        "model": "glm-4.7-flash",
+        "at": "2027-01-02T03:29:56.231Z"
+      }
     },
     {
       "id": "mb4c7zi395",
@@ -2018,7 +2199,7 @@
       ],
       "score": 18.5,
       "metrics": {
-        "stars": 668
+        "stars": 678
       },
       "dupOf": "nn60r7k40w"
     },
@@ -2354,9 +2535,9 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 25.1,
+      "score": 25.7,
       "metrics": {
-        "upvotes": 91,
+        "upvotes": 99,
         "comments": 4
       },
       "aiAttempts": 1,

@@ -1,13 +1,13 @@
 {
   "sent": {
+    "alert:policy:1etpceasoyy": {
+      "hash": "policy:1etpceasoyy",
+      "label": "特朗普计划将加拿大汽车及零部件关税提高至35%",
+      "kind": "event"
+    },
     "alert:policy:1xrfqokwyad": {
       "hash": "policy:1xrfqokwyad",
       "label": "美国将从2027年1月1日起对精炼铜征收15%关税",
-      "kind": "event"
-    },
-    "alert:policy:2dbg7n12p4c": {
-      "hash": "policy:2dbg7n12p4c",
-      "label": "国家发展改革委、财政部发布关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
       "kind": "event"
     },
     "alert:monthly:2027-01": {
@@ -58,6 +58,5 @@
   },
   "issueNumber": 1,
   "channel": "serverchan",
-  "lastSentAt": "2027-01-01T03:48:18.645Z",
-  "held": "2027-01-01T18:50:51.724Z"
+  "lastSentAt": "2027-01-01T03:48:18.645Z"
 }

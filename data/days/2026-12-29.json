@@ -704,11 +704,11 @@
       "keywords": [
         "Agent"
       ],
-      "score": 49,
+      "score": 50.3,
       "metrics": {
         "points": 199,
         "comments": 55,
-        "stars": 2075
+        "stars": 2546
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
       "alsoOn": [
@@ -1037,7 +1037,7 @@
       ],
       "score": 25.2,
       "metrics": {
-        "stars": 2171
+        "stars": 2177
       },
       "ai": {
         "title": "GFlow for AI Agents：开源 Windows 工作室",
@@ -2219,12 +2219,34 @@
       "firstSeenAt": "2026-12-29T04:39:16.490Z",
       "day": "2026-12-29",
       "category": "industry",
-      "score": 18,
+      "score": 38.4,
       "ai": {
         "summary": "Anthropic 工程负责人警告：大模型升级将导致一批创业公司消失",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2026-12-29T18:46:44.713Z"
+      },
+      "related": [
+        {
+          "id": "gpsl5jfttz",
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51132673",
+          "title": "Claude 的未请求安全变更",
+          "publishedAt": "2026-12-31T13:49:01.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "hackernews"
+        ],
+        "firstPublishedAt": "2026-12-29T02:03:53.771Z",
+        "metrics": {
+          "points": 127,
+          "comments": 33
+        }
       }
     },
     {
