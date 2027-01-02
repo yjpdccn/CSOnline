@@ -83,10 +83,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 31.8,
+      "score": 35.1,
       "metrics": {
-        "points": 314,
-        "comments": 195
+        "points": 448,
+        "comments": 256
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
       "aiAttempts": 1,
@@ -286,10 +286,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 35.7,
+      "score": 36,
       "metrics": {
-        "points": 436,
-        "comments": 390
+        "points": 471,
+        "comments": 440
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
       "aiAttempts": 1,
@@ -314,7 +314,7 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 74.2,
+      "score": 75.1,
       "related": [
         {
           "id": "6exfrrktm",
@@ -342,9 +342,9 @@
         ],
         "firstPublishedAt": "2026-12-31T02:52:44.000Z",
         "metrics": {
-          "likes": 424,
-          "points": 1088,
-          "comments": 264
+          "likes": 480,
+          "points": 1146,
+          "comments": 274
         }
       },
       "ai": {
@@ -354,6 +354,23 @@
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:18.355Z"
       }
+    },
+    {
+      "id": "avtebow2gx",
+      "key": "url:qbitai.com/2027/01/520632.html",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "excerpt": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T14:33:22.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "multimodal",
+      "score": 22,
+      "dupOf": "12yxi0im8n0"
     },
     {
       "id": "12m5yd1try5",
@@ -373,10 +390,10 @@
         "Agent",
         "AI 编程"
       ],
-      "score": 33.6,
+      "score": 36,
       "metrics": {
-        "points": 341,
-        "comments": 320
+        "points": 700,
+        "comments": 623
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
       "aiAttempts": 1,
@@ -401,12 +418,30 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 28,
+      "score": 36,
       "ai": {
         "summary": "爱思科技发布 Agnes 3.1 系列大模型。",
         "category": "model",
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:44.554Z"
+      },
+      "related": [
+        {
+          "id": "avtebow2gx",
+          "sourceId": "qbitai",
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "publishedAt": "2027-01-01T14:33:22.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "qbitai"
+        ],
+        "firstPublishedAt": "2027-01-01T14:06:00.000Z"
       }
     },
     {
@@ -423,10 +458,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 35.7,
+      "score": 36,
       "metrics": {
-        "points": 435,
-        "comments": 924
+        "points": 594,
+        "comments": 1153
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
       "aiAttempts": 1,
@@ -474,10 +509,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 34.9,
+      "score": 35.2,
       "metrics": {
-        "points": 420,
-        "comments": 282
+        "points": 431,
+        "comments": 296
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
       "aiAttempts": 1,
@@ -532,6 +567,38 @@
       }
     },
     {
+      "id": "y2qandyxkd",
+      "key": "url:qbitai.com/2027/01/520618.html",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "excerpt": "岁月静好的数据也能训出“降临派”AI。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T08:24:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "paper",
+      "score": 18
+    },
+    {
+      "id": "1u03tea3gfd",
+      "key": "url:qbitai.com/2027/01/520603.html",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "excerpt": "16张卡单月抠出10万利润",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T08:22:55.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "opensource",
+      "score": 22
+    },
+    {
       "id": "1cc5auu5y1z",
       "key": "url:the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
@@ -575,6 +642,73 @@
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:56.231Z"
       }
+    },
+    {
+      "id": "1fouxntc42x",
+      "key": "url:qbitai.com/2027/01/520542.html",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "excerpt": "刚道歉又翻车了……",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T07:36:24.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "39ua628ui9",
+      "key": "url:qbitai.com/2027/01/520518.html",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "excerpt": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T07:35:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1v7ct8ucdqf",
+      "key": "url:qbitai.com/2027/01/520502.html",
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "url": "https://www.qbitai.com/2027/01/520502.html",
+      "excerpt": "每天摄入的热量少了，身体里的什么变了？",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T07:33:15.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "2ei1aoguoaf",
+      "key": "url:qbitai.com/2027/01/520456.html",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "url": "https://www.qbitai.com/2027/01/520456.html",
+      "excerpt": "Siri这下怕是真要提前退休了。",
+      "lang": "zh",
+      "sourceId": "qbitai",
+      "sourceName": "量子位",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-01T07:31:09.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "multimodal",
+      "keywords": [
+        "语音"
+      ],
+      "score": 22
     },
     {
       "id": "1ajkv42pzb3",
@@ -692,10 +826,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 25,
+      "score": 25.1,
       "metrics": {
-        "points": 157,
-        "comments": 78
+        "points": 159,
+        "comments": 79
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51142125",
       "aiAttempts": 1,
@@ -835,9 +969,9 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 25.7,
+      "score": 25.8,
       "metrics": {
-        "points": 194,
+        "points": 196,
         "comments": 49
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51141318",
@@ -894,6 +1028,30 @@
       }
     },
     {
+      "id": "om5yafc82m",
+      "key": "arxiv:2612.39189",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "excerpt": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-01",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "Agent"
+      ],
+      "score": 21.3,
+      "metrics": {
+        "upvotes": 52,
+        "comments": 3
+      }
+    },
+    {
       "id": "oq0pdh4qsk",
       "key": "hn:51140488",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
@@ -907,10 +1065,10 @@
       "firstSeenAt": "2027-01-01T18:50:51.724Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 26.2,
+      "score": 26.3,
       "metrics": {
-        "points": 156,
-        "comments": 144
+        "points": 158,
+        "comments": 145
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
       "aiAttempts": 1,
@@ -966,8 +1124,8 @@
         ],
         "firstPublishedAt": "2026-12-31T20:43:39.000Z",
         "metrics": {
-          "points": 1207,
-          "comments": 843
+          "points": 1215,
+          "comments": 853
         }
       },
       "ai": {
@@ -991,10 +1149,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 28.7,
+      "score": 28.9,
       "metrics": {
-        "points": 212,
-        "comments": 178
+        "points": 216,
+        "comments": 183
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
       "ai": {
@@ -1021,8 +1179,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 536,
-        "comments": 350
+        "points": 544,
+        "comments": 358
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
       "ai": {
@@ -1046,10 +1204,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "model",
-      "score": 39.4,
+      "score": 39.5,
       "metrics": {
-        "points": 410,
-        "comments": 164
+        "points": 412,
+        "comments": 165
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
       "ai": {
@@ -1078,9 +1236,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 20.5,
+      "score": 23.4,
       "metrics": {
-        "stars": 995
+        "stars": 1625
       },
       "aiAttempts": 2,
       "ai": {
@@ -1108,9 +1266,9 @@
       "keywords": [
         "视频生成"
       ],
-      "score": 19.8,
+      "score": 25.4,
       "metrics": {
-        "stars": 864
+        "stars": 2244
       },
       "aiAttempts": 2,
       "ai": {
@@ -1135,8 +1293,8 @@
       "category": "model",
       "score": 42,
       "metrics": {
-        "points": 1207,
-        "comments": 843
+        "points": 1215,
+        "comments": 853
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51138528",
       "dupOf": "1ai7ic1dn9h"
@@ -1204,10 +1362,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2027-01-01",
       "category": "industry",
-      "score": 32.1,
+      "score": 32.2,
       "metrics": {
-        "points": 339,
-        "comments": 177
+        "points": 341,
+        "comments": 178
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
       "ai": {
@@ -1236,10 +1394,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 22.3,
+      "score": 24,
       "metrics": {
-        "stars": 9178,
-        "starsToday": 313
+        "stars": 9378,
+        "starsToday": 403
       },
       "aiAttempts": 2,
       "ai": {
@@ -1265,10 +1423,10 @@
       "keywords": [
         "开源模型"
       ],
-      "score": 35.3,
+      "score": 35.4,
       "metrics": {
-        "points": 1088,
-        "comments": 264
+        "points": 1146,
+        "comments": 274
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51136885",
       "ai": {

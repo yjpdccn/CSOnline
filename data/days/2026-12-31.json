@@ -17,7 +17,7 @@
       "score": 31.3,
       "metrics": {
         "points": 265,
-        "comments": 273
+        "comments": 275
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
       "aiAttempts": 1,
@@ -44,8 +44,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 1484,
-        "comments": 739
+        "points": 1503,
+        "comments": 748
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
       "aiAttempts": 1,
@@ -114,10 +114,10 @@
       "firstSeenAt": "2027-01-01T03:48:18.645Z",
       "day": "2026-12-31",
       "category": "agent",
-      "score": 22.4,
+      "score": 22.5,
       "metrics": {
-        "points": 127,
-        "comments": 33
+        "points": 128,
+        "comments": 34
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
       "ai": {
@@ -1000,8 +1000,8 @@
       "category": "industry",
       "score": 36,
       "metrics": {
-        "points": 530,
-        "comments": 549
+        "points": 536,
+        "comments": 551
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130327",
       "aiAttempts": 1,
@@ -1162,8 +1162,8 @@
       "category": "industry",
       "score": 52.2,
       "metrics": {
-        "points": 1363,
-        "comments": 621,
+        "points": 1365,
+        "comments": 623,
         "stars": 631
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51130170",
@@ -1481,6 +1481,29 @@
       }
     },
     {
+      "id": "17kr58idrs2",
+      "key": "gh:di404/lvdou-tts",
+      "title": "di404/lvdou-tts",
+      "url": "https://github.com/di404/lvdou-tts",
+      "excerpt": "绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-31T07:13:12.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2026-12-31",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "语音"
+      ],
+      "score": 18.7,
+      "metrics": {
+        "stars": 697
+      }
+    },
+    {
       "id": "28oc0lxe1ty",
       "key": "gh:yasirnoori/unslop-dashboard",
       "title": "yasirnoori/unslop-dashboard",
@@ -1495,9 +1518,9 @@
       "day": "2026-12-31",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 21.9,
+      "score": 24.1,
       "metrics": {
-        "stars": 1268
+        "stars": 1829
       },
       "dupOf": "nn60r7k40w"
     },
@@ -2174,9 +2197,9 @@
       "day": "2026-12-31",
       "category": "model",
       "categoryLocked": true,
-      "score": 27.9,
+      "score": 28.7,
       "metrics": {
-        "likes": 424
+        "likes": 480
       },
       "skipLlm": true,
       "dupOf": "25byvtjxrrz"
@@ -2538,9 +2561,9 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 27,
+      "score": 27.1,
       "metrics": {
-        "upvotes": 119,
+        "upvotes": 121,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2570,9 +2593,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 26.1,
+      "score": 26.2,
       "metrics": {
-        "upvotes": 107,
+        "upvotes": 108,
         "comments": 2
       },
       "aiAttempts": 2,
@@ -2598,9 +2621,9 @@
       "day": "2026-12-31",
       "category": "paper",
       "categoryLocked": true,
-      "score": 23.3,
+      "score": 23.4,
       "metrics": {
-        "upvotes": 71,
+        "upvotes": 72,
         "comments": 3
       },
       "aiAttempts": 2,
@@ -2629,9 +2652,9 @@
       "keywords": [
         "Agent"
       ],
-      "score": 24,
+      "score": 24.2,
       "metrics": {
-        "upvotes": 79,
+        "upvotes": 81,
         "comments": 3
       },
       "aiAttempts": 1,
@@ -2661,10 +2684,10 @@
       "keywords": [
         "Agent"
       ],
-      "score": 44.1,
+      "score": 48.8,
       "metrics": {
-        "upvotes": 87,
-        "comments": 4
+        "upvotes": 125,
+        "comments": 5
       },
       "related": [
         {
@@ -2684,9 +2707,9 @@
         ],
         "firstPublishedAt": "2026-12-30T15:14:54.000Z",
         "metrics": {
-          "upvotes": 87,
-          "comments": 4,
-          "stars": 1154
+          "upvotes": 125,
+          "comments": 5,
+          "stars": 1607
         }
       },
       "ai": {
@@ -2695,6 +2718,30 @@
         "category": "agent",
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:32.307Z"
+      }
+    },
+    {
+      "id": "21qcubj6s18",
+      "key": "arxiv:2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "excerpt": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits st…",
+      "lang": "en",
+      "sourceId": "hf-papers",
+      "sourceName": "HF 每日论文",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2026-12-31",
+      "category": "paper",
+      "categoryLocked": true,
+      "keywords": [
+        "图像生成"
+      ],
+      "score": 21,
+      "metrics": {
+        "upvotes": 50,
+        "comments": 3
       }
     },
     {
@@ -2945,7 +2992,7 @@
       ],
       "score": 28,
       "metrics": {
-        "stars": 5368
+        "stars": 5967
       },
       "aiAttempts": 1,
       "ai": {

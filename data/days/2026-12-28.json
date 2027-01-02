@@ -88,7 +88,7 @@
       ],
       "score": 19.7,
       "metrics": {
-        "stars": 848
+        "stars": 857
       },
       "ai": {
         "title": "SandAI-org/MAGI-2：开源音视频生成模型",
@@ -1158,9 +1158,9 @@
         "语音",
         "开源模型"
       ],
-      "score": 19.2,
+      "score": 19.4,
       "metrics": {
-        "stars": 777
+        "stars": 804
       },
       "ai": {
         "title": "kevinzhow/mili-tts：纯 Rust 实现的中文神经语音合成器",
@@ -1202,9 +1202,9 @@
       "day": "2026-12-28",
       "category": "multimodal",
       "categoryLocked": true,
-      "score": 27.9,
+      "score": 28,
       "metrics": {
-        "likes": 1103
+        "likes": 1152
       },
       "skipLlm": true
     },
@@ -1236,7 +1236,51 @@
         "category": "opensource",
         "model": "glm-4.7-flash",
         "at": "2026-12-30T03:33:48.088Z"
+      },
+      "related": [
+        {
+          "id": "1f7mjuth9vf",
+          "sourceId": "github-new",
+          "sourceName": "GitHub 新星项目",
+          "url": "https://github.com/adramelech-labs/not-just-x",
+          "title": "adramelech-labs/not-just-x",
+          "publishedAt": "2026-12-28T07:09:24.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "github-new"
+        ],
+        "firstPublishedAt": "2026-12-28T07:09:24.000Z",
+        "metrics": {
+          "stars": 1207
+        }
       }
+    },
+    {
+      "id": "1f7mjuth9vf",
+      "key": "gh:adramelech-labs/not-just-x",
+      "title": "adramelech-labs/not-just-x",
+      "url": "https://github.com/adramelech-labs/not-just-x",
+      "excerpt": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "lang": "en",
+      "sourceId": "github-new",
+      "sourceName": "GitHub 新星项目",
+      "sourceGroup": "community",
+      "publishedAt": "2026-12-28T07:09:24.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2026-12-28",
+      "category": "opensource",
+      "categoryLocked": true,
+      "keywords": [
+        "语音"
+      ],
+      "score": 21.6,
+      "metrics": {
+        "stars": 1205
+      },
+      "dupOf": "1pilqb7jic"
     },
     {
       "id": "1819vatslv8",
@@ -2943,9 +2987,9 @@
       "day": "2026-12-28",
       "category": "opensource",
       "categoryLocked": true,
-      "score": 22.1,
+      "score": 22.2,
       "metrics": {
-        "stars": 1306
+        "stars": 1329
       },
       "aiAttempts": 1,
       "ai": {

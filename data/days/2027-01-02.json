@@ -2,6 +2,416 @@
   "day": "2027-01-02",
   "items": [
     {
+      "id": "1k9hw4qnpxh",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-10",
+      "title": "让传统转录组数据读懂单细胞：CellDiffusion连接两种测序尺度",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-10",
+      "excerpt": "编辑丨&单细胞测序让研究人员能够观察组织内部不同细胞的基因表达差异，但随之而来的问题也很现实：测序得到的大量细胞表达数据，究竟该如何准确识别细胞类型？一种常见做法，是将单细胞数据与已有的单细胞参考图谱进行比对。但构建高质量参考图谱需要投入大量实验和人工标注，不同组织、不同测序平台之间也...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:22:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "y0w3u7no9d",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-9",
+      "title": "递归智核开源支持昇腾全系算子，全自动Infra优化产品Kanon打造「递归算力」",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-9",
+      "excerpt": "几天前，OpenAI 公布 GPT-Ada 直写底层推理内核，将同等流量下 1 亿美元硬件投入压至 2800 万美元、Codex 吞吐提升 30%+。当人们在感叹 AI for AI Infra 未来的同时， AI 自我改写底层算力已成为商业现实。递归智核（Infynai）今日交出两份答卷：一...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:19:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "model",
+      "keywords": [
+        "AI 编程"
+      ],
+      "score": 28
+    },
+    {
+      "id": "16at54iptb6",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-8",
+      "title": "再等半年，你的笔记本就能跑Fable 5级AI？",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-8",
+      "excerpt": "编辑 | 泽南30B 模型和万亿参数模型的距离，原来这么近？近日，AI 研究机构 Epoch AI 对比了「可在笔记本电脑上运行的顶尖开源模型」与「前沿大模型」之间的差距。研究发现，这些本地模型在编程和科学能力方面落后约 5 到 7 个月，而在事实性知识方面则落后超过两年；自 2024 年 1...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:16:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "model",
+      "keywords": [
+        "开源模型"
+      ],
+      "score": 24
+    },
+    {
+      "id": "1ccuxal6b4p",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-7",
+      "title": "AAAI 2027 Oral｜拒绝闭眼推理！Attention Harness用「视觉仪表盘」盯住视觉证据",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-7",
+      "excerpt": "让多模态大模型（MLLM）写长思维链，常常会出现一个极具迷惑性的怪象：推理越写越长，逻辑看着严丝合缝，最后给出的答案却离谱得让人怀疑它「根本没看图」。这就是多模态长推理中棘手的 「视觉遗忘」 困局。随着生成文本不断堆积，语言上下文对后续生成的牵引力越来越强，模型逐渐顺着前序文字「自圆其说」，对...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:13:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "score": 18
+    },
+    {
+      "id": "2b3pf705t3d",
+      "key": "url:the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science",
+      "title": "Letting AI suggest research topics could narrow the scope of science",
+      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+      "excerpt": "Vanderbilt University researchers warn of an \"epistemic collapse\" after analyzing 496,000 AI-generated research ideas. In the first round alone, proposals from GPT-4o-mini and Claude Fable 5.2 scored about half as high as published papers on a measure of topical diversity. When…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T15:11:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "score": 15
+    },
+    {
+      "id": "24cryl8dz5r",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-6",
+      "title": "B300的FP64加速83倍！英伟达高精度计算有救了",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-6",
+      "excerpt": "编辑｜Panda现代 GPU 内部正悄然发生一场危机。过去几年，为了喂饱不断膨胀的大模型，NVIDIA 和 AMD 等芯片厂商几乎把全部硅片面积押注在了低精度 AI 算力上。传统的 64 位双精度浮点数（FP64）硬件单元不再是主角，甚至正被大刀阔斧地削减。在 NVIDIA 新一代 Black...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:08:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "wkyzwzaup5",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-5",
+      "title": "8年心血险被AI截胡！韦神提前交卷422页论文",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-5",
+      "excerpt": "这年头，AI 对数学的影响有多大？就连「韦神」都得防着 AI 抢发。事情是这样的，有网友注意到，2026 年 12 月 29 日，一篇长达 422 页的数学论文悄然登上 arXiv。作者一栏是流体力学偏微分方程（PDE）领域堪称豪华的阵容：浙江大学的陈琦、纽约大学的 Nader Masmoud...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:04:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "score": 18,
+      "dupOf": "1d374sho47p"
+    },
+    {
+      "id": "4n5ofy9lou",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-4",
+      "title": "西湖大学与浙江大学让Diffusion当上了LLM的「事件发生器」",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-4",
+      "excerpt": "构建能够持续演化、响应用户交互并支持自由探索的虚拟世界，是近期生成式世界模型（World Models）的核心目标。在众多技术路线中，基于视频扩散模型的纯视频世界模型能够合成极具视觉真实感与丰富动态的画面，但由于世界状态隐式编码在像素序列中，往往难以维持长时空间一致、追踪离屏实体或预测用户干预...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T15:00:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "multimodal",
+      "score": 18
+    },
+    {
+      "id": "1fao2g9fbql",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-3",
+      "title": "2027年第一天，六家AI巨头迎来最严监管",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-3",
+      "excerpt": "编辑｜Meep当地时间 1 月 1 日，纽约州《负责任人工智能安全与教育法案》（ Responsible AI Safety and Education Act，简称 RAISE Act ）正式生效。这意味着，OpenAI、Anthropic、谷歌、Meta、微软以及 SpaceX 旗下的 A...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T14:53:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 26,
+      "related": [
+        {
+          "id": "kfjb6db0wb",
+          "sourceId": "36kr-ai",
+          "sourceName": "36氪 AI",
+          "url": "https://36kr.com/p/4138357135779590",
+          "title": "2027年第一天，六家AI巨头迎来最严监管",
+          "publishedAt": "2027-01-02T04:30:43.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "jiqizhixin",
+          "36kr-ai"
+        ],
+        "firstPublishedAt": "2027-01-02T04:30:43.000Z"
+      }
+    },
+    {
+      "id": "mz0kmgbw64",
+      "key": "url:jiqizhixin.com/articles/2027-01-02-2",
+      "title": "美团LongCat提出原生上下文编辑NCE，Token消耗降36%，成功率提升5.6%",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02-2",
+      "excerpt": "本文共同第一作者邓云泷来自美团 LongCat 团队，共同第一作者李岩来自南洋理工大学，通讯作者为 CUHK 助理教授刘威杨与 CMU 研究科学家陈广义。刘威杨博士毕业于佐治亚理工学院和剑桥大学，现领导 SphereLab，研究聚焦基础模型的稳定高效训练，以及大语言模型的验证与推理。陈广义博士...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T14:50:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "paper",
+      "score": 18
+    },
+    {
+      "id": "5f6sp4jngu",
+      "key": "url:jiqizhixin.com/articles/2027-01-02",
+      "title": "马斯克与LeCun达成共识：具身智能不可硬塞大模型",
+      "url": "https://www.jiqizhixin.com/articles/2027-01-02",
+      "excerpt": "编辑｜Panda几天前，𝕏 上最针锋相对的一对冤家还在互相拆台。网友整理出 Yann LeCun 过去十年的 18 条「预测失误」，Elon Musk 顺手转发放大并炮轰学术界充斥无关论文，Yann LeCun 则反唇相讥。就在所有人以为这场持续近三年的口水战会一路烧进新年时，2027 年第一...",
+      "lang": "zh",
+      "sourceId": "jiqizhixin",
+      "sourceName": "机器之心",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T14:44:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "2ebqds4ogjp",
+      "key": "url:the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect",
+      "title": "New US limits on China's access to advanced AI chip technology take effect",
+      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+      "excerpt": "Donald Trump let a new US law restricting China's access to advanced AI chip technology take effect without signing or vetoing it. Companies will have to track chips to prevent smuggling. Beijing has announced plans to retaliate, and Trump worries the restrictions could put Taiw…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T14:26:49.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "1acsjeln1zq",
+      "key": "url:the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals",
+      "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+      "excerpt": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis. Oxford mathematician James Maynard now sees…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T14:12:20.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "bl6mb02o0q",
+      "key": "url:the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks",
+      "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+      "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+      "excerpt": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article De…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T13:14:11.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "agent",
+      "keywords": [
+        "Agent"
+      ],
+      "score": 15
+    },
+    {
+      "id": "mxsevk9i5o",
+      "key": "url:data.pewdiepie.com/",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "model",
+      "score": 33.3,
+      "metrics": {
+        "points": 180,
+        "comments": 159
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51159124"
+    },
+    {
+      "id": "mnzlgehnjy",
+      "key": "url:the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability",
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+      "excerpt": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered. The article China's…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T11:21:22.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "opensource",
+      "score": 15
+    },
+    {
+      "id": "ee2evzmtpu",
+      "key": "url:the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher",
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "excerpt": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict acce…",
+      "lang": "en",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "sourceGroup": "media-en",
+      "publishedAt": "2027-01-02T09:46:41.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 15
+    },
+    {
+      "id": "sah7i31u9n",
+      "key": "url:36kr.com/p/4138428213995270",
+      "title": "AI「狂卷」，人类真的能「大睡」吗？",
+      "url": "https://36kr.com/p/4138428213995270",
+      "excerpt": "“大睡”到底是缓冲还是奢侈？",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T09:00:00.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1cdcueygs8u",
+      "key": "url:36kr.com/p/4138412342388224",
+      "title": "又一机器人公司被卖了",
+      "url": "https://36kr.com/p/4138412342388224",
+      "excerpt": "早期VC账面回报约16倍。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T06:30:38.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "1da0a7qsqu6",
+      "key": "url:36kr.com/p/4138275025265415",
+      "title": "2027具身估值，仍要看这四把尺？",
+      "url": "https://36kr.com/p/4138275025265415",
+      "excerpt": "复盘2026具身智能十大事件，窥见钱变冷之后路往哪走。",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T05:30:26.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "keywords": [
+        "具身智能"
+      ],
+      "score": 18
+    },
+    {
+      "id": "nefhx1mdi2",
+      "key": "url:36kr.com/newsflashes/4138371430835976",
+      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+      "url": "https://36kr.com/newsflashes/4138371430835976",
+      "excerpt": "美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生重大安全事件后，必须在72小时内向州政府报告，同时还需公开模型安全框架，并定期开展灾难性风险评估。（财联社）",
+      "lang": "zh",
+      "sourceId": "36kr-flash",
+      "sourceName": "36氪快讯",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T04:37:22.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
+      "id": "kfjb6db0wb",
+      "key": "url:36kr.com/p/4138357135779590",
+      "title": "2027年第一天，六家AI巨头迎来最严监管",
+      "url": "https://36kr.com/p/4138357135779590",
+      "excerpt": "72小时上报！",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T04:30:43.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18,
+      "dupOf": "1fao2g9fbql"
+    },
+    {
+      "id": "16aopxnmave",
+      "key": "url:36kr.com/p/4138399774434050",
+      "title": "OpenAI 跨年夜最新研究：或许真的存在多元宇宙",
+      "url": "https://36kr.com/p/4138399774434050",
+      "excerpt": "霍金去世近9年后，AI可能让他又输了一次",
+      "lang": "zh",
+      "sourceId": "36kr-ai",
+      "sourceName": "36氪 AI",
+      "sourceGroup": "media-zh",
+      "publishedAt": "2027-01-02T03:45:42.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 18
+    },
+    {
       "id": "2ao64ccmt33",
       "key": "url:36kr.com/newsflashes/4138344593188616",
       "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
@@ -83,12 +493,30 @@
       "firstSeenAt": "2027-01-02T03:28:39.764Z",
       "day": "2027-01-02",
       "category": "industry",
-      "score": 18,
+      "score": 26,
       "ai": {
         "summary": "韦神因 AI 抢跑，紧急交出 8 年心血的 422 页论文。",
         "category": "industry",
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:44.554Z"
+      },
+      "related": [
+        {
+          "id": "wkyzwzaup5",
+          "sourceId": "jiqizhixin",
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/articles/2027-01-02-5",
+          "title": "8年心血险被AI截胡！韦神提前交卷422页论文",
+          "publishedAt": "2027-01-02T15:04:00.000Z"
+        }
+      ],
+      "story": {
+        "reports": 2,
+        "sources": [
+          "36kr-ai",
+          "jiqizhixin"
+        ],
+        "firstPublishedAt": "2027-01-02T02:13:59.518Z"
       }
     },
     {
@@ -220,14 +648,46 @@
       "keywords": [
         "Agent"
       ],
-      "score": 14,
+      "score": 45.7,
       "aiAttempts": 1,
       "ai": {
         "summary": "2026 年是 LLM 工具循环的一年。",
         "category": "paper",
         "model": "glm-4.7-flash",
         "at": "2027-01-02T03:29:18.355Z"
-      }
+      },
+      "alsoOn": [
+        {
+          "sourceId": "hackernews",
+          "sourceName": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51154827"
+        }
+      ],
+      "metrics": {
+        "points": 400,
+        "comments": 203
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51154827"
+    },
+    {
+      "id": "1vyr6hemt70",
+      "key": "url:spacexsi.com/legal/terms-of-service",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "lang": "en",
+      "sourceId": "hackernews",
+      "sourceName": "Hacker News",
+      "sourceGroup": "community",
+      "publishedAt": "2027-01-01T21:44:14.000Z",
+      "firstSeenAt": "2027-01-02T17:23:17.325Z",
+      "day": "2027-01-02",
+      "category": "industry",
+      "score": 33,
+      "metrics": {
+        "points": 451,
+        "comments": 92
+      },
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152617"
     },
     {
       "id": "12a0grs0z4u",
@@ -271,10 +731,10 @@
       "keywords": [
         "语音"
       ],
-      "score": 23.9,
+      "score": 28.6,
       "metrics": {
-        "points": 162,
-        "comments": 31
+        "points": 286,
+        "comments": 53
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51152038",
       "aiAttempts": 1,
@@ -303,10 +763,10 @@
       "keywords": [
         "MCP"
       ],
-      "score": 18.3,
+      "score": 27.4,
       "metrics": {
-        "stars": 6990,
-        "starsToday": 160
+        "stars": 7361,
+        "starsToday": 644
       },
       "aiAttempts": 1,
       "ai": {
@@ -415,10 +875,10 @@
       "firstSeenAt": "2027-01-02T03:28:39.764Z",
       "day": "2027-01-02",
       "category": "industry",
-      "score": 29.4,
+      "score": 30.7,
       "metrics": {
-        "points": 283,
-        "comments": 91
+        "points": 325,
+        "comments": 107
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51149357",
       "aiAttempts": 1,
@@ -491,10 +951,10 @@
       "firstSeenAt": "2027-01-02T03:28:39.764Z",
       "day": "2027-01-02",
       "category": "agent",
-      "score": 29.3,
+      "score": 31.1,
       "metrics": {
-        "points": 274,
-        "comments": 97
+        "points": 331,
+        "comments": 118
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51148557",
       "aiAttempts": 1,
@@ -518,10 +978,10 @@
       "firstSeenAt": "2027-01-02T03:28:39.764Z",
       "day": "2027-01-02",
       "category": "industry",
-      "score": 23.7,
+      "score": 24.9,
       "metrics": {
-        "points": 104,
-        "comments": 145
+        "points": 122,
+        "comments": 164
       },
       "discussionUrl": "https://news.ycombinator.com/item?id=51148392",
       "aiAttempts": 1,
